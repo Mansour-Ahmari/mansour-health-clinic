@@ -1,0 +1,27 @@
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.idea/
+.vscode/
+
+# Env / secrets (falls je hinzugefügt)
+.env
+.env.*
+*.pem
+*.key
+
+# Logs
+*.log
+npm-debug.log*
+
+# Node (falls je Tooling ergänzt wird)
+node_modules/
+
+# Netlify
+.netlify/
+
+# Build-/Packaging-Artefakte
+*.zip
+dist/
