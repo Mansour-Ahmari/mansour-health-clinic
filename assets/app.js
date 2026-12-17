@@ -183,6 +183,40 @@
     track.addEventListener('click', function (e) { if (moved) { e.preventDefault(); e.stopPropagation(); } }, true);
   }
 
+  /* ---------- Responsive photo category gallery ---------- */
+  function CategoryGallery() {
+    var categories = CATS.filter(function (c) { return c.id !== 'all'; });
+    var grid = el('div', { class: 'category-grid', role: 'list', 'aria-label': t('appTitle') });
+    categories.forEach(function (c) {
+      var selected = state.cat === c.id;
+      var button = el('button', {
+        class: 'category-tile' + (selected ? ' selected' : ''),
+        role: 'listitem',
+        type: 'button',
+        'aria-pressed': selected ? 'true' : 'false',
+        'aria-label': L(c),
+        onclick: function () {
+          state.cat = c.id;
+          render();
+          setTimeout(function () {
+            var activeTile = document.querySelector('.category-tile.selected');
+            if (activeTile) activeTile.focus({ preventScroll: true });
+            var panel = document.getElementById('listHost');
+            if (panel) panel.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          }, 60);
+        }
+      }, [
+        el('span', { class: 'category-photo-wrap' }, [
+          el('img', { class: 'category-photo', src: 'assets/categories/' + c.id + '.png', alt: L(c), loading: 'lazy', decoding: 'async', width: '640', height: '640' }),
+          el('span', { class: 'category-photo-shade', 'aria-hidden': 'true' })
+        ]),
+        el('span', { class: 'category-title', text: L(c) })
+      ]);
+      grid.appendChild(button);
+    });
+    return el('section', { class: 'category-section', 'aria-label': t('appTitle') }, [grid]);
+  }
+
   /* ---------- Medication list ---------- */
   function MedCard(m) {
     var badge = el('span', { class: 'badge ' + (m.rx ? 'rx' : 'otc'), text: m.rx ? t('rx') : t('otc') });
@@ -205,9 +239,18 @@
     var list = filtered();
     var count = el('div', { class: 'result-count', text: list.length + ' ' + (list.length === 1 ? t('result1') : t('results')) });
     host.innerHTML = '';
-    host.appendChild(count);
+    host.className = 'category-panel' + (state.cat !== 'all' ? ' is-selected' : '');
     var cat = catById(state.cat);
-    if (cat && cat.desc) host.appendChild(el('p', { class: 'cat-desc', text: L(cat.desc) }));
+    if (state.cat !== 'all' && cat) {
+      host.appendChild(el('div', { class: 'category-panel-head' }, [
+        el('span', { class: 'category-panel-kicker', text: 'Mansour Health Clinic' }),
+        el('h2', { class: 'category-panel-title', text: L(cat) }),
+        el('p', { class: 'category-panel-desc', text: L(cat.desc) })
+      ]));
+    } else if (cat && cat.desc) {
+      host.appendChild(el('p', { class: 'cat-desc', text: L(cat.desc) }));
+    }
+    host.appendChild(count);
     if (!list.length) {
       host.appendChild(el('div', { class: 'empty', text: t('noResults') }));
       return;
@@ -512,7 +555,7 @@
     var wrap = el('div', { class: 'home' }, [
       Hero(),
       SearchBar(),
-      CatSlider(),
+      CategoryGallery(),
       listHost,
       Footer()
     ]);
