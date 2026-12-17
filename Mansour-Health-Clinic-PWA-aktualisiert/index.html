@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="de" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#2a7d8c" />
+  <meta name="description" content="Mansour Health Clinic – Medikamenten-Ratgeber und innere Heilung. Verständliche Informationen zu Medikamenten aus vertrauenswürdigen Quellen." />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'" />
+  <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Mansour Health Clinic" />
+  <title>Mansour Health Clinic</title>
+  <link rel="preload" as="image" href="assets/logo-symbol.png" />
+  <link rel="preload" as="image" href="assets/logo-full.png" />
+  <link rel="stylesheet" href="assets/styles.css" />
+  <style>
+    /* Critical inline splash styles so it shows before CSS loads */
+    #splash{position:fixed;inset:0;z-index:9999;display:flex;flex-direction:column;align-items:center;
+      justify-content:center;gap:26px;background:linear-gradient(160deg,#fff 0%,#eef5f6 60%,#e3eef0 100%)}
+    .splash-logo{width:150px;max-width:54vw}
+    .splash-bar{width:210px;max-width:62vw;height:7px;border-radius:6px;background:#d7e4e7;overflow:hidden}
+    .splash-fill{height:100%;width:0;border-radius:6px;background:linear-gradient(90deg,#3aa03a,#2a7d8c)}
+    .splash-pct{font-size:13.5px;font-weight:700;color:#1f5f6b;font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+    .splash-name{font-size:13px;color:#6b7c83;margin-top:-8px;font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+  </style>
+</head>
+<body>
+  <div id="splash" role="status" aria-label="Loading">
+    <img class="splash-logo" src="assets/logo-symbol.png" alt="Mansour Health Clinic" width="150" height="150" />
+    <div class="splash-bar"><div class="splash-fill" id="splashFill"></div></div>
+    <div class="splash-pct" id="splashPct">0 %</div>
+    <div class="splash-name">Mansour Health Clinic</div>
+  </div>
+
+  <div id="app"></div>
+
+  <script>
+    /* Splash progress controller — fast, smooth 0→100%. Boots app on completion. */
+    (function () {
+      var fill = document.getElementById('splashFill'),
+          pct = document.getElementById('splashPct'),
+          p = 0, booted = false, ready = false;
+      function boot() {
+        if (booted) return; booted = true;
+        if (window.__BOOT_APP__) window.__BOOT_APP__();
+      }
+      function tick() {
+        // accelerate toward 100, but don't pass 90 until scripts are ready
+        var cap = ready ? 100 : 90;
+        var step = p < 60 ? 9 : p < 85 ? 5 : 3;
+        p = Math.min(cap, p + step);
+        fill.style.width = p + '%';
+        pct.textContent = p + ' %';
+        if (p >= 100) { setTimeout(boot, 120); return; }
+        setTimeout(tick, p < 80 ? 38 : 60);
+      }
+      // load data then app, mark ready
+      function load(src, cb) { var s = document.createElement('script'); s.src = src; s.onload = cb; s.onerror = cb; document.body.appendChild(s); }
+      load('assets/data.js', function () {
+        load('assets/app.js', function () { ready = true; });
+      });
+      tick();
+      // hard fallback: never hang
+      setTimeout(function () { ready = true; if (!booted && window.__BOOT_APP__) boot(); }, 4000);
+    })();
+    /* Service worker for caching / offline (progressive enhancement) */
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', function () {
+        (function () { var wasControlled = !!navigator.serviceWorker.controller; var reloading = false; navigator.serviceWorker.addEventListener('controllerchange', function () { if (wasControlled && !reloading) { reloading = true; window.location.reload(); } }); navigator.serviceWorker.register('./sw.js', { updateViaCache: 'none' }).then(function (registration) { registration.update().catch(function () {}); }).catch(function () {}); })();
+      });
+    }
+  </script>
+</body>
+</html>
