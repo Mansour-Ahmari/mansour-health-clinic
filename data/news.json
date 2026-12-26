@@ -1,0 +1,88 @@
+{
+ "items": [
+  {
+   "found": "2026-12-26",
+   "id": "short-emend-0",
+   "type": "shortage",
+   "date": "2026-11-06",
+   "name": "Emend",
+   "inn": "aprepitant",
+   "cat": "magen",
+   "url": "https://www.ema.europa.eu/en/medicines/human/shortages/emend-0"
+  },
+  {
+   "found": "2026-12-26",
+   "id": "fdanew-nda220963",
+   "type": "fda",
+   "date": "2026-09-28",
+   "name": "Emcitate",
+   "inn": "tiratricol",
+   "cat": "haut",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220963"
+  },
+  {
+   "found": "2026-12-26",
+   "id": "short-dynastat-ok",
+   "type": "available",
+   "date": "2026-09-18",
+   "name": "Dynastat",
+   "inn": "parecoxib",
+   "cat": "schmerz",
+   "url": "https://www.ema.europa.eu/en/medicines/human/shortages/dynastat"
+  },
+  {
+   "found": "2026-12-26",
+   "id": "short-nexobrid-ok",
+   "type": "available",
+   "date": "2026-09-18",
+   "name": "NexoBrid",
+   "inn": "concentrate of proteolytic enzymes enriched in bromelain",
+   "cat": "haut",
+   "url": "https://www.ema.europa.eu/en/medicines/human/shortages/nexobrid"
+  },
+  {
+   "found": "2026-12-26",
+   "id": "short-saxenda-ok",
+   "type": "available",
+   "date": "2026-09-02",
+   "name": "Saxenda",
+   "inn": "liraglutide",
+   "cat": "diabetes",
+   "url": "https://www.ema.europa.eu/en/medicines/human/shortages/saxenda"
+  },
+  {
+   "found": "2026-12-26",
+   "id": "dhpc-jentadueto-2026-08-20",
+   "type": "safety",
+   "date": "2026-08-20",
+   "name": "Jentadueto",
+   "inn": "linagliptin;metformin hydrochloride",
+   "cat": "diabetes",
+   "ref": "metformin",
+   "reason": "Quality defect",
+   "url": "https://www.ema.europa.eu/en/medicines/dhpc/jentadueto"
+  },
+  {
+   "found": "2026-12-26",
+   "id": "fda-99321-cetirizin",
+   "type": "recall",
+   "date": "2026-07-29",
+   "name": "Cetirizine hydrochloride",
+   "firm": "JB Chemicals and Pharmaceuticals Ltd",
+   "inn": "cetirizine",
+   "cat": "allergie",
+   "ref": "cetirizin",
+   "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99321"
+  },
+  {
+   "found": "2026-12-26",
+   "id": "short-azactam",
+   "type": "shortage",
+   "date": "2026-07-10",
+   "name": "Azactam",
+   "inn": "aztreonam",
+   "cat": "antibiotika",
+   "url": "https://www.ema.europa.eu/en/medicines/human/shortages/azactam"
+  }
+ ]
+}
