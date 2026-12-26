@@ -1,0 +1,17 @@
+const UA={'user-agent':'MansourHealthClinicBot/1.0 (https://mansour-ahmari.github.io/mansour-health-clinic/)'};
+async function g(n,u,o={}){try{const r=await fetch(u,{headers:{...UA,...(o.headers||{})},method:o.method,body:o.body});const t=await r.text();console.log('\n#####',n,r.status,r.headers.get('content-type'),t.length);return t}catch(e){console.log('\n#####',n,'ERR',e.message,e.cause?.code);return ''}}
+const J=t=>{try{return JSON.parse(t)}catch{return null}};
+const E='https://www.ema.europa.eu/en/documents/report/';
+for(const f of ['medicines-output-medicines_json-report_en.json','medicines-output-herbal_medicines-report_en.json','medicines-output-herbal_medicines_json-report_en.json','dhpc-output-json-report_en.json','medicines-output-dhpc-output-json-report_en.json','referrals-output-json-report_en.json','shortages-output-json-report_en.json','news-json-report_en.json','documents-output-epar_documents_json-report_en.json']){
+ const t=await g(f,E+f);const j=J(t);if(!j){console.log(t.slice(0,150));continue}
+ const a=Array.isArray(j)?j:(j.data||Object.values(j).find(Array.isArray));console.log(Object.keys(j).slice(0,8),a?.length);console.log(JSON.stringify(a?.[0]).slice(0,2500));
+ if(f.includes('medicines_json')&&f.includes('output-medicines')){const c={};for(const m of a){const k=m.medicine_status+'|'+m.category;c[k]=(c[k]||0)+1}console.log(c);
+  const s=a.filter(m=>/Human/.test(m.category)).sort((x,y)=>String(y.last_updated_date).split('/').reverse().join('').localeCompare(String(x.last_updated_date).split('/').reverse().join(''))).slice(0,5);console.log(JSON.stringify(s).slice(0,6000))}}
+const idx=await g('ema download page','https://www.ema.europa.eu/en/medicines/download-medicine-data');console.log([...new Set(idx.match(/[^"' ]+(json|xlsx)[^"' ]*/g)||[])].join('\n').slice(0,4000));
+let t=await g('fda approvals','https://api.fda.gov/drug/drugsfda.json?search=submissions.submission_type:ORIG+AND+submissions.submission_status_date:[20261001+TO+20261231]&limit=2');console.log(t.slice(0,2500));
+t=await g('fda label','https://api.fda.gov/drug/label.json?search=openfda.generic_name:"ibuprofen"&sort=effective_time:desc&limit=1');const l=J(t);console.log(l&&Object.keys(l.results[0]),JSON.stringify(l?.results?.[0]?.openfda).slice(0,900));
+t=await g('fda recall','https://api.fda.gov/drug/enforcement.json?search=classification:"Class+I"&sort=report_date:desc&limit=2');console.log(t.slice(0,1800));
+t=await g('wikidata sparql','https://query.wikidata.org/sparql?format=json&query='+encodeURIComponent('SELECT ?i ?atc ?img ?st ?de ?en ?fa WHERE { VALUES ?atc {"A10BJ06" "C09AA05" "M01AE01"} ?i wdt:P267 ?atc. OPTIONAL{?i wdt:P18 ?img} OPTIONAL{?i wdt:P117 ?st} OPTIONAL{?i rdfs:label ?de FILTER(lang(?de)="de")} OPTIONAL{?i rdfs:label ?en FILTER(lang(?en)="en")} OPTIONAL{?i rdfs:label ?fa FILTER(lang(?fa)="fa")}}'));console.log(t.slice(0,2500));
+t=await g('models','https://models.github.ai/inference/chat/completions',{method:'POST',headers:{authorization:'Bearer '+process.env.GITHUB_TOKEN,'content-type':'application/json'},body:JSON.stringify({model:'openai/gpt-4.1-mini',messages:[{role:'user',content:'Translate to German and Persian: treatment of adults with type 2 diabetes'}]})});console.log(t.slice(0,600));
+t=await g('dailymed','https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?drug_name=ibuprofen&pagesize=2');console.log(t.slice(0,600));
+t=await g('telegram','https://t.me/Saboore47');console.log((t.match(/og:title" content="[^"]*/)||[])[0]);
