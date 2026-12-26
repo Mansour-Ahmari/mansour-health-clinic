@@ -2004,6 +2004,73 @@
    }
   },
   {
+   "id": "ema-005978-awiqli",
+   "sig": "6a3072f288aa2dc3",
+   "src": "EMA",
+   "cat": "diabetes",
+   "name": "Awiqli",
+   "inn": {
+    "en": "insulin icodec",
+    "de": null,
+    "fa": null
+   },
+   "atc": "A10AE07",
+   "holder": "Novo Nordisk A/S",
+   "monitored": false,
+   "rx": true,
+   "approved": "2024-05-17",
+   "updated": "2025-11-17",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/awiqli",
+   "docs": {
+    "en": "https://www.ema.europa.eu/en/documents/overview/awiqli-epar-medicine-overview_en.pdf",
+    "de": "https://www.ema.europa.eu/de/documents/overview/awiqli-epar-medicine-overview_de.pdf"
+   },
+   "checks": [],
+   "t": {
+    "en": {
+     "uses": [
+      "Awiqli is a medicine used to treat adults with diabetes. It contains the active substance insulin icodec, a long-acting insulin."
+     ],
+     "how": [
+      "Awiqli can only be obtained with a prescription. It is given as an injection under the skin of the belly, thigh or upper arm once a week, on the same day each week. The dose is adjusted based on the patient’s blood glucose level, which should be tested regularly.",
+      "In patients with type 1 diabetes mellitus, Awiqli must be combined with short-acting insulin to cover mealtime insulin requirements.",
+      "In patients with type 2 diabetes mellitus, Awiqli can be given alone or in combination with other diabetes medicines, including short-acting insulin.",
+      "When switching patients from another long-acting insulin, the first dose of Awiqli can be increased by 50% to get faster control of blood sugar. For patients with type 1 diabetes mellitus the first dose of Awiqli should always be increased by 50%.",
+      "For more information about using Awiqli, see the package leaflet or contact your healthcare provider."
+     ],
+     "mech": [
+      "Diabetes is a disease in which blood glucose is high, either because the body cannot produce insulin (type 1 diabetes) or because the body does not make enough insulin or cannot use it effectively (type 2 diabetes). The replacement insulin in Awiqli acts in the same way as the body’s own insulin and helps glucose enter cells from the blood. This controls the level of blood glucose and reduces the symptoms and complications of diabetes. In the bloodstream, insulin icodec binds to a protein called albumin which makes it stay longer in the body, prolonging its action."
+     ],
+     "risk": [
+      "For the full list of side effects and restrictions with Awiqli, see the package leaflet.",
+      "The most common side effects with Awiqli (which may affect more than 1 in 10 people) include hypoglycaemia (low blood glucose levels). In patients with type 1 diabetes, hypoglycaemic events are more common compared to daily basal insulin."
+     ],
+     "stamp": "2024-05"
+    },
+    "de": {
+     "uses": [
+      "Awiqli ist ein Arzneimittel zur Behandlung von Erwachsenen mit Diabetes. Es enthält den Wirkstoff Insulin icodec, ein lang wirkendes Insulin."
+     ],
+     "how": [
+      "Awiqli ist nur auf ärztliche Verschreibung erhältlich. Es wird einmal wöchentlich jeweils am gleichen Wochentag als Injektion unter die Haut in die Bauchdecke, den Oberschenkel oder den Oberarm gegeben. Die Dosis wird auf der Grundlage des Blutzuckerspiegels des Patienten angepasst, der regelmäßig geprüft werden sollte.",
+      "Bei Patienten mit Diabetes mellitus Typ 1 muss Awiqli mit einem kurz wirkenden Insulin kombiniert werden, um den Insulinbedarf zu den Mahlzeiten zu decken.",
+      "Bei Patienten mit Diabetes mellitus Typ 2 kann Awiqli allein oder in Kombination mit anderen Arzneimitteln gegen Diabetes, einschließlich eines kurz wirkenden Insulins, gegeben werden.",
+      "Wenn Patienten von einem anderen lang wirkenden Insulin umgestellt werden, kann die erste Dosis Awiqli um 50 % erhöht werden, um eine schnellere Kontrolle des Blutzuckerspiegels zu erreichen. Bei Patienten mit Diabetes mellitus Typ 1 sollte die erste Dosis von Awiqli immer um 50 % erhöht werden.",
+      "Weitere Informationen zur Anwendung von Awiqli entnehmen Sie der Packungsbeilage, oder wenden Sie sich an Ihren Arzt oder Apotheker."
+     ],
+     "mech": [
+      "Diabetes ist eine Erkrankung, bei der der Blutzuckerspiegel hoch ist, entweder, weil der Körper kein Insulin produzieren kann (Diabetes Typ 1), oder weil er nicht genügend Insulin produziert bzw. dieses nicht wirksam nutzen kann (Diabetes Typ 2). Das Ersatz-Insulin in Awiqli wirkt in gleicher Weise wie das körpereigene Insulin und hilft dabei, dass die Glukose aus dem Blut in die Zellen gelangt. Dadurch wird der Blutzuckerspiegel kontrolliert und die Symptome und Komplikationen im Zusammenhang mit Diabetes werden reduziert. Im Blutkreislauf bindet Insulin icodec an ein Protein mit der Bezeichnung Albumin, wodurch es länger im Körper verbleibt und seine Wirkung verlängert."
+     ],
+     "risk": [
+      "Die vollständige Auflistung der Nebenwirkungen und Einschränkungen im Zusammenhang mit Awiqli ist der Packungsbeilage zu entnehmen.",
+      "Sehr häufige Nebenwirkungen von Awiqli (die mehr als 1 von 10 Behandelten betreffen können) sind Hypoglykämie (niedriger Blutzuckerspiegel). Bei Patienten mit Diabetes Typ 1 treten hypoglykämische Ereignisse häufiger auf als bei täglich angewendetem Basalinsulin."
+     ],
+     "stamp": null
+    }
+   },
+   "img": null
+  },
+  {
    "id": "ema-006113-emblaveo",
    "sig": "8f427c7694c93b9b",
    "src": "EMA",

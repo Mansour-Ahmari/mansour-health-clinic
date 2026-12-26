@@ -2,6 +2,17 @@
  "items": [
   {
    "found": "2026-12-26",
+   "id": "new-ema-005978-awiqli",
+   "type": "new",
+   "date": "2026-12-26",
+   "name": "Awiqli",
+   "inn": "insulin icodec",
+   "cat": "diabetes",
+   "ref": "ema-005978-awiqli",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/awiqli"
+  },
+  {
+   "found": "2026-12-26",
    "id": "short-emend-0",
    "type": "shortage",
    "date": "2026-11-06",
