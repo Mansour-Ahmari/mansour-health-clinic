@@ -2,6 +2,17 @@
  "items": [
   {
    "found": "2026-12-26",
+   "id": "new-vonoprazan",
+   "type": "new",
+   "date": "2026-12-26",
+   "name": "Vonoprazan",
+   "inn": "vonoprazan",
+   "cat": "magen",
+   "ref": "vonoprazan",
+   "url": "https://medlineplus.gov/druginfo/meds/a624006.html"
+  },
+  {
+   "found": "2026-12-26",
    "id": "new-ema-005978-awiqli",
    "type": "new",
    "date": "2026-12-26",

@@ -4,6 +4,11 @@ Alle nennenswerten Änderungen an diesem Projekt werden hier dokumentiert.
 Format angelehnt an [Keep a Changelog](https://keepachangelog.com/de/1.1.0/),
 Versionierung nach [Semantic Versioning](https://semver.org/lang/de/).
 
+## [1.4.1] – 2026-12-26
+
+### Geändert
+- Magen & Darm: Vonoprazan ersetzt Omeprazol und Pantoprazol
+
 ## [1.4.0] – 2026-12-26
 
 ### Hinzugefügt

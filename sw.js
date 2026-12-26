@@ -2,7 +2,7 @@
    Texte und Programmdateien: Netz zuerst, Cache nur als Ersatz. Korrekturen an
    Medikamenten-Angaben kommen so beim naechsten Online-Aufruf an, auch wenn
    VERSION vergessen wurde. Bilder: Cache zuerst. */
-var VERSION = 'v7';
+var VERSION = 'v8';
 var PREFIX = 'mhc:' + self.registration.scope + ':';
 var CACHE = PREFIX + VERSION;
 var LEGACY = ['mhc-v1', 'mhc-v2', 'mhc-v3', 'mhc-v4', 'mhc-v5'];

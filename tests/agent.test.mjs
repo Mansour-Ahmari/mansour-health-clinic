@@ -5,7 +5,7 @@ import fs from 'node:fs';
 import { categoryFor, compareDose, parseOverview, clean, CATS } from '../agent/lib.mjs';
 const read = (f) => JSON.parse(fs.readFileSync(new URL('../' + f, import.meta.url), 'utf8'));
 const auto = read('data/auto.json').entries, news = read('data/news.json').items, status = read('data/status.json');
-const LINKS = ['www.ema.europa.eu', 'www.accessdata.fda.gov', 'commons.wikimedia.org'];
+const LINKS = ['medlineplus.gov', 'www.ema.europa.eu', 'www.accessdata.fda.gov', 'commons.wikimedia.org'];
 const link = (u) => { const x = new URL(u); assert.equal(x.protocol, 'https:'); assert.ok(LINKS.includes(x.hostname), u); };
 const strings = (o, f) => { if (typeof o === 'string') f(o); else if (o && typeof o === 'object') Object.values(o).forEach((v) => strings(v, f)); };
 
