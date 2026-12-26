@@ -77,7 +77,7 @@ async function texts(docUrl) {
       if (en[k] && de[k] && !compareDose(en[k], de[k])) { checks.push(k); de[k] = null; } // dann zeigt die App den englischen Originaltext
     }
   }
-  return { en, de, checks, enUrl: docUrl, deUrl: de ? deUrl : null };
+  return { en, de, checks, nameDe: en.nameDe, enUrl: docUrl, deUrl: de ? deUrl : null };
 }
 
 /* ---------- Wikidata: Namen in DE/FA, Foto mit freier Lizenz ---------- */
@@ -160,12 +160,12 @@ for (const x of ok) {
 /* Pflanzliche Mittel: EMA-Ausschuss HMPC, Kategorie Tee */
 await optional('Pflanzliche Mittel', async () => {
   const h = (await json(EMA + 'documents-output-non_epar_documents_json-report_en.json')).data
-    .filter((d) => d.type === 'herbal-summary' && /_en\.pdf/.test(d.document_url))
+    .filter((d) => d.type === 'herbal-summary' && /summary-public(-arsp)?_en\.pdf$/.test(d.document_url))
     .sort((a, b) => b.last_updated_date.localeCompare(a.last_updated_date));
   console.log('Pflanzen-Zusammenfassungen', h.length);
   const names = new Set(); let n = 0;
   for (const d of h) {
-    const name = clean(d.name).replace(/\s*[-–:]\s*summary.*$/i, '');
+    const name = clean(d.name).replace(/\s*[-–:]\s*(assessment report )?summary.*$/i, '');
     const id = 'hmpc-' + slug(name), day = (d.first_published_date || '').slice(0, 10);
     if (names.has(name) || /cannabis|oil\b/i.test(name)) continue;
     names.add(name);
@@ -203,7 +203,7 @@ for (const x of want.values()) {
   const e = {
     id: x.id, sig, src: x.herbal ? 'EMA/HMPC' : 'EMA', cat: x.cat,
     name: x.herbal ? x.name : clean(x.m.name_of_medicine).replace(/\s*\(previously.*\)/i, ''),
-    inn: { en: x.herbal ? x.name : clean(x.m.active_substance).replace(/;/g, ', ') || inn, de: wOk?.de || null, fa: wOk?.fa || null },
+    inn: { en: x.herbal ? x.name : clean(x.m.active_substance).replace(/;/g, ', ') || inn, de: t.nameDe || wOk?.de || null, fa: wOk?.fa || null },
     atc: x.herbal ? null : x.m.atc_code_human, holder: x.herbal ? null : clean(x.m.marketing_authorisation_developer_applicant_holder),
     monitored: !x.herbal && x.m.additional_monitoring === 'Yes', rx: x.herbal ? null : /prescription/i.test(t.en.how || '') ? true : null,
     approved: x.date, updated: (x.herbal ? doc.last_updated_date.slice(0, 10) : iso(x.m.last_updated_date)) || x.date,
@@ -274,7 +274,7 @@ await optional('FDA Neuzulassungen', async () => {
   const w = await wikidata(hits.map((h) => base(h.inn)));
   for (const h of hits) {
     const cat = (w[base(h.inn)]?.atc || []).map((a) => categoryFor({ atc_code_human: a })).find(Boolean);
-    if (cat) addNews({ id: 'fdanew-' + slug(h.d.application_number), type: 'fda', date: h.date, name: h.brand.toLowerCase().replace(/(^|\s)\S/g, (c) => c.toUpperCase()), inn: h.inn, cat, url: 'https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=' + h.d.application_number.replace(/\D/g, '') });
+    if (cat && !/^D11AX/.test((w[base(h.inn)]?.atc || [])[0])) addNews({ id: 'fdanew-' + slug(h.d.application_number), type: 'fda', date: h.date, name: h.brand.toLowerCase().replace(/(^|\s)\S/g, (c) => c.toUpperCase()), inn: h.inn, cat, url: 'https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=' + h.d.application_number.replace(/\D/g, '') });
   }
 });
 

@@ -26,43 +26,52 @@ export function categoryFor(m) {
 }
 
 const HEAD = {
-  en: [['uses', /^(What is .+ used for\?|What are the HMPC conclusions.*\?)$/], ['what', /^What (is|are) [^?]{2,80}\?$/], ['how', /^How (is|are) .+ used\?$/], ['mech', /^How (does|do) .+ work\?$/],
-    ['skip', /^(What benefits? .+|What evidence .+|Why (is|was|are|were|has) .+|What measures .+|What information .+|How are .+ approved.*)\?$/], ['risk', /^What (are the risks|is the risk) .+\?$/], ['skip', /^Other information about .+$/]],
-  de: [['uses', /^(Was (ist|sind) .+ (und wofür|und wozu) .+\?|Wofür wird .+\?|Welche Schlussfolgerungen .+\?|Zu welche[mnr] (Schluss|Schlussfolgerung).*\?|Was sind die Schlussfolgerungen.*\?|Wie lauten die Schlussfolgerungen.*\?)$/], ['what', /^Was (ist|sind) [^?]{2,80}\?$/],
+  en: [['risk', /^(What (are the risks|is the risk|are the side effects) .+|When is it not recommended .+|What you need to know before .+)\?$/], ['uses', /^(What is .+ used for\?|What are the (HMPC conclusions|medicinal uses).*\?|What is .+ contain\?)$/], ['what', /^What (is|are) (?!the )[^?]{2,80}\?$/], ['how', /^How (is|are) .+ used\?$/], ['mech', /^How (does|do) .+ work\?$/],
+    ['skip', /^(What benefits? .+|What evidence .+|Why (is|was|are|were|has) .+|What measures .+|What information .+|How are .+ approved.*)\?$/], ['skip', /^(Other information about .+|Further information)$/]],
+  de: [['risk', /^(Welche[s]? Risik(o|en) .+|Welche sind die Risiken .+|Welche Nebenwirkungen .+)\?$/], ['uses', /^(Was (ist|sind) .+ (und wofür|und wozu) .+\?|Wofür wird .+\?|Welche Schlussfolgerungen .+\?|Zu welche[mnr] (Schluss|Schlussfolgerung).*\?|Was sind die Schlussfolgerungen.*\?|Wie lauten die Schlussfolgerungen.*\?)$/], ['what', /^Was (ist|sind) [^?]{2,80}\?$/],
     ['skip', /^(Welche[nr]? (Nutzen|Vorteile?|Belege|Nachweise|Evidenz|Maßnahmen|Informationen) .+|Warum .+|Wie (wird|werden) .+ zugelassen.*)\?$/], ['how', /^Wie (wird|werden|ist|sind) .+ (angewendet|eingenommen|verabreicht|anzuwenden|anwendet)\?$/], ['mech', /^Wie (wirkt|wirken) .+\?$/],
-    ['risk', /^(Welche[s]? Risik(o|en) .+|Welche sind die Risiken .+)\?$/], ['skip', /^(Weitere|Sonstige|Andere) Informationen (über|zu) .+$/]]
+    ['skip', /^(Weitere|Sonstige|Andere) Informationen (über|zu) .+$/]]
 };
-const FOOT = /^(Official address|Address for visits|Send us a question|Go to www|Refer to www|Telephone|An agency of the European|© European Medicines|Page \d|Seite \d|EMA\/|EMEA\/|Domenico Scarlatti|\+31|\d+\/\d+$|Übersicht über .+|An overview of .+|Medicine overview|Herbal medicine: summary|Pflanzliche[sr]? Arzneimittel: .+|\d{1,2} \w+ \d{4}$)/;
+const FOOT = /^(Official address|Address for visits|Send us a question|Go to www|Refer to www|Telephone|An agency of the European|© European Medicines|Page \d|Seite \d|EMA\/|EMEA\/|Domenico Scarlatti|\+31|\d+\/\d+$|Übersicht über .+|An overview of .+|Medicine overview|Assessment Report Summary for the Public|Herbal medicine: summary|Pflanzliche[sr]? Arzneimittel: .+|\d{1,2} \w+ \d{4}$)/;
 
 export function parseOverview(raw, lang) {
-  const paras = [];
-  for (const b of raw.replace(/\r/g, '').replace(/\f/g, '\n\n').split(/\n\s*\n/)) {
-    const lines = b.split('\n').map((l) => l.trim()).filter((l) => l && !FOOT.test(l));
-    if (!lines.length) continue;
-    const t = clean(lines.join(' ')).replace(/(\w)- (?=[a-zäöü])(?!und |oder |and |or |bzw)/g, '$1-');
-    if (t && !FOOT.test(t)) paras.push(t);
-  }
-  const out = {}; let key = null, seen = false;
+  const lines = raw.replace(/\r/g, '').replace(/\f/g, '\n\n').split('\n').map((l) => clean(l)).map((l) => (FOOT.test(l) ? null : l));
+  const out = {}; let key = null, seen = false, brk = true;
   const stamp = /(?:last updated in|zuletzt (?:im )?(?:aktualisiert )?(?:im )?)\s*(\d\d)-(\d{4})/i.exec(clean(raw));
   if (stamp) out.stamp = `${stamp[2]}-${stamp[1]}`;
-  for (let i = 0; i < paras.length; i++) {
-    let p = paras[i];
-    // Ueberschriften koennen ueber zwei Absaetze umbrechen
-    let h = HEAD[lang].find(([, re]) => re.test(p));
-    if (!h && paras[i + 1] && !/[.:;]$/.test(p) && (p + ' ' + paras[i + 1]).length < 170) { h = HEAD[lang].find(([, re]) => re.test(p + ' ' + paras[i + 1])); if (h) i++; }
-    if (h) { key = h[0]; seen = true; continue; }
-    if (!seen) { // manche Dokumente beginnen ohne erste Ueberschrift
-      if (/^\S.+ (is a medicine|is used|ist ein Arzneimittel|wird )/.test(p)) { key = 'uses'; seen = true; } else continue;
+  const nd = /DE \(Deutsch\): ?([^\n]{3,60})/.exec(raw); if (nd) out.nameDe = clean(nd[1]);
+  const heading = (i) => {
+    if (!/^(What|How|Why|When|Other|Further|Was|Wie|Wof|Welche|Warum|Weitere|Sonstige|Andere|Zu )/.test(lines[i] || '')) return null;
+    let t = '';
+    for (let n = 1; n <= 4 && lines[i + n - 1]; n++) { // Ueberschriften koennen ueber mehrere Zeilen umbrechen
+      t = (t + ' ' + lines[i + n - 1]).trim();
+      const h = HEAD[lang].find(([, re]) => re.test(t));
+      if (h) return [h[0], n];
+      if (/\?$/.test(t)) return ['skip', n];  // unbekannte Frage: lieber weglassen als falsch einordnen
+      if (/[.]$/.test(t)) return null;
+    }
+    return null;
+  };
+  for (let i = 0; i < lines.length; i++) {
+    const l = lines[i];
+    if (l === null) continue;                 // Fusszeile: Absatz laeuft auf der naechsten Seite weiter
+    if (!l) { brk = true; continue; }
+    const h = heading(i);
+    if (h) { key = h[0]; seen = true; i += h[1] - 1; brk = true; continue; }
+    if (!seen) {                              // manche Dokumente beginnen ohne erste Ueberschrift
+      if (/^\S.+ (is a |is used|ist ein |wird )/.test(l)) { key = 'uses'; seen = true; } else continue;
     }
     if (!key || key === 'skip') continue;
-    const a = out[key] || (out[key] = []);
-    p = p.replace(/^[•·●▪]\s*/, '• ');
-    if (a.length && !/[.:!?)”“"]$/.test(a[a.length - 1]) && !/^•/.test(p)) a[a.length - 1] += ' ' + p;
-    else a.push(p);
+    const a = out[key] || (out[key] = []), last = a[a.length - 1] || '';
+    const bullet = /^([•·●▪\uf0b7]|-\s?(?=[a-zA-ZÄÖÜäöü]))/.test(l), t = l.replace(/^([•·●▪\uf0b7]|-(?=\s?[a-zA-ZÄÖÜäöü]))\s*/, '• ').trim();
+    const open = last && !/[.:!?;)”“"]$/.test(last);
+    if (!last || bullet || (!open && (brk || /[.:!?]$/.test(last)))) a.push(t);
+    else a[a.length - 1] = /\w-$/.test(last) && /^[a-zäöü]/.test(t) ? last + t : (last + ' ' + t).trim();
+    brk = false;
   }
-  if (out.what && out.uses) out.uses = [...out.what, ...out.uses]; else if (out.what) out.uses = out.what;
+  if (out.what) out.uses = [...out.what, ...(out.uses || [])];
   delete out.what; delete out.skip;
-  for (const k of ['uses', 'how', 'mech', 'risk']) if (out[k]) { out[k] = out[k].filter((p) => p.length > 1); if (out[k].join('').length < 40 || out[k].join('').length > 9000) delete out[k]; }
+  for (const k of ['uses', 'how', 'mech', 'risk']) if (out[k]) { const n = (out[k] = out[k].filter((p) => p.length > 2)).join('').length; if (n < 40 || n > 9000) delete out[k]; }
   return out;
 }
 
