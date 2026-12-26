@@ -15,15 +15,25 @@
   var WHATSAPP_DISPLAY_FA = '\u06F0\u06F9\u06F1\u06F8\u06F9\u06F5\u06F5\u06F5\u06F3\u06F9\u06F8'; // ۰۹۱۸۹۵۵۵۳۹۸
   function whatsappDisplayFor(lang) { return lang === 'fa' ? WHATSAPP_DISPLAY_FA : CONTACT.whatsappDisplay; }
 
+  /* ---------- Sicherer Speicher und Eingabepruefung ---------- */
+  function loadLang() {
+    var v = null;
+    try { v = localStorage.getItem('mhc_lang'); } catch (e) { /* Speicher gesperrt */ }
+    return LANGS.some(function (l) { return l.code === v; }) ? v : 'de';
+  }
+  function saveLang(code) { try { localStorage.setItem('mhc_lang', code); } catch (e) { /* Speicher gesperrt */ } }
+  function safeUrl(u) {
+    try { var x = new URL(u); return x.protocol === 'https:' || x.protocol === 'mailto:' ? x.href : null; } catch (e) { return null; }
+  }
+
   /* ---------- State ---------- */
   var state = {
-    lang: localStorage.getItem('mhc_lang') || 'de',
+    lang: loadLang(),
     cat: 'all',
     q: '',
     view: 'home',      // home | detail | info | about | contact
     medId: null
   };
-  if (!TR[state.lang]) state.lang = 'de';
 
   /* ---------- Helpers ---------- */
   function t(k) { return (TR[state.lang] && TR[state.lang][k]) || (TR.de[k]) || k; }
@@ -32,7 +42,9 @@
     var n = document.createElement(tag);
     if (attrs) for (var k in attrs) {
       if (k === 'class') n.className = attrs[k];
-      else if (k === 'html') n.innerHTML = attrs[k];
+      else if (k === 'html') n.innerHTML = attrs[k]; // nur feste SVGs aus dieser Datei, nie Daten aus data.js
+      else if (k === 'style') n.style.cssText = attrs[k]; // statt style-Attribut: funktioniert ohne CSP 'unsafe-inline'
+      else if (k === 'href') { var u = safeUrl(attrs[k]); if (u) n.setAttribute('href', u); }
       else if (k === 'text') n.textContent = attrs[k];
       else if (k.slice(0, 2) === 'on' && typeof attrs[k] === 'function') n.addEventListener(k.slice(2).toLowerCase(), attrs[k]);
       else if (attrs[k] != null && attrs[k] !== false) n.setAttribute(k, attrs[k]);
@@ -48,7 +60,7 @@
   function medById(id) { for (var i = 0; i < MEDS.length; i++) if (MEDS[i].id === id) return MEDS[i]; return null; }
 
   function pillSvg(color) {
-    var c = color || '#2a7d8c', soft = c + '22';
+    var c = /^#[0-9a-f]{6}$/i.test(color) ? color : '#2a7d8c', soft = c + '22';
     return '<svg viewBox="0 0 100 100" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">' +
       '<rect x="18" y="42" width="64" height="22" rx="11" fill="' + soft + '"/>' +
       '<rect x="18" y="42" width="32" height="22" rx="11" fill="' + c + '"/>' +
@@ -79,7 +91,7 @@
   var root = document.getElementById('app');
 
   function setLang(code) {
-    state.lang = code; localStorage.setItem('mhc_lang', code);
+    state.lang = code; saveLang(code);
     var dir = (LANGS.filter(function (l) { return l.code === code; })[0] || {}).dir || 'ltr';
     document.documentElement.lang = code;
     document.documentElement.dir = dir;

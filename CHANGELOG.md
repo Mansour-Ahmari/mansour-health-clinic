@@ -4,6 +4,22 @@ Alle nennenswerten Änderungen an diesem Projekt werden hier dokumentiert.
 Format angelehnt an [Keep a Changelog](https://keepachangelog.com/de/1.1.0/),
 Versionierung nach [Semantic Versioning](https://semver.org/lang/de/).
 
+## [1.3.0] – 2026-12-26
+
+### Sicherheit
+- CSP ohne `'unsafe-inline'`: eingeschleuste Skripte und Styles werden blockiert.
+  Inline-Code liegt jetzt in `assets/boot.js` und `assets/splash.css`
+- Service Worker lädt Texte und Programmdateien zuerst aus dem Netz. Korrekturen
+  erreichen auch Nutzer mit installierter App
+- Service Worker speichert keine Fehlerseiten mehr und löscht nur eigene Caches
+- Gespeicherte Sprache und Link-Adressen werden geprüft
+- `SECURITY.md`, automatische Tests und GitHub-Workflow ergänzt
+
+### Behoben
+- Alle 31 Quellen-Links ersetzt, die alten führten nicht zur richtigen Seite
+- App startet auch bei langsamem Netz und bei gesperrtem Browser-Speicher
+- Bei einem Ladefehler erscheint eine Meldung mit Neu-laden-Knopf
+
 ## [1.2.0] – 2026-12-15
 
 ### Geändert

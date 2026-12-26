@@ -23,6 +23,20 @@ Bei einem öffentlichen Repository können alle den Quellcode ansehen, aber nur 
 
 Die App enthält kein Bearbeitungsformular. Inhalte werden in assets/data.js gepflegt; Darstellung und Funktionen liegen in assets/styles.css, assets/app.js und index.html. Das Admin-Symbol zeigt Kontaktangaben und ist kein Bearbeitungszugang. Zugangsdaten gehören nicht in die App-Dateien.
 
+## Sicherheits-Header auf eigenem Webspace
+
+GitHub Pages kann keine eigenen HTTP-Header senden. Auf Apache-Webspace gehört das in eine Datei `.htaccess` neben index.html:
+
+```apache
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "DENY"
+  Header always set Content-Security-Policy "frame-ancestors 'none'"
+  Header always set Strict-Transport-Security "max-age=31536000"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+</IfModule>
+```
+
 ## Bereits verteilte Links
 
 Eine GitHub-Pages-Adresse ersetzt eine Netlify-Adresse nicht automatisch. Ein bisheriger Link mit netlify.app bleibt an Netlify gebunden. Wenn dieser Link unverändert weiter funktionieren soll, brauchst du eine eigene Domain, die du auf den neuen Webhost umstellst. Eine eigene Domain bleibt bei einem Wechsel des Hosters gleich.
