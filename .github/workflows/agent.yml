@@ -9,7 +9,7 @@ jobs:
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
-      - run: node agent/agent.mjs
+      - run: node agent/dump.mjs
       - run: |
           git config user.name agent; git config user.email agent@users.noreply.github.com
-          git add data agent assets && git commit -m "Testlauf [skip ci]" && git push
+          git add fix && git commit -m "Testlauf [skip ci]" && git push
