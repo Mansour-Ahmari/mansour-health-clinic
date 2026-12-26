@@ -4,6 +4,21 @@ Alle nennenswerten Änderungen an diesem Projekt werden hier dokumentiert.
 Format angelehnt an [Keep a Changelog](https://keepachangelog.com/de/1.1.0/),
 Versionierung nach [Semantic Versioning](https://semver.org/lang/de/).
 
+## [1.4.0] – 2026-12-26
+
+### Hinzugefügt
+- Recherche-Agent: prüft zweimal täglich EMA und FDA, ergänzt und aktualisiert
+  Medikamente in allen 11 Kategorien, mit Quelle, Datum und frei lizenzierten Bildern
+- „Aktuelle Neuigkeiten“ auf der Startseite und als eigene Seite
+- Dosis-Kontrolle: weicht die deutsche Fassung der Behörde von der englischen ab,
+  zeigt die App das englische Original
+- Telegram neben WhatsApp
+
+### Geändert
+- App und Daten aktualisieren sich bei jedem Öffnen selbst, offline erscheint der
+  zuletzt geladene Stand samt Bildern
+- Kategorie-Bilder von 18 MB auf 0,7 MB verkleinert
+
 ## [1.3.0] – 2026-12-26
 
 ### Sicherheit

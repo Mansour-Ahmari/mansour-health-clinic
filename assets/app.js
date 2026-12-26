@@ -8,11 +8,62 @@
     { code: 'en', label: 'English', flag: '🇬🇧', dir: 'ltr' },
     { code: 'fa', label: 'فارسی', flag: '🇮🇷', dir: 'rtl' }
   ];
-  var CONTACT = { whatsapp: '989189555398', whatsappDisplay: '+98 918 955 5398', email: 'dopdarman@gmail.com' };
+  var CONTACT = { whatsapp: '989189555398', whatsappDisplay: '+98 918 955 5398', email: 'dopdarman@gmail.com', telegram: 'Saboore47' };
   var CEO = 'Mansour Ahmari';
   var FA_DIGITS = ['۰', '۱', '۲', '۳', '۴', '۵', '۶', '۷', '۸', '۹'];
   function toFaDigits(s) { return String(s).replace(/[0-9]/g, function (d) { return FA_DIGITS[+d]; }); }
   var WHATSAPP_DISPLAY_FA = '\u06F0\u06F9\u06F1\u06F8\u06F9\u06F5\u06F5\u06F5\u06F3\u06F9\u06F8'; // ۰۹۱۸۹۵۵۵۳۹۸
+  function digits(s) { return state.lang === 'fa' ? toFaDigits(s) : String(s); }
+
+  /* ---------- Texte fuer Neuigkeiten und automatische Eintraege ---------- */
+  var X = {
+    de: {
+      news: 'Aktuelle Neuigkeiten', all: 'Alle anzeigen', none: 'Noch keine Neuigkeiten geladen.', checked: 'Quellen zuletzt geprüft: ', offline: 'Offline · letzter Stand: ',
+      updated: 'App wurde aktualisiert', source: 'Quelle öffnen ↗', newBadge: 'Neu', auto: 'Automatisch aus amtlicher Quelle übernommen',
+      types: { new: 'Neues Medikament', update: 'Aktualisiert', safety: 'Sicherheitsinfo', recall: 'Rückruf (USA)', shortage: 'Lieferengpass (EU)', available: 'Wieder lieferbar (EU)', review: 'EU-Prüfung', fda: 'Neu zugelassen (USA)', withdrawn: 'Zulassung beendet (EU)' },
+      parts: { uses: 'Anwendungsgebiet', how: 'Anwendung', mech: 'Wirkungsweise', risk: 'Risiken und Nebenwirkungen', de: 'Deutsche Fassung' },
+      reason: { 'Quality defect': 'Qualitätsmangel', 'Safety signal': 'Neues Sicherheitssignal', 'Medicine shortage': 'Lieferengpass', 'Referral - Article 31': 'EU-Prüfverfahren' },
+      rows: { inn: 'Wirkstoff', approved: 'Zugelassen am', stand: 'Stand der Quelle', holder: 'Hersteller', atc: 'ATC-Code' },
+      uses: 'Wofür wird es angewendet?', how: 'Wie wird es angewendet?', mech: 'Wie wirkt es?', risk: 'Risiken, Nebenwirkungen, Gegenanzeigen',
+      dose: 'Keine Dosierungsempfehlung. Maßgeblich sind Arzt, Apotheke und Packungsbeilage.',
+      enOnly: 'Amtlicher Text nur auf Englisch verfügbar:', mismatch: 'Die deutsche Fassung der Behörde weicht hier bei Zahlen oder Dosierung ab. Deshalb steht hier der englische Originaltext:',
+      old: 'Die deutsche Fassung ist älter als die englische. Bitte auch den englischen Originaltext prüfen.', own: 'Kurze Übersetzung der Mansour Health Clinic, nicht amtlich.',
+      monitored: '▼ Dieses Arzneimittel unterliegt einer zusätzlichen Überwachung.', formula: 'Strukturformel des Wirkstoffs', photo: 'Bild zum Wirkstoff', credit: 'Text: © Europäische Arzneimittel-Agentur (EMA), Wiedergabe mit Quellenangabe.',
+      official: 'Amtliche Seite', docDe: 'Amtlicher Text (Deutsch)', docEn: 'Amtlicher Text (Englisch)', herbal: 'Pflanzliches Mittel', phone: 'Telefon'
+    },
+    en: {
+      news: 'Latest news', all: 'Show all', none: 'No news loaded yet.', checked: 'Sources last checked: ', offline: 'Offline · last update: ',
+      updated: 'App has been updated', source: 'Open source ↗', newBadge: 'New', auto: 'Added automatically from an official source',
+      types: { new: 'New medicine', update: 'Updated', safety: 'Safety notice', recall: 'Recall (USA)', shortage: 'Supply shortage (EU)', available: 'Available again (EU)', review: 'EU review', fda: 'Newly approved (USA)', withdrawn: 'Authorisation ended (EU)' },
+      parts: { uses: 'Uses', how: 'How to use', mech: 'How it works', risk: 'Risks and side effects', de: 'German version' }, reason: {},
+      rows: { inn: 'Active substance', approved: 'Authorised on', stand: 'Source updated', holder: 'Company', atc: 'ATC code' },
+      uses: 'What is it used for?', how: 'How is it used?', mech: 'How does it work?', risk: 'Risks, side effects, restrictions',
+      dose: 'Not dosing advice. Follow your doctor, pharmacist and the package leaflet.', enOnly: '', mismatch: '', old: '', own: '',
+      monitored: '▼ This medicine is subject to additional monitoring.', formula: 'Chemical structure of the active substance', photo: 'Image of the active substance', credit: 'Text: © European Medicines Agency (EMA), reproduced with acknowledgement.',
+      official: 'Official page', docDe: 'Official text (German)', docEn: 'Official text (English)', herbal: 'Herbal medicine', phone: 'Phone'
+    },
+    fa: {
+      news: 'تازه‌ترین خبرها', all: 'نمایش همه', none: 'هنوز خبری بارگذاری نشده است.', checked: 'آخرین بررسی منابع: ', offline: 'آفلاین · آخرین به‌روزرسانی: ',
+      updated: 'برنامه به‌روزرسانی شد', source: 'باز کردن منبع ↗', newBadge: 'جدید', auto: 'به‌طور خودکار از منبع رسمی دریافت شده است',
+      types: { new: 'داروی جدید', update: 'به‌روزرسانی شد', safety: 'هشدار ایمنی', recall: 'فراخوان (آمریکا)', shortage: 'کمبود دارو (اروپا)', available: 'دوباره موجود (اروپا)', review: 'بررسی در اتحادیه اروپا', fda: 'تأیید جدید (آمریکا)', withdrawn: 'پایان مجوز (اروپا)' },
+      parts: { uses: 'موارد مصرف', how: 'نحوه مصرف', mech: 'نحوه اثر', risk: 'خطرات و عوارض جانبی', de: 'نسخه آلمانی' },
+      reason: { 'Quality defect': 'نقص کیفیت', 'Safety signal': 'علامت ایمنی جدید', 'Medicine shortage': 'کمبود دارو' },
+      rows: { inn: 'ماده مؤثره', approved: 'تاریخ تأیید', stand: 'به‌روزرسانی منبع', holder: 'شرکت', atc: 'کد ATC' },
+      uses: 'برای چه چیزی استفاده می‌شود؟', how: 'چگونه مصرف می‌شود؟', mech: 'چگونه اثر می‌کند؟', risk: 'خطرات، عوارض جانبی و موارد منع مصرف',
+      dose: 'این متن توصیه مقدار مصرف نیست. به پزشک، داروساز و بروشور دارو مراجعه کنید.',
+      enOnly: 'متن رسمی فقط به زبان انگلیسی موجود است:', mismatch: '', old: '', own: 'ترجمه کوتاه از Mansour Health Clinic، غیررسمی.',
+      monitored: '▼ این دارو تحت نظارت تکمیلی قرار دارد.', formula: 'ساختار شیمیایی ماده مؤثره', photo: 'تصویر ماده مؤثره', credit: 'متن: © آژانس دارویی اروپا (EMA)، با ذکر منبع.',
+      official: 'صفحه رسمی', docDe: 'متن رسمی (آلمانی)', docEn: 'متن رسمی (انگلیسی)', herbal: 'داروی گیاهی', phone: 'تلفن'
+    }
+  };
+  function x(k) { return X[state.lang][k] != null ? X[state.lang][k] : X.en[k]; }
+  function fmtDate(iso, time) {
+    try {
+      var o = { day: 'numeric', month: 'long', year: 'numeric' };
+      if (time) { o.hour = '2-digit'; o.minute = '2-digit'; }
+      return new Date(time ? iso : iso + 'T12:00:00').toLocaleString({ de: 'de-DE', en: 'en-GB', fa: 'fa-IR' }[state.lang], o);
+    } catch (e) { return iso; }
+  }
   function whatsappDisplayFor(lang) { return lang === 'fa' ? WHATSAPP_DISPLAY_FA : CONTACT.whatsappDisplay; }
 
   /* ---------- Sicherer Speicher und Eingabepruefung ---------- */
@@ -31,7 +82,7 @@
     lang: loadLang(),
     cat: 'all',
     q: '',
-    view: 'home',      // home | detail | info | about | contact
+    view: 'home',      // home | detail | info | about | sources | news
     medId: null
   };
 
@@ -74,6 +125,7 @@
   }
   function matchMed(m, q) {
     if (!q) return true;
+    if (m.auto && norm(m.auto.name + ' ' + m.auto.inn.en + ' ' + (m.auto.inn.de || '') + ' ' + (m.auto.inn.fa || '')).indexOf(norm(q)) !== -1) return true;
     var n = norm(q);
     var hay = [L(m.name), L(m.cls), L(m.short), m.wirkstoff, L(m.form)].map(norm).join(' ');
     // also category label
@@ -219,7 +271,7 @@
         }
       }, [
         el('span', { class: 'category-photo-wrap' }, [
-          el('img', { class: 'category-photo', src: 'assets/categories/' + c.id + '.png', alt: L(c), loading: 'lazy', decoding: 'async', width: '640', height: '640' }),
+          el('img', { class: 'category-photo', src: 'assets/categories/' + c.id + '.webp', alt: L(c), loading: 'lazy', decoding: 'async', width: '640', height: '640' }),
           el('span', { class: 'category-photo-shade', 'aria-hidden': 'true' })
         ]),
         el('span', { class: 'category-title', text: L(c) })
@@ -231,6 +283,7 @@
 
   /* ---------- Medication list ---------- */
   function MedCard(m) {
+    if (m.auto) return AutoCard(m);
     var badge = el('span', { class: 'badge ' + (m.rx ? 'rx' : 'otc'), text: m.rx ? t('rx') : t('otc') });
     var clsTag = el('span', { class: 'tag', text: L(m.cls) });
     var thumb = el('div', { class: 'med-thumb', style: 'background:' + m.color + '14', html: pillSvg(m.color) });
@@ -280,6 +333,7 @@
   function para(txt) { return el('p', { class: 'd-p', text: txt }); }
 
   function MedDetail(m) {
+    if (m.auto) return AutoDetail(m);
     var head = el('div', { class: 'd-head' }, [
       el('div', { class: 'd-thumb', style: 'background:' + m.color + '18', html: pillSvg(m.color) }),
       el('div', {}, [
@@ -310,7 +364,7 @@
       sourceRow(m)
     ]);
     var disc = el('div', { class: 'd-disc', text: t('detailDisclaimer') });
-    return el('div', { class: 'detail' }, [BackBar(L(m.name)), head, body, disc]);
+    return el('div', { class: 'detail' }, [BackBar(L(m.name)), head, AlertBox(m.id), body, disc]);
   }
   function warnBox(title, items) {
     return el('section', { class: 'd-sec warn-sec' }, [
@@ -353,11 +407,164 @@
     ]);
   }
 
+  /* ---------- Automatische Eintraege (data/auto.json) ---------- */
+  var LIVE = { entries: [], news: [], status: null, online: navigator.onLine !== false };
+  function autoMed(e) {
+    var tr = e.tr || {}, de = (e.t.de && e.t.de.uses) || (tr.de && tr.de.uses), fa = tr.fa && tr.fa.uses;
+    function first(p) { return p ? (p[0].length < 45 && p[1] ? p[0] + ' ' + p[1].replace(/^• /, '') : p[0]).replace(/:$/, '') : null; }
+    var en = first(e.t.en.uses), herb = e.src !== 'EMA', nm = { de: herb ? e.inn.de || e.name : e.name, en: e.name, fa: e.inn.fa && herb ? e.inn.fa : e.name };
+    var inn = { de: e.inn.de || e.inn.en, en: e.inn.en, fa: e.inn.fa || e.inn.en };
+    return { id: e.id, auto: e, cat: e.cat, color: catById(e.cat).color, rx: e.rx, name: nm, cls: herb ? { de: X.de.herbal, en: X.en.herbal, fa: X.fa.herbal } : inn, inn: inn, short: { de: first(de) || en, en: en, fa: first(fa) || en }, wirkstoff: e.inn.en, form: '' };
+  }
+  function isNew(e) { return Date.now() - new Date(e.approved).getTime() < 365 * 864e5; }
+  function pic(m, cls) {
+    var img = m.auto.img, n = el('img', { class: cls + (img && img.kind === 'formula' ? ' formula' : ''), src: img ? img.src : 'assets/categories/' + m.cat + '.webp', alt: '', loading: 'lazy', decoding: 'async' });
+    n.addEventListener('error', function () { n.src = 'assets/categories/' + m.cat + '.webp'; n.classList.remove('formula'); }, { once: true });
+    return n;
+  }
+  function autoTags(m) {
+    return el('div', { class: 'med-tags' }, [
+      el('span', { class: 'tag', text: L(m.cls) }),
+      m.rx ? el('span', { class: 'badge rx', text: t('rx') }) : null,
+      isNew(m.auto) ? el('span', { class: 'badge new', text: x('newBadge') }) : null
+    ]);
+  }
+  function AutoCard(m) {
+    return el('button', { class: 'med-card', onclick: function () { openMed(m.id); } }, [
+      el('div', { class: 'med-thumb auto-thumb' }, [pic(m, 'auto-img')]),
+      el('div', { class: 'med-body' }, [el('div', { class: 'med-name', text: L(m.name) }), el('div', { class: 'med-short', text: L(m.short) }), autoTags(m)]),
+      el('span', { class: 'chev', html: '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>' })
+    ]);
+  }
+  function textBlock(paras, foreign) {
+    var box = el('div', foreign ? { class: 'off-text', lang: 'en', dir: 'ltr' } : { class: 'off-text' }), list = null;
+    paras.forEach(function (p) {
+      if (p.slice(0, 2) === '• ') { if (!list) { list = el('ul', { class: 'd-ul' }); box.appendChild(list); } list.appendChild(el('li', { text: p.slice(2) })); }
+      else { list = null; box.appendChild(para(p)); }
+    });
+    return box;
+  }
+  function officialSection(e, k) {
+    var lang = state.lang, own = e.tr && e.tr[lang] && e.tr[lang][k], off = lang === 'de' && e.t.de && e.t.de[k], en = e.t.en[k], kids = [];
+    if (lang === 'en') { if (!en) return null; kids.push(textBlock(en)); }
+    else if (off) kids.push(textBlock(off));
+    else {
+      if (own) { kids.push(textBlock(own)); kids.push(el('p', { class: 'off-note', text: x('own') })); }
+      if (!en) { if (!own) return null; }
+      else { kids.push(el('p', { class: 'off-note', text: lang === 'de' && e.checks.indexOf(k) !== -1 ? x('mismatch') : x('enOnly') })); kids.push(textBlock(en, true)); }
+    }
+    return el('section', { class: 'd-sec' + (k === 'risk' ? ' warn-sec' : '') }, [el('h3', { class: 'd-h' + (k === 'risk' ? ' warn-h' : ''), text: (k === 'risk' ? '⚠️ ' : '') + x(k) })].concat(kids));
+  }
+  function linkRow(label, url) {
+    return el('a', { class: 'source-row', href: url, target: '_blank', rel: 'noopener noreferrer' }, [el('span', { class: 'src-label', text: label }), el('span', { class: 'src-open', text: t('openSource') })]);
+  }
+  function AlertBox(id) {
+    var a = LIVE.news.filter(function (n) { return n.ref === id && ['safety', 'recall', 'shortage', 'review'].indexOf(n.type) !== -1; });
+    return a.length ? el('div', { class: 'alert-box' }, a.map(function (n) { return NewsItem(n, true); })) : null;
+  }
+  function AutoDetail(m) {
+    var e = m.auto, R = x('rows');
+    function row(k, v) { return v ? el('div', { class: 'fact' }, [el('span', { class: 'fact-k', text: R[k] }), el('span', { class: 'fact-v', text: v })]) : null; }
+    var body = el('div', { class: 'd-card' }, [
+      officialSection(e, 'uses'), officialSection(e, 'how'), el('p', { class: 'dose-note', text: x('dose') }), officialSection(e, 'mech'), officialSection(e, 'risk'),
+      el('div', { class: 'facts' }, [row('inn', L(m.inn)), row('approved', e.src === 'EMA' ? fmtDate(e.approved) : null), row('stand', fmtDate(e.updated)), row('holder', e.holder), row('atc', e.atc)]),
+      e.monitored ? el('p', { class: 'off-note', text: x('monitored') }) : null,
+      state.lang === 'de' && e.checks.indexOf('old') !== -1 ? el('p', { class: 'off-note', text: x('old') }) : null,
+      linkRow(x('official') + ' · ' + e.src, e.url), e.docs.de ? linkRow(x('docDe'), e.docs.de) : null, linkRow(x('docEn'), e.docs.en),
+      el('p', { class: 'off-note', text: x('auto') + '. ' + x('credit') })
+    ]);
+    var fig = e.img ? el('figure', { class: 'auto-fig' }, [pic(m, 'auto-big'), el('figcaption', {}, [el('a', { href: e.img.page, target: '_blank', rel: 'noopener noreferrer', text: x(e.img.kind) + ' · ' + (e.img.author ? e.img.author + ' · ' : '') + e.img.license + ' · Wikimedia Commons' })])]) : null;
+    return el('div', { class: 'detail' }, [BackBar(L(m.name)),
+      el('div', { class: 'd-head' }, [el('div', { class: 'd-thumb auto-thumb' }, [pic(m, 'auto-img')]), el('div', {}, [el('h2', { class: 'd-title', text: L(m.name) }), el('div', { class: 'd-sub', text: L(catById(m.cat)) }), autoTags(m)])]),
+      AlertBox(m.id), fig, body, el('div', { class: 'd-disc', text: t('detailDisclaimer') })]);
+  }
+
+  /* ---------- Aktuelle Neuigkeiten ---------- */
+  var ICON = { new: '💊', update: '🔄', safety: '⚠️', recall: '⛔', shortage: '📦', available: '✅', review: '🔎', fda: '🆕', withdrawn: '🚫' }, ticker = null;
+  function newsDetail(n) {
+    if (n.type === 'update') return (n.parts || []).map(function (p) { return x('parts')[p] || p; }).join(', ');
+    if (n.reason) return x('reason')[n.reason] || n.reason;
+    var c = catById(n.cat); return c.id === n.cat ? L(c) : '';
+  }
+  function openNews(n) { if (n.ref && medById(n.ref)) openMed(n.ref); else go('news'); }
+  function NewsItem(n, compact) {
+    var known = n.ref && medById(n.ref);
+    return el('article', { class: 'news-item t-' + n.type }, [
+      el('span', { class: 'news-ico', 'aria-hidden': 'true', text: ICON[n.type] || '•' }),
+      el('div', { class: 'news-main' }, [
+        el('div', { class: 'news-meta', text: (x('types')[n.type] || '') + ' · ' + fmtDate(n.date) }),
+        known && !compact ? el('button', { class: 'news-name', onclick: function () { openMed(n.ref); }, text: n.name }) : el('div', { class: 'news-name', text: n.name }),
+        el('div', { class: 'news-sub', text: [n.inn && n.inn.toLowerCase() !== n.name.toLowerCase() ? n.inn : null, newsDetail(n), n.firm].filter(Boolean).join(' · ') }),
+        el('a', { class: 'news-link', href: n.url, target: '_blank', rel: 'noopener noreferrer', text: x('source') })
+      ])
+    ]);
+  }
+  function unread() {
+    var seen = ''; try { seen = localStorage.getItem('mhc_news_seen') || ''; } catch (e) { /* Speicher gesperrt */ }
+    if (!seen) return LIVE.news.length ? 1 : 0;
+    var i = LIVE.news.findIndex(function (n) { return n.id === seen; }); return i < 0 ? LIVE.news.length : i;
+  }
+  function renderNewsBar() {
+    var host = document.getElementById('newsHost');
+    clearInterval(ticker);
+    if (!host) return;
+    host.textContent = '';
+    var list = LIVE.news.slice(0, 8);
+    if (!list.length) return;
+    var i = 0, type = el('span', { class: 'nb-type' }), name = el('span', { class: 'nb-name' }), date = el('span', { class: 'nb-date' }), u = unread();
+    var line = el('button', { class: 'nb-line', onclick: function () { openNews(list[i]); } }, [type, name, date]);
+    function show() { var n = list[i]; type.textContent = (ICON[n.type] || '') + ' ' + x('types')[n.type]; name.textContent = n.name; date.textContent = fmtDate(n.date); line.className = 'nb-line t-' + n.type; }
+    show();
+    host.appendChild(el('section', { class: 'news-bar', 'aria-label': x('news') }, [
+      el('div', { class: 'nb-head' }, [
+        el('span', { class: 'nb-dot' + (LIVE.online ? '' : ' off'), 'aria-hidden': 'true' }), el('h2', { class: 'nb-title', text: x('news') }),
+        u ? el('span', { class: 'nb-count', text: digits(u > 9 ? '9+' : u) }) : null,
+        el('button', { class: 'nb-all', onclick: function () { go('news'); }, text: x('all') })
+      ]), line, el('div', { class: 'nb-stand', text: standText() })
+    ]));
+    if (list.length > 1 && !(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches))
+      ticker = setInterval(function () { if (document.hidden) return; i = (i + 1) % list.length; line.classList.add('swap'); setTimeout(function () { show(); }, 180); }, 5000);
+  }
+  function standText() { return LIVE.status ? (LIVE.online ? x('checked') : x('offline')) + fmtDate(LIVE.status.checked, true) : ''; }
+  function NewsView() {
+    if (LIVE.news[0]) try { localStorage.setItem('mhc_news_seen', LIVE.news[0].id); } catch (e) { /* Speicher gesperrt */ }
+    return el('div', { class: 'page' }, [BackBar(x('news')), el('p', { class: 'nb-stand', text: standText() }),
+      LIVE.news.length ? el('div', { class: 'news-list' }, LIVE.news.map(function (n) { return NewsItem(n); })) : el('div', { class: 'empty', text: x('none') }), Footer()]);
+  }
+
+  /* Daten holen: online immer frisch, offline der zuletzt geladene Stand (Service Worker) */
+  var baseMeds = MEDS.slice(), lastSig = '';
+  function loadLive() {
+    function get(f) { return fetch('data/' + f, { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw 0; return r.json(); }); }
+    LIVE.online = navigator.onLine !== false;
+    return Promise.all([get('auto.json'), get('news.json'), get('status.json')]).then(function (d) {
+      var sig = JSON.stringify(d), had = !!lastSig, newsBefore = LIVE.news[0] && LIVE.news[0].id;
+      LIVE.status = d[2];
+      if (sig === lastSig) { renderNewsBar(); return; }
+      lastSig = sig;
+      LIVE.entries = d[0].entries; LIVE.news = d[1].items;
+      MEDS = baseMeds.concat(LIVE.entries.map(autoMed));
+      if (state.view === 'home') { renderNewsBar(); renderList(); } else if (state.view === 'news') render();
+      if (had && LIVE.news[0] && LIVE.news[0].id !== newsBefore) toast('🔔 ' + x('types')[LIVE.news[0].type] + ': ' + LIVE.news[0].name);
+    }).catch(function () { LIVE.online = false; renderNewsBar(); });
+  }
+  function watchLive() {
+    loadLive();
+    document.addEventListener('visibilitychange', function () { if (!document.hidden) loadLive(); });
+    window.addEventListener('online', loadLive);
+    window.addEventListener('offline', function () { LIVE.online = false; renderNewsBar(); });
+    setInterval(function () { if (!document.hidden) loadLive(); }, 15 * 60 * 1000);
+  }
+
   /* ---------- Footer ---------- */
   function Footer() {
     var wa = el('a', { class: 'foot-btn wa', href: 'https://wa.me/' + CONTACT.whatsapp, target: '_blank', rel: 'noopener noreferrer' }, [
       el('span', { class: 'fb-ico', html: '<svg viewBox="0 0 24 24" width="20" height="20" fill="#25D366"><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.4A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 1.9c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1l.7-.9c.2-.2.4-.2.6-.1l1.8.9c.2.1.4.2.4.3.1.2.1.7-.1 1.2Z"/></svg>' }),
       el('span', { text: t('whatsapp') })
+    ]);
+    var tg = el('a', { class: 'foot-btn tg', href: 'https://t.me/' + CONTACT.telegram, target: '_blank', rel: 'noopener noreferrer' }, [
+      el('span', { class: 'fb-ico', html: '<svg viewBox="0 0 24 24" width="20" height="20" fill="#229ED9"><path d="M21.9 4.3 18.7 19.4c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.3-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.200 13.100 1.400 11.600c-1-.3-1-1 .2-1.500L20.500 2.900c.9-.3 1.700.2 1.400 1.400Z"/></svg>' }),
+      el('span', { text: 'Telegram' })
     ]);
     var mail = el('a', { class: 'foot-btn', href: 'mailto:' + CONTACT.email }, [
       el('span', { class: 'fb-ico', html: '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#2a7d8c" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>' }),
@@ -368,7 +575,7 @@
       el('span', { text: t('share') })
     ]);
     return el('footer', { class: 'foot' }, [
-      el('div', { class: 'foot-btns' }, [wa, mail, share]),
+      el('div', { class: 'foot-btns' }, [wa, tg, mail, share]),
       el('div', { class: 'foot-mini', text: t('miniDisclaimer') }),
       el('div', { class: 'foot-copy', text: '© 2026 Mansour Health Clinic' })
     ]);
@@ -412,6 +619,7 @@
       el('p', { class: 'contact-sub', text: t('contactSub') }),
       el('div', { class: 'contact-rows' }, [
         contactRow('💬', t('whatsapp'), whatsappDisplayFor(state.lang), 'https://wa.me/' + CONTACT.whatsapp),
+        contactRow('✈️', 'Telegram', '@' + CONTACT.telegram + ' · ' + whatsappDisplayFor(state.lang), 'https://t.me/' + CONTACT.telegram),
         contactRow('✉️', t('email'), CONTACT.email, 'mailto:' + CONTACT.email)
       ]),
       el('div', { class: 'contact-disc' }, [el('span', { text: t('miniDisclaimer') })])
@@ -447,6 +655,7 @@
   function openMenu() {
     var pages = [
       { ico: '🏠', label: t('home'), fn: function () { go('home'); } },
+      { ico: '🔔', label: x('news'), fn: function () { go('news'); } },
       { ico: 'ℹ️', label: t('about'), fn: function () { go('about'); } },
       { ico: '⚖️', label: t('importantNote'), fn: function () { go('info'); } },
       { ico: '📞', label: t('contact'), fn: function () { openAdmin(); } },
@@ -549,7 +758,7 @@
   }
 
   /* ---------- Navigation ---------- */
-  function go(view) { state.view = view; state.medId = null; render(); scrollTop(); }
+  function go(view) { if (view === 'home' && window.__MHC_RELOAD__) { window.location.reload(); return; } state.view = view; state.medId = null; render(); scrollTop(); }
   function openMed(id) { state.view = 'detail'; state.medId = id; render(); scrollTop(); }
   function scrollTop() { window.scrollTo({ top: 0, behavior: 'auto' }); }
 
@@ -565,13 +774,14 @@
   function HomeView() {
     var listHost = el('div', { id: 'listHost' });
     var wrap = el('div', { class: 'home' }, [
+      el('div', { id: 'newsHost' }),
       Hero(),
       SearchBar(),
       CategoryGallery(),
       listHost,
       Footer()
     ]);
-    setTimeout(renderList, 0);
+    setTimeout(function () { renderNewsBar(); renderList(); }, 0);
     return wrap;
   }
 
@@ -587,14 +797,17 @@
       main.appendChild(m ? MedDetail(m) : HomeView());
     } else if (state.view === 'info') main.appendChild(InfoView());
     else if (state.view === 'about') main.appendChild(AboutView());
+    else if (state.view === 'news') main.appendChild(NewsView());
     else if (state.view === 'sources') main.appendChild(SourcesView());
     else main.appendChild(HomeView());
     root.appendChild(main);
   }
 
   /* ---------- Boot ---------- */
+  window.__MHC_IDLE__ = function () { return document.hidden || (state.view === 'home' && !state.q && !document.querySelector('.overlay')); };
   function boot() {
     render();
+    watchLive();
     // hide splash
     var sp = document.getElementById('splash');
     if (sp) { sp.classList.add('done'); setTimeout(function () { if (sp.parentNode) sp.parentNode.removeChild(sp); }, 480); }

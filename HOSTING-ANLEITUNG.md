@@ -23,6 +23,15 @@ Bei einem öffentlichen Repository können alle den Quellcode ansehen, aber nur 
 
 Die App enthält kein Bearbeitungsformular. Inhalte werden in assets/data.js gepflegt; Darstellung und Funktionen liegen in assets/styles.css, assets/app.js und index.html. Das Admin-Symbol zeigt Kontaktangaben und ist kein Bearbeitungszugang. Zugangsdaten gehören nicht in die App-Dateien.
 
+## Recherche-Agent
+
+Der Agent läuft zweimal täglich bei GitHub (`.github/workflows/agent.yml`) und braucht keinen Computer und keine Schlüssel. Er übernimmt nur Originaltexte der EMA, FDA-Meldungen und Bilder mit freier Lizenz.
+
+- Sofort starten: GitHub > Actions > Recherche-Agent > Run workflow
+- Pausieren: gleiche Seite > ... > Disable workflow
+- Bei einem Fehler entsteht ein Issue, die App zeigt dann den letzten geprüften Stand
+- Auf einem anderen Webspace (zum Beispiel Netlify) kommen neue Daten nur an, wenn er mit diesem Repository verbunden ist
+
 ## Sicherheits-Header auf eigenem Webspace
 
 GitHub Pages kann keine eigenen HTTP-Header senden. Auf Apache-Webspace gehört das in eine Datei `.htaccess` neben index.html:

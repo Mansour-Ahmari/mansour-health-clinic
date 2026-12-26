@@ -1,0 +1,232 @@
+{
+ "items": [
+  {
+   "found": "2026-12-26",
+   "id": "short-emend-0",
+   "type": "shortage",
+   "date": "2026-11-06",
+   "name": "Emend",
+   "inn": "aprepitant",
+   "cat": "magen",
+   "url": "https://www.ema.europa.eu/en/medicines/human/shortages/emend-0"
+  },
+  {
+   "found": "2026-12-26",
+   "id": "new-ema-006241-lynavoy",
+   "type": "new",
+   "date": "2026-10-22",
+   "name": "Lynavoy",
+   "inn": "Linerixibat",
+   "cat": "magen",
+   "ref": "ema-006241-lynavoy",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/lynavoy"
+  },
+  {
+   "found": "2026-12-26",
+   "id": "new-ema-006516-ubeslo",
+   "type": "new",
+   "date": "2026-09-18",
+   "name": "Ubeslo",
+   "inn": "obicetrapib hemicalcium",
+   "cat": "herz",
+   "ref": "ema-006516-ubeslo",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ubeslo"
+  },
+  {
+   "found": "2026-12-26",
+   "id": "new-ema-006517-evlarco",
+   "type": "new",
+   "date": "2026-09-18",
+   "name": "Evlarco",
+   "inn": "ezetimibe, obicetrapib hemicalcium",
+   "cat": "herz",
+   "ref": "ema-006517-evlarco",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/evlarco"
+  },
+  {
+   "found": "2026-12-26",
+   "id": "new-ema-006694-lyrokaul",
+   "type": "new",
+   "date": "2026-09-18",
+   "name": "Lyrokaul",
+   "inn": "Lerodalcibep",
+   "cat": "herz",
+   "ref": "ema-006694-lyrokaul",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/lyrokaul"
+  },
+  {
+   "found": "2026-12-26",
+   "id": "short-dynastat-ok",
+   "type": "available",
+   "date": "2026-09-18",
+   "name": "Dynastat",
+   "inn": "parecoxib",
+   "cat": "schmerz",
+   "url": "https://www.ema.europa.eu/en/medicines/human/shortages/dynastat"
+  },
+  {
+   "found": "2026-12-26",
+   "id": "short-nexobrid-ok",
+   "type": "available",
+   "date": "2026-09-18",
+   "name": "NexoBrid",
+   "inn": "concentrate of proteolytic enzymes enriched in bromelain",
+   "cat": "haut",
+   "url": "https://www.ema.europa.eu/en/medicines/human/shortages/nexobrid"
+  },
+  {
+   "found": "2026-12-26",
+   "id": "short-saxenda-ok",
+   "type": "available",
+   "date": "2026-09-02",
+   "name": "Saxenda",
+   "inn": "liraglutide",
+   "cat": "diabetes",
+   "url": "https://www.ema.europa.eu/en/medicines/human/shortages/saxenda"
+  },
+  {
+   "found": "2026-12-26",
+   "id": "dhpc-jentadueto-2026-08-20",
+   "type": "safety",
+   "date": "2026-08-20",
+   "name": "Jentadueto",
+   "inn": "linagliptin;metformin hydrochloride",
+   "cat": "diabetes",
+   "ref": "metformin",
+   "reason": "Quality defect",
+   "url": "https://www.ema.europa.eu/en/medicines/dhpc/jentadueto"
+  },
+  {
+   "found": "2026-12-26",
+   "id": "fda-99321-cetirizin",
+   "type": "recall",
+   "date": "2026-07-29",
+   "name": "Cetirizine hydrochloride",
+   "firm": "JB Chemicals and Pharmaceuticals Ltd",
+   "inn": "cetirizine",
+   "cat": "allergie",
+   "ref": "cetirizin",
+   "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99321"
+  },
+  {
+   "found": "2026-12-26",
+   "id": "new-ema-006615-liraglutide-stada",
+   "type": "new",
+   "date": "2026-07-15",
+   "name": "Liraglutide STADA",
+   "inn": "liraglutide",
+   "cat": "diabetes",
+   "ref": "ema-006615-liraglutide-stada",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/liraglutide-stada"
+  },
+  {
+   "found": "2026-12-26",
+   "id": "short-azactam",
+   "type": "shortage",
+   "date": "2026-07-10",
+   "name": "Azactam",
+   "inn": "aztreonam",
+   "cat": "antibiotika",
+   "url": "https://www.ema.europa.eu/en/medicines/human/shortages/azactam"
+  },
+  {
+   "found": "2026-12-26",
+   "id": "new-ema-006579-redemplo",
+   "type": "new",
+   "date": "2026-06-19",
+   "name": "Redemplo",
+   "inn": "plozasiran sodium",
+   "cat": "herz",
+   "ref": "ema-006579-redemplo",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/redemplo"
+  },
+  {
+   "found": "2026-12-26",
+   "id": "new-ema-006617-bopediat",
+   "type": "new",
+   "date": "2026-05-29",
+   "name": "Bopediat",
+   "inn": "furosemide",
+   "cat": "herz",
+   "ref": "ema-006617-bopediat",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/bopediat"
+  },
+  {
+   "found": "2026-12-26",
+   "id": "new-ema-006426-kayshild",
+   "type": "new",
+   "date": "2026-03-26",
+   "name": "Kayshild",
+   "inn": "semaglutide",
+   "cat": "magen",
+   "ref": "ema-006426-kayshild",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/kayshild"
+  },
+  {
+   "found": "2026-12-26",
+   "id": "new-hmpc-fenugreek-seed",
+   "type": "new",
+   "date": "2026-03-12",
+   "name": "Fenugreek seed",
+   "inn": "Fenugreek seed",
+   "cat": "tee",
+   "ref": "hmpc-fenugreek-seed",
+   "url": "https://www.ema.europa.eu/en/documents/herbal-summary/fenugreek-seed-assessment-report-summary-public-arsp_en.pdf"
+  },
+  {
+   "found": "2026-12-26",
+   "id": "new-hmpc-rosemary-leaf",
+   "type": "new",
+   "date": "2026-03-12",
+   "name": "Rosemary leaf",
+   "inn": "Rosemary leaf",
+   "cat": "tee",
+   "ref": "hmpc-rosemary-leaf",
+   "url": "https://www.ema.europa.eu/en/documents/herbal-summary/rosemary-leaf-assessment-report-summary-public-arsp_en.pdf"
+  },
+  {
+   "found": "2026-12-26",
+   "id": "new-hmpc-holy-thistle-st-benedict-s-thistle",
+   "type": "new",
+   "date": "2026-03-12",
+   "name": "Holy thistle (St. Benedict's thistle)",
+   "inn": "Holy thistle (St. Benedict's thistle)",
+   "cat": "tee",
+   "ref": "hmpc-holy-thistle-st-benedict-s-thistle",
+   "url": "https://www.ema.europa.eu/en/documents/herbal-summary/holy-thistle-st-benedicts-thistle-assessment-report-summary-public-arsp_en.pdf"
+  },
+  {
+   "found": "2026-12-26",
+   "id": "new-ema-006446-exdensur",
+   "type": "new",
+   "date": "2026-02-12",
+   "name": "Exdensur",
+   "inn": "depemokimab",
+   "cat": "atemwege",
+   "ref": "ema-006446-exdensur",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/exdensur"
+  },
+  {
+   "found": "2026-12-26",
+   "id": "new-ema-005496-teizeild",
+   "type": "new",
+   "date": "2026-01-08",
+   "name": "Teizeild",
+   "inn": "teplizumab",
+   "cat": "diabetes",
+   "ref": "ema-005496-teizeild",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/teizeild"
+  },
+  {
+   "found": "2026-12-26",
+   "id": "new-ema-006279-kyinsu",
+   "type": "new",
+   "date": "2025-11-24",
+   "name": "Kyinsu",
+   "inn": "insulin icodec, semaglutide",
+   "cat": "diabetes",
+   "ref": "ema-006279-kyinsu",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/kyinsu"
+  }
+ ]
+}
