@@ -1,17 +1,19 @@
-const UA={'user-agent':'MansourHealthClinicBot/1.0 (https://mansour-ahmari.github.io/mansour-health-clinic/)'};
-async function g(n,u,o={}){try{const r=await fetch(u,{headers:{...UA,...(o.headers||{})},method:o.method,body:o.body});const t=await r.text();console.log('\n#####',n,r.status,r.headers.get('content-type'),t.length);return t}catch(e){console.log('\n#####',n,'ERR',e.message,e.cause?.code);return ''}}
-const J=t=>{try{return JSON.parse(t)}catch{return null}};
+import {execSync} from 'node:child_process';import fs from 'node:fs';
+const UA={'user-agent':'Mozilla/5.0 (compatible; MansourHealthClinicBot/1.0; +https://mansour-ahmari.github.io/mansour-health-clinic/)'};
+const zz=ms=>new Promise(r=>setTimeout(r,ms));
+async function get(u){for(let i=0;i<4;i++){const r=await fetch(u,{headers:UA});if(r.status!==429)return r;console.log('429',u.slice(-60));await zz(15000*(i+1))}return {status:429,ok:false}}
 const E='https://www.ema.europa.eu/en/documents/report/';
-for(const f of ['medicines-output-medicines_json-report_en.json','medicines-output-herbal_medicines-report_en.json','medicines-output-herbal_medicines_json-report_en.json','dhpc-output-json-report_en.json','medicines-output-dhpc-output-json-report_en.json','referrals-output-json-report_en.json','shortages-output-json-report_en.json','news-json-report_en.json','documents-output-epar_documents_json-report_en.json']){
- const t=await g(f,E+f);const j=J(t);if(!j){console.log(t.slice(0,150));continue}
- const a=Array.isArray(j)?j:(j.data||Object.values(j).find(Array.isArray));console.log(Object.keys(j).slice(0,8),a?.length);console.log(JSON.stringify(a?.[0]).slice(0,2500));
- if(f.includes('medicines_json')&&f.includes('output-medicines')){const c={};for(const m of a){const k=m.medicine_status+'|'+m.category;c[k]=(c[k]||0)+1}console.log(c);
-  const s=a.filter(m=>/Human/.test(m.category)).sort((x,y)=>String(y.last_updated_date).split('/').reverse().join('').localeCompare(String(x.last_updated_date).split('/').reverse().join(''))).slice(0,5);console.log(JSON.stringify(s).slice(0,6000))}}
-const idx=await g('ema download page','https://www.ema.europa.eu/en/medicines/download-medicine-data');console.log([...new Set(idx.match(/[^"' ]+(json|xlsx)[^"' ]*/g)||[])].join('\n').slice(0,4000));
-let t=await g('fda approvals','https://api.fda.gov/drug/drugsfda.json?search=submissions.submission_type:ORIG+AND+submissions.submission_status_date:[20261001+TO+20261231]&limit=2');console.log(t.slice(0,2500));
-t=await g('fda label','https://api.fda.gov/drug/label.json?search=openfda.generic_name:"ibuprofen"&sort=effective_time:desc&limit=1');const l=J(t);console.log(l&&Object.keys(l.results[0]),JSON.stringify(l?.results?.[0]?.openfda).slice(0,900));
-t=await g('fda recall','https://api.fda.gov/drug/enforcement.json?search=classification:"Class+I"&sort=report_date:desc&limit=2');console.log(t.slice(0,1800));
-t=await g('wikidata sparql','https://query.wikidata.org/sparql?format=json&query='+encodeURIComponent('SELECT ?i ?atc ?img ?st ?de ?en ?fa WHERE { VALUES ?atc {"A10BJ06" "C09AA05" "M01AE01"} ?i wdt:P267 ?atc. OPTIONAL{?i wdt:P18 ?img} OPTIONAL{?i wdt:P117 ?st} OPTIONAL{?i rdfs:label ?de FILTER(lang(?de)="de")} OPTIONAL{?i rdfs:label ?en FILTER(lang(?en)="en")} OPTIONAL{?i rdfs:label ?fa FILTER(lang(?fa)="fa")}}'));console.log(t.slice(0,2500));
-t=await g('models','https://models.github.ai/inference/chat/completions',{method:'POST',headers:{authorization:'Bearer '+process.env.GITHUB_TOKEN,'content-type':'application/json'},body:JSON.stringify({model:'openai/gpt-4.1-mini',messages:[{role:'user',content:'Translate to German and Persian: treatment of adults with type 2 diabetes'}]})});console.log(t.slice(0,600));
-t=await g('dailymed','https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?drug_name=ibuprofen&pagesize=2');console.log(t.slice(0,600));
-t=await g('telegram','https://t.me/Saboore47');console.log((t.match(/og:title" content="[^"]*/)||[])[0]);
+const p=await (await get('https://www.ema.europa.eu/en/about-us/about-website/download-website-data-json-data-format')).text();console.log([...new Set(p.match(/[^"' ]+report_en\.json/g)||[])].join('\n'));
+const M=(await (await get(E+'medicines-output-medicines_json-report_en.json')).json()).data;console.log('KEYS',Object.keys(M[0]));
+const cat=a=>{if(/^(N02|M01A|M02|M04)/.test(a))return'schmerz';if(/^(A02|A03|A04|A05|A06|A07|A09)/.test(a))return'magen';if(/^(R06|R01|V01)/.test(a))return'allergie';if(/^(C|B01)/.test(a))return'herz';if(/^R0[2357]/.test(a))return'atemwege';if(/^J01/.test(a))return'antibiotika';if(/^A10/.test(a))return'diabetes';if(/^(A11|A12|B03)/.test(a))return'vitamine';if(/^D/.test(a))return'haut';if(/^N05[BC]/.test(a))return'schlaf'};
+const d=s=>(s||'').split('/').reverse().join('-');
+const H=M.filter(m=>m.category==='Human'&&m.medicine_status==='Authorised'&&cat(m.atc_code_human||''));
+const dk=Object.keys(M[0]).filter(k=>/date/.test(k));console.log(dk);
+const nd=m=>d(m.european_commission_decision_date||'');const ad=m=>d(m.marketing_authorisation_date||m.first_published_date);
+console.log('in scope',H.length);
+const R=H.filter(m=>ad(m)>='2024-07-01'&&m.generic==='No'&&m.biosimilar==='No').sort((a,b)=>ad(b).localeCompare(ad(a)));
+console.log('recent',R.length);for(const m of R)console.log(cat(m.atc_code_human),'|',m.name_of_medicine,'|',m.active_substance,'|',m.atc_code_human,'|',ad(m),'|',d(m.last_updated_date),'|rev',m.revision_number,'|',m.medicine_url);
+const D=(await (await get(E+'documents-output-epar_documents_json-report_en.json')).json()).data;const ty={};for(const x of D)ty[x.type]=(ty[x.type]||0)+1;console.log(ty);
+const o=D.filter(x=>x.type==='overview'&&R.some(m=>m.name_of_medicine===x.medicine_name));console.log('overviews',o.length,JSON.stringify(o[0]));
+execSync('sudo apt-get install -y -qq poppler-utils >/dev/null 2>&1');
+let n=0;for(const x of o.slice(0,3))for(const l of ['en','de']){const u=l==='en'?x.document_url:x.document_url.replace('/en/','/de/').replace(/_en\.pdf/,'_de.pdf');const r=await get(u);console.log('\n###PDF',l,r.status,u);if(r.ok){fs.writeFileSync('/tmp/a.pdf',Buffer.from(await r.arrayBuffer()));const t=execSync('pdftotext -layout -nopgbrk /tmp/a.pdf - | head -170').toString();console.log(n++<3?t:t.slice(0,1500))}await zz(3000)}
