@@ -12,7 +12,7 @@ Unterstützt wird nur die aktuell veröffentlichte Version.
 - Keine Zugangsdaten, Schlüssel oder Patientendaten in dieses Repository. Es ist öffentlich.
 - Kein Inline-Skript, kein Inline-Style, keine fremden Skripte. Die CSP blockiert sie.
 - Texte immer mit `text:` einfügen. `html:` nur für feste SVGs in `app.js`.
-- Vor dem Hochladen: `node --test tests/security.test.js tests/agent.test.mjs`
+- Vor dem Hochladen: `node --test tests/security.test.js tests/agent.test.mjs tests/translate.test.mjs`
 
 ## Wenn das GitHub-Konto übernommen wurde
 

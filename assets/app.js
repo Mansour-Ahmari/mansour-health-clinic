@@ -26,10 +26,10 @@
       rows: { inn: 'Wirkstoff', approved: 'Zugelassen am', stand: 'Stand der Quelle', holder: 'Hersteller', atc: 'ATC-Code' },
       uses: 'Wofür wird es angewendet?', how: 'Wie wird es angewendet?', mech: 'Wie wirkt es?', risk: 'Risiken, Nebenwirkungen, Gegenanzeigen',
       dose: 'Keine Dosierungsempfehlung. Maßgeblich sind Arzt, Apotheke und Packungsbeilage.',
-      enOnly: 'Amtlicher Text nur auf Englisch verfügbar:', mismatch: 'Die deutsche Fassung der Behörde weicht hier bei Zahlen oder Dosierung ab. Deshalb steht hier der englische Originaltext:',
-      old: 'Die deutsche Fassung ist älter als die englische. Bitte auch den englischen Originaltext prüfen.', own: 'Kurze Übersetzung der Mansour Health Clinic, nicht amtlich.',
+      enOnly: 'Übersetzung wird gerade geprüft und folgt automatisch. Bis dahin der amtliche englische Text:',
+      old: 'Die deutsche Fassung ist älter als die englische. Bitte auch den englischen Originaltext prüfen.', own: 'Aus dem amtlichen englischen Text ins Deutsche übersetzt, nicht amtlich. Maßgeblich ist das Original (Link unten).', ownAuto: 'Teile dieses Textes wurden automatisch übersetzt und auf Zahlen, Dosierung und Verbote geprüft. Nicht amtlich, maßgeblich ist das Original (Link unten).',
       monitored: '▼ Dieses Arzneimittel unterliegt einer zusätzlichen Überwachung.', formula: 'Strukturformel des Wirkstoffs', photo: 'Bild zum Wirkstoff', credit: 'Text: © Europäische Arzneimittel-Agentur (EMA), Wiedergabe mit Quellenangabe.',
-      official: 'Amtliche Seite', docDe: 'Amtlicher Text (Deutsch)', docEn: 'Amtlicher Text (Englisch)', herbal: 'Pflanzliches Mittel', phone: 'Telefon'
+      official: 'Amtliche Seite', docDe: 'Amtlicher Text (Deutsch)', docEn: 'Amtlicher Text (Englisch)', herbal: 'Pflanzliches Mittel', phone: 'Telefon', orig: 'Englisches Original anzeigen'
     },
     en: {
       news: 'Latest news', all: 'Show all', next: 'Next item', prev: 'Previous item', pause: 'Pause automatic rotation', none: 'No news loaded yet.', checked: 'Sources last checked: ', offline: 'Offline · last update: ',
@@ -38,22 +38,22 @@
       parts: { uses: 'Uses', how: 'How to use', mech: 'How it works', risk: 'Risks and side effects', de: 'German version' }, reason: {},
       rows: { inn: 'Active substance', approved: 'Authorised on', stand: 'Source updated', holder: 'Company', atc: 'ATC code' },
       uses: 'What is it used for?', how: 'How is it used?', mech: 'How does it work?', risk: 'Risks, side effects, restrictions',
-      dose: 'Not dosing advice. Follow your doctor, pharmacist and the package leaflet.', enOnly: '', mismatch: '', old: '', own: '',
+      dose: 'Not dosing advice. Follow your doctor, pharmacist and the package leaflet.', enOnly: '', old: '', own: '', ownAuto: '',
       monitored: '▼ This medicine is subject to additional monitoring.', formula: 'Chemical structure of the active substance', photo: 'Image of the active substance', credit: 'Text: © European Medicines Agency (EMA), reproduced with acknowledgement.',
-      official: 'Official page', docDe: 'Official text (German)', docEn: 'Official text (English)', herbal: 'Herbal medicine', phone: 'Phone'
+      official: 'Official page', docDe: 'Official text (German)', docEn: 'Official text (English)', herbal: 'Herbal medicine', phone: 'Phone', orig: ''
     },
     fa: {
       news: 'تازه‌ترین خبرها', all: 'نمایش همه', next: 'خبر بعدی', prev: 'خبر قبلی', pause: 'توقف نمایش خودکار', none: 'هنوز خبری بارگذاری نشده است.', checked: 'آخرین بررسی منابع: ', offline: 'آفلاین · آخرین به‌روزرسانی: ',
       updated: 'برنامه به‌روزرسانی شد', source: 'باز کردن منبع ↗', newBadge: 'جدید', auto: 'به‌طور خودکار از منبع رسمی دریافت شده است',
       types: { new: 'داروی جدید', update: 'به‌روزرسانی شد', safety: 'هشدار ایمنی', recall: 'فراخوان (آمریکا)', shortage: 'کمبود دارو (اروپا)', available: 'دوباره موجود (اروپا)', review: 'بررسی در اتحادیه اروپا', fda: 'تأیید جدید (آمریکا)', withdrawn: 'پایان مجوز (اروپا)' },
       parts: { uses: 'موارد مصرف', how: 'نحوه مصرف', mech: 'نحوه اثر', risk: 'خطرات و عوارض جانبی', de: 'نسخه آلمانی' },
-      reason: { 'Quality defect': 'نقص کیفیت', 'Safety signal': 'علامت ایمنی جدید', 'Medicine shortage': 'کمبود دارو' },
+      reason: { 'Quality defect': 'نقص کیفیت', 'Safety signal': 'علامت ایمنی جدید', 'Medicine shortage': 'کمبود دارو', 'Referral - Article 31': 'بررسی در اتحادیه اروپا' },
       rows: { inn: 'ماده مؤثره', approved: 'تاریخ تأیید', stand: 'به‌روزرسانی منبع', holder: 'شرکت', atc: 'کد ATC' },
       uses: 'برای چه چیزی استفاده می‌شود؟', how: 'چگونه مصرف می‌شود؟', mech: 'چگونه اثر می‌کند؟', risk: 'خطرات، عوارض جانبی و موارد منع مصرف',
       dose: 'این متن توصیه مقدار مصرف نیست. به پزشک، داروساز و بروشور دارو مراجعه کنید.',
-      enOnly: 'متن رسمی فقط به زبان انگلیسی موجود است:', mismatch: '', old: '', own: 'ترجمه کوتاه از Mansour Health Clinic، غیررسمی.',
+      enOnly: 'ترجمه در حال بررسی است و به‌طور خودکار اضافه می‌شود. تا آن زمان متن رسمی انگلیسی:', old: '', own: 'ترجمه‌شده از متن رسمی انگلیسی؛ این ترجمه رسمی نیست و متن اصلی (پیوند پایین) معتبر است.', ownAuto: 'بخش‌هایی از این متن به‌طور خودکار ترجمه و از نظر اعداد، مقدار مصرف و موارد منع بررسی شده است. این ترجمه رسمی نیست و متن اصلی (پیوند پایین) معتبر است.',
       monitored: '▼ این دارو تحت نظارت تکمیلی قرار دارد.', formula: 'ساختار شیمیایی ماده مؤثره', photo: 'تصویر ماده مؤثره', credit: 'متن: © آژانس دارویی اروپا (EMA)، با ذکر منبع.',
-      official: 'صفحه رسمی', docDe: 'متن رسمی (آلمانی)', docEn: 'متن رسمی (انگلیسی)', herbal: 'داروی گیاهی', phone: 'تلفن'
+      official: 'صفحه رسمی', docDe: 'متن رسمی (آلمانی)', docEn: 'متن رسمی (انگلیسی)', herbal: 'داروی گیاهی', phone: 'تلفن', orig: 'نمایش متن اصلی انگلیسی'
     }
   };
   function x(k) { return X[state.lang][k] != null ? X[state.lang][k] : X.en[k]; }
@@ -127,7 +127,7 @@
     if (!q) return true;
     if (m.auto && norm(m.auto.name + ' ' + m.auto.inn.en + ' ' + (m.auto.inn.de || '') + ' ' + (m.auto.inn.fa || '')).indexOf(norm(q)) !== -1) return true;
     var n = norm(q);
-    var hay = [L(m.name), L(m.cls), L(m.short), m.wirkstoff, L(m.form)].map(norm).join(' ');
+    var hay = [L(m.name), L(m.cls), L(m.short), Object.values(m.wirkstoff).join(' '), L(m.form)].map(norm).join(' ');
     // also category label
     hay += ' ' + norm(L(catById(m.cat)));
     return hay.indexOf(n) !== -1;
@@ -167,6 +167,18 @@
         [el('span', { html: '<svg viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.5 2.5 15.5 0 18M12 3C9.5 5.5 9.5 18.5 12 21"/></svg>' })])
     ]);
     return el('header', { class: 'hdr' }, [el('div', { class: 'hdr-inner' }, [burger, logo, right])]);
+  }
+
+  /* ---------- Sprach-Umschalter: ein Tipp stellt die ganze App um ---------- */
+  function LangBar() {
+    return el('div', { class: 'langbar', role: 'group', 'aria-label': 'Sprache · Language · زبان' }, LANGS.map(function (l) {
+      var on = state.lang === l.code;
+      return el('button', { class: 'lang-tab' + (on ? ' on' : ''), lang: l.code, 'aria-pressed': String(on), onclick: function () {
+        if (on) return;
+        var y = window.scrollY; setLang(l.code); window.scrollTo(0, y);
+        var n = document.querySelector('.lang-tab.on'); if (n) n.focus({ preventScroll: true });
+      } }, [el('span', { class: 'lang-flag', 'aria-hidden': 'true', text: l.flag }), el('span', { text: l.label })]);
+    }));
   }
 
   /* ---------- Hero + Search bar ---------- */
@@ -347,7 +359,7 @@
     ]);
     var body = el('div', { class: 'd-card' }, [
       section(t('description'), para(L(m.short))),
-      section(t('activeIngredient'), para(m.wirkstoff)),
+      section(t('activeIngredient'), para(L(m.wirkstoff))),
       section(t('form'), para(L(m.form))),
       section(t('mechanism'), para(L(m.mech))),
       section(t('goodFor'), ul(m.uses[state.lang] || m.uses.de)),
@@ -411,10 +423,13 @@
   var LIVE = { entries: [], news: [], status: null, online: navigator.onLine !== false };
   function autoMed(e) {
     var tr = e.tr || {}, de = (e.t.de && e.t.de.uses) || (tr.de && tr.de.uses), fa = tr.fa && tr.fa.uses;
-    function first(p) { return p ? (p[0].length < 45 && p[1] ? p[0] + ' ' + p[1].replace(/^• /, '') : p[0]).replace(/:$/, '') : null; }
+    function first(p) {
+      if (e.src !== 'EMA' && p) p = p.filter(function (s) { return /tradition|سنتی/i.test(s) && s.length > 60; }).slice(0, 1).concat(p); // Pflanzen: Anwendung statt Botanik
+      return p ? ((p[0].length < 45 && p[1]) || (p[1] && p[1].slice(0, 2) === '• ') ? p[0] + ' ' + p[1].replace(/^• /, '') : p[0]).replace(/[:;]$/, '') : null;
+    }
     var en = first(e.t.en.uses), herb = e.src !== 'EMA', nm = { de: herb ? e.inn.de || e.name : e.name, en: e.name, fa: e.inn.fa && herb ? e.inn.fa : e.name };
     var inn = { de: e.inn.de || e.inn.en, en: e.inn.en, fa: e.inn.fa || e.inn.en };
-    return { id: e.id, auto: e, cat: e.cat, color: catById(e.cat).color, rx: e.rx, name: nm, cls: herb ? { de: X.de.herbal, en: X.en.herbal, fa: X.fa.herbal } : inn, inn: inn, short: { de: first(de) || en, en: en, fa: first(fa) || en }, wirkstoff: e.inn.en, form: '' };
+    return { id: e.id, auto: e, cat: e.cat, color: catById(e.cat).color, rx: e.rx, name: nm, cls: herb ? { de: X.de.herbal, en: X.en.herbal, fa: X.fa.herbal } : inn, inn: inn, short: { de: first(de) || en, en: en, fa: first(fa) || en }, wirkstoff: inn, form: '' };
   }
   function isNew(e) { return Date.now() - new Date(e.approved).getTime() < 365 * 864e5; }
   function pic(m, cls) {
@@ -449,9 +464,12 @@
     if (lang === 'en') { if (!en) return null; kids.push(textBlock(en)); }
     else if (off) kids.push(textBlock(off));
     else {
-      if (own) { kids.push(textBlock(own)); kids.push(el('p', { class: 'off-note', text: x('own') })); }
-      if (!en) { if (!own) return null; }
-      else { kids.push(el('p', { class: 'off-note', text: lang === 'de' && e.checks.indexOf(k) !== -1 ? x('mismatch') : x('enOnly') })); kids.push(textBlock(en, true)); }
+      if (own) {
+        kids.push(textBlock(own));
+        if (en && (e.tr.auto || []).indexOf(lang + '.' + k) !== -1) kids.push(el('details', { class: 'orig' }, [el('summary', { text: x('orig') }), textBlock(en, true)]));
+      }
+      else if (!en) return null;
+      else { kids.push(el('p', { class: 'off-note', text: x('enOnly') })); kids.push(textBlock(en, true)); }
     }
     return el('section', { class: 'd-sec' + (k === 'risk' ? ' warn-sec' : '') }, [el('h3', { class: 'd-h' + (k === 'risk' ? ' warn-h' : ''), text: (k === 'risk' ? '⚠️ ' : '') + x(k) })].concat(kids));
   }
@@ -465,8 +483,10 @@
   function AutoDetail(m) {
     var e = m.auto, R = x('rows');
     function row(k, v) { return v ? el('div', { class: 'fact' }, [el('span', { class: 'fact-k', text: R[k] }), el('span', { class: 'fact-v', text: v })]) : null; }
+    var mine = state.lang !== 'en' && e.tr && e.tr[state.lang], byMachine = mine && (e.tr.auto || []).some(function (a) { return a.slice(0, 2) === state.lang; });
     var body = el('div', { class: 'd-card' }, [
       officialSection(e, 'uses'), officialSection(e, 'how'), el('p', { class: 'dose-note', text: x('dose') }), officialSection(e, 'mech'), officialSection(e, 'risk'),
+      mine ? el('p', { class: 'off-note', text: x(byMachine ? 'ownAuto' : 'own') }) : null,
       el('div', { class: 'facts' }, [row('inn', L(m.inn)), row('approved', e.src === 'EMA' ? fmtDate(e.approved) : null), row('stand', fmtDate(e.updated)), row('holder', e.holder), row('atc', e.atc)]),
       e.monitored ? el('p', { class: 'off-note', text: x('monitored') }) : null,
       state.lang === 'de' && e.checks.indexOf('old') !== -1 ? el('p', { class: 'off-note', text: x('old') }) : null,
@@ -486,6 +506,9 @@
     if (n.reason) return x('reason')[n.reason] || n.reason;
     var c = catById(n.cat); return c.id === n.cat ? L(c) : '';
   }
+  function newsInn(n) { return (n.loc && n.loc[state.lang]) || n.inn; }
+  // Handelsnamen bleiben, Wirkstoff- und Pflanzennamen erscheinen in der gewaehlten Sprache
+  function newsName(n) { return n.inn && n.name.toLowerCase().indexOf(n.inn.toLowerCase()) === 0 ? newsInn(n) : n.name; }
   function openNews(n) { if (n.ref && medById(n.ref)) openMed(n.ref); else go('news'); }
   function NewsItem(n, compact) {
     var known = n.ref && medById(n.ref);
@@ -493,8 +516,8 @@
       el('span', { class: 'news-ico', 'aria-hidden': 'true', text: ICON[n.type] || '•' }),
       el('div', { class: 'news-main' }, [
         el('div', { class: 'news-meta', text: (x('types')[n.type] || '') + ' · ' + fmtDate(n.date) }),
-        known && !compact ? el('button', { class: 'news-name', onclick: function () { openMed(n.ref); }, text: n.name }) : el('div', { class: 'news-name', text: n.name }),
-        el('div', { class: 'news-sub', text: [n.inn && n.inn.toLowerCase() !== n.name.toLowerCase() ? n.inn : null, newsDetail(n), n.firm].filter(Boolean).join(' · ') }),
+        known && !compact ? el('button', { class: 'news-name', onclick: function () { openMed(n.ref); }, text: newsName(n) }) : el('div', { class: 'news-name', text: newsName(n) }),
+        el('div', { class: 'news-sub', text: [n.inn && n.inn.toLowerCase() !== n.name.toLowerCase() ? newsInn(n) : null, newsDetail(n), n.firm].filter(Boolean).join(' · ') }),
         el('a', { class: 'news-link', href: n.url, target: '_blank', rel: 'noopener noreferrer', text: x('source') })
       ])
     ]);
@@ -514,7 +537,7 @@
     var i = Math.max(0, list.findIndex(function (n) { return n.id === newsPos; })), swiped = false;
     function slide(n) {
       return el('button', { class: 'nb-line t-' + n.type, onclick: function () { if (!swiped) openNews(n); } }, [
-        el('span', { class: 'nb-type', text: (ICON[n.type] || '') + ' ' + x('types')[n.type] }), el('span', { class: 'nb-name', text: n.name }), el('span', { class: 'nb-date', text: fmtDate(n.date) })
+        el('span', { class: 'nb-type', text: (ICON[n.type] || '') + ' ' + x('types')[n.type] }), el('span', { class: 'nb-name', text: newsName(n) }), el('span', { class: 'nb-date', text: fmtDate(n.date) })
       ]);
     }
     var current = slide(list[i]), stage = el('div', { class: 'nb-stage' }, [current]);
@@ -831,7 +854,7 @@
     document.documentElement.dir = dir;
     root.innerHTML = '';
     root.appendChild(Header());
-    var main = el('main', { class: 'main' });
+    var main = el('main', { class: 'main' }, [LangBar()]);
     if (state.view === 'detail' && state.medId) {
       var m = medById(state.medId);
       main.appendChild(m ? MedDetail(m) : HomeView());

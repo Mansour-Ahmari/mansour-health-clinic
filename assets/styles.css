@@ -362,6 +362,7 @@ button.news-name{color:var(--teal);text-decoration:underline;text-underline-offs
 .auto-fig figcaption{font-size:12px;color:var(--muted);margin-top:8px;overflow-wrap:anywhere}
 .auto-fig a{color:var(--muted)}
 .off-text .d-p+.d-p,.off-text .d-ul+.d-p,.off-text .d-p+.d-ul{margin-top:9px}
+.orig{margin-top:10px}.orig summary{cursor:pointer;font-size:13.5px;font-weight:700;color:var(--teal);min-height:44px;display:flex;align-items:center}
 .off-text[dir="ltr"]{text-align:left;font-family:var(--font)}
 .off-note{font-size:13px;color:var(--muted);line-height:1.5;margin:9px 0}
 .dose-note{font-size:13.5px;font-weight:700;color:var(--warn-ink);background:var(--warn-bg);border-radius:10px;padding:10px 12px;margin:10px 0}
@@ -371,3 +372,10 @@ button.news-name{color:var(--teal);text-decoration:underline;text-underline-offs
 .fact-v{font-weight:600;text-align:end;overflow-wrap:anywhere;min-width:0}
 .foot-btn.tg{color:#1b7fae}
 @media(max-width:480px){.foot-btns{display:grid;grid-template-columns:1fr 1fr}.foot-btn{justify-content:center;padding:12px 8px;min-width:0}}
+
+/* Sprach-Umschalter */
+.langbar{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;direction:ltr;margin:12px auto 0;max-width:460px;padding:4px;border-radius:16px;background:#dfeaec}
+.lang-tab{min-height:44px;display:flex;align-items:center;justify-content:center;gap:7px;border-radius:12px;font-size:15px;font-weight:700;color:var(--teal-dark);transition:background .2s,color .2s}
+.lang-tab.on{background:var(--teal-dark);color:#fff;box-shadow:var(--shadow)}
+.lang-tab:active{transform:scale(.97)}
+.lang-flag{font-size:17px;line-height:1}

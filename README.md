@@ -25,7 +25,7 @@ Die App enthält kein Bearbeitungsformular. Inhalte werden in assets/data.js gep
 
 ## Recherche-Agent
 
-Der Agent läuft zweimal täglich bei GitHub (`.github/workflows/agent.yml`) und braucht keinen Computer und keine Schlüssel. Er übernimmt nur Originaltexte der EMA, FDA-Meldungen und Bilder mit freier Lizenz.
+Der Agent läuft zweimal täglich bei GitHub (`.github/workflows/agent.yml`) und braucht keinen Computer und keine Schlüssel. Er übernimmt nur Originaltexte der EMA, FDA-Meldungen und Bilder mit freier Lizenz. Die Übersetzungen (Deutsch, Farsi) stehen in `agent/memory.json` und können dort korrigiert werden; `agent/translate.mjs --apply` setzt sie ein.
 
 - Sofort starten: GitHub > Actions > Recherche-Agent > Run workflow
 - Pausieren: gleiche Seite > ... > Disable workflow

@@ -1,13 +1,13 @@
 /* Mansour Health Clinic – Recherche-Agent
    Holt neue und geaenderte Medikamente aus amtlichen Quellen, prueft sie und
-   schreibt data/*.json. Keine KI, keine erfundenen Texte: Es werden nur
-   Originaltexte der Behoerden uebernommen. Laeuft per .github/workflows/agent.yml */
+   schreibt data/*.json. Es werden nur
+   Originaltexte der Behoerden uebernommen. Uebersetzt wird danach in translate.mjs. Laeuft per .github/workflows/agent.yml */
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
-import { categoryFor, parseOverview, compareDose, clean, iso, textHash, HOSTS } from './lib.mjs';
+import { categoryFor, parseOverview, compareDose, clean, iso, HOSTS } from './lib.mjs';
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const P = (f) => path.join(ROOT, f);
@@ -280,9 +280,6 @@ await optional('FDA Neuzulassungen', async () => {
 
 /* ---------- Pruefen und schreiben ---------- */
 if (!first && entries.length < old.entries.length * 0.8) throw new Error('Zu viele Eintraege verschwunden, Abbruch ohne Aenderung');
-/* Uebersetzungen von Hand (Persisch, bei Pflanzen auch Deutsch): gelten nur, solange der amtliche Text unveraendert ist */
-const TR = read('agent/translations.json', {});
-for (const e of entries) { const x = TR[e.id]; if (x && x.h === textHash(e)) e.tr = { de: x.de || null, fa: x.fa || null }; else delete e.tr; }
 entries.sort((a, b) => b.approved.localeCompare(a.approved) || a.id.localeCompare(b.id));
 const items = [...added, ...news.items].filter((n) => n.date >= daysAgo(400)).sort((a, b) => b.date.localeCompare(a.date) || (b.found || '').localeCompare(a.found || '')).slice(0, NEWS_MAX);
 const write = (f, o) => { fs.mkdirSync(path.dirname(P(f)), { recursive: true }); fs.writeFileSync(P(f), JSON.stringify(o, null, 1) + '\n'); };

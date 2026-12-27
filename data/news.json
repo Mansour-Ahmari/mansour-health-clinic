@@ -9,7 +9,11 @@
    "inn": "vonoprazan",
    "cat": "magen",
    "ref": "vonoprazan",
-   "url": "https://medlineplus.gov/druginfo/meds/a624006.html"
+   "url": "https://medlineplus.gov/druginfo/meds/a624006.html",
+   "loc": {
+    "de": "Vonoprazan",
+    "fa": "وونوپرازان"
+   }
   },
   {
    "found": "2026-12-26",
@@ -20,7 +24,11 @@
    "inn": "insulin icodec",
    "cat": "diabetes",
    "ref": "ema-005978-awiqli",
-   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/awiqli"
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/awiqli",
+   "loc": {
+    "de": "Insulin icodec",
+    "fa": "انسولین آیکودک"
+   }
   },
   {
    "found": "2026-12-26",
@@ -30,7 +38,11 @@
    "name": "Emend",
    "inn": "aprepitant",
    "cat": "magen",
-   "url": "https://www.ema.europa.eu/en/medicines/human/shortages/emend-0"
+   "url": "https://www.ema.europa.eu/en/medicines/human/shortages/emend-0",
+   "loc": {
+    "de": "Aprepitant",
+    "fa": "آپرپیتانت"
+   }
   },
   {
    "found": "2026-12-26",
@@ -41,7 +53,11 @@
    "inn": "Linerixibat",
    "cat": "magen",
    "ref": "ema-006241-lynavoy",
-   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/lynavoy"
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/lynavoy",
+   "loc": {
+    "de": "Linerixibat",
+    "fa": "لینریکسی‌بات"
+   }
   },
   {
    "found": "2026-12-26",
@@ -52,7 +68,11 @@
    "inn": "obicetrapib hemicalcium",
    "cat": "herz",
    "ref": "ema-006516-ubeslo",
-   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ubeslo"
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ubeslo",
+   "loc": {
+    "de": "Obicetrapib",
+    "fa": "اوبی‌سترپیب"
+   }
   },
   {
    "found": "2026-12-26",
@@ -63,7 +83,11 @@
    "inn": "ezetimibe, obicetrapib hemicalcium",
    "cat": "herz",
    "ref": "ema-006517-evlarco",
-   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/evlarco"
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/evlarco",
+   "loc": {
+    "de": "Ezetimib, Obicetrapib",
+    "fa": "ازتیمیب، اوبی‌سترپیب"
+   }
   },
   {
    "found": "2026-12-26",
@@ -74,7 +98,11 @@
    "inn": "Lerodalcibep",
    "cat": "herz",
    "ref": "ema-006694-lyrokaul",
-   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/lyrokaul"
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/lyrokaul",
+   "loc": {
+    "de": "Lerodalcibep",
+    "fa": "لرودالسیبپ"
+   }
   },
   {
    "found": "2026-12-26",
@@ -84,7 +112,11 @@
    "name": "Dynastat",
    "inn": "parecoxib",
    "cat": "schmerz",
-   "url": "https://www.ema.europa.eu/en/medicines/human/shortages/dynastat"
+   "url": "https://www.ema.europa.eu/en/medicines/human/shortages/dynastat",
+   "loc": {
+    "de": "Parecoxib",
+    "fa": "پارکوکسیب"
+   }
   },
   {
    "found": "2026-12-26",
@@ -94,7 +126,11 @@
    "name": "NexoBrid",
    "inn": "concentrate of proteolytic enzymes enriched in bromelain",
    "cat": "haut",
-   "url": "https://www.ema.europa.eu/en/medicines/human/shortages/nexobrid"
+   "url": "https://www.ema.europa.eu/en/medicines/human/shortages/nexobrid",
+   "loc": {
+    "de": "Bromelain-reiches Enzymkonzentrat",
+    "fa": "کنسانتره آنزیمی غنی از بروملین"
+   }
   },
   {
    "found": "2026-12-26",
@@ -104,7 +140,11 @@
    "name": "Saxenda",
    "inn": "liraglutide",
    "cat": "diabetes",
-   "url": "https://www.ema.europa.eu/en/medicines/human/shortages/saxenda"
+   "url": "https://www.ema.europa.eu/en/medicines/human/shortages/saxenda",
+   "loc": {
+    "de": "Liraglutid",
+    "fa": "لیراگلوتاید"
+   }
   },
   {
    "found": "2026-12-26",
@@ -116,7 +156,11 @@
    "cat": "diabetes",
    "ref": "metformin",
    "reason": "Quality defect",
-   "url": "https://www.ema.europa.eu/en/medicines/dhpc/jentadueto"
+   "url": "https://www.ema.europa.eu/en/medicines/dhpc/jentadueto",
+   "loc": {
+    "de": "Linagliptin, Metformin",
+    "fa": "لیناگلیپتین، متفورمین"
+   }
   },
   {
    "found": "2026-12-26",
@@ -128,7 +172,11 @@
    "inn": "cetirizine",
    "cat": "allergie",
    "ref": "cetirizin",
-   "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99321"
+   "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99321",
+   "loc": {
+    "de": "Cetirizin",
+    "fa": "ستیریزین"
+   }
   },
   {
    "found": "2026-12-26",
@@ -139,7 +187,11 @@
    "inn": "liraglutide",
    "cat": "diabetes",
    "ref": "ema-006615-liraglutide-stada",
-   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/liraglutide-stada"
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/liraglutide-stada",
+   "loc": {
+    "de": "Liraglutid",
+    "fa": "لیراگلوتاید"
+   }
   },
   {
    "found": "2026-12-26",
@@ -149,7 +201,11 @@
    "name": "Azactam",
    "inn": "aztreonam",
    "cat": "antibiotika",
-   "url": "https://www.ema.europa.eu/en/medicines/human/shortages/azactam"
+   "url": "https://www.ema.europa.eu/en/medicines/human/shortages/azactam",
+   "loc": {
+    "de": "Aztreonam",
+    "fa": "آزترئونام"
+   }
   },
   {
    "found": "2026-12-26",
@@ -160,7 +216,11 @@
    "inn": "plozasiran sodium",
    "cat": "herz",
    "ref": "ema-006579-redemplo",
-   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/redemplo"
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/redemplo",
+   "loc": {
+    "de": "Plozasiran",
+    "fa": "پلوزاسیران"
+   }
   },
   {
    "found": "2026-12-26",
@@ -171,7 +231,11 @@
    "inn": "furosemide",
    "cat": "herz",
    "ref": "ema-006617-bopediat",
-   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/bopediat"
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/bopediat",
+   "loc": {
+    "de": "Furosemid",
+    "fa": "فوروزماید"
+   }
   },
   {
    "found": "2026-12-26",
@@ -182,7 +246,11 @@
    "inn": "semaglutide",
    "cat": "magen",
    "ref": "ema-006426-kayshild",
-   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/kayshild"
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/kayshild",
+   "loc": {
+    "de": "Semaglutid",
+    "fa": "سماگلوتاید"
+   }
   },
   {
    "found": "2026-12-26",
@@ -193,7 +261,11 @@
    "inn": "Fenugreek seed",
    "cat": "tee",
    "ref": "hmpc-fenugreek-seed",
-   "url": "https://www.ema.europa.eu/en/documents/herbal-summary/fenugreek-seed-assessment-report-summary-public-arsp_en.pdf"
+   "url": "https://www.ema.europa.eu/en/documents/herbal-summary/fenugreek-seed-assessment-report-summary-public-arsp_en.pdf",
+   "loc": {
+    "de": "Bockshornsamen",
+    "fa": "دانه شنبلیله"
+   }
   },
   {
    "found": "2026-12-26",
@@ -204,7 +276,11 @@
    "inn": "Rosemary leaf",
    "cat": "tee",
    "ref": "hmpc-rosemary-leaf",
-   "url": "https://www.ema.europa.eu/en/documents/herbal-summary/rosemary-leaf-assessment-report-summary-public-arsp_en.pdf"
+   "url": "https://www.ema.europa.eu/en/documents/herbal-summary/rosemary-leaf-assessment-report-summary-public-arsp_en.pdf",
+   "loc": {
+    "de": "Rosmarinblätter",
+    "fa": "برگ رزماری"
+   }
   },
   {
    "found": "2026-12-26",
@@ -215,7 +291,11 @@
    "inn": "Holy thistle (St. Benedict's thistle)",
    "cat": "tee",
    "ref": "hmpc-holy-thistle-st-benedict-s-thistle",
-   "url": "https://www.ema.europa.eu/en/documents/herbal-summary/holy-thistle-st-benedicts-thistle-assessment-report-summary-public-arsp_en.pdf"
+   "url": "https://www.ema.europa.eu/en/documents/herbal-summary/holy-thistle-st-benedicts-thistle-assessment-report-summary-public-arsp_en.pdf",
+   "loc": {
+    "de": "Benediktenkraut",
+    "fa": "خار مقدس"
+   }
   },
   {
    "found": "2026-12-26",
@@ -226,7 +306,11 @@
    "inn": "depemokimab",
    "cat": "atemwege",
    "ref": "ema-006446-exdensur",
-   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/exdensur"
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/exdensur",
+   "loc": {
+    "de": "Depemokimab",
+    "fa": "دپموکیماب"
+   }
   },
   {
    "found": "2026-12-26",
@@ -237,7 +321,11 @@
    "inn": "teplizumab",
    "cat": "diabetes",
    "ref": "ema-005496-teizeild",
-   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/teizeild"
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/teizeild",
+   "loc": {
+    "de": "Teplizumab",
+    "fa": "تپلیزوماب"
+   }
   },
   {
    "found": "2026-12-26",
@@ -248,7 +336,11 @@
    "inn": "insulin icodec, semaglutide",
    "cat": "diabetes",
    "ref": "ema-006279-kyinsu",
-   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/kyinsu"
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/kyinsu",
+   "loc": {
+    "de": "Insulin icodec, Semaglutid",
+    "fa": "انسولین آیکودک، سماگلوتاید"
+   }
   }
  ]
 }

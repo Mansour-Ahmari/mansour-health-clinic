@@ -23,13 +23,15 @@ jobs:
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
       - name: Quellen abfragen
         run: node agent/agent.mjs
+      - name: Uebersetzungen einsetzen
+        run: node agent/translate.mjs --apply
       - name: Daten und App pruefen
-        run: node --test tests/security.test.js tests/agent.test.mjs
+        run: node --test tests/security.test.js tests/agent.test.mjs tests/translate.test.mjs
       - name: Speichern
         run: |
           git config user.name "Recherche-Agent"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data agent/state.json assets/auto
+          git add data agent/state.json agent/memory.json assets/auto
           git commit -m "Recherche-Agent: Daten geprueft $(date -u +%F)"
           git pull --rebase origin main
           git push origin HEAD:main

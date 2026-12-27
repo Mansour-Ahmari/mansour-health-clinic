@@ -8,8 +8,8 @@
    "name": "Lynavoy",
    "inn": {
     "en": "Linerixibat",
-    "de": null,
-    "fa": null
+    "de": "Linerixibat",
+    "fa": "لینریکسی‌بات"
    },
    "atc": "A05AX",
    "holder": "GlaxoSmithKline Trading Services Limited",
@@ -73,7 +73,23 @@
     "de": null,
     "fa": {
      "uses": [
-      "برای بزرگسالان مبتلا به خارش شدید ناشی از تجمع صفرا (خارش کلستاتیک) که علت آن کلانژیت صفراوی اولیه است."
+      "Lynavoy دارویی است که در بزرگسالان برای درمان خارش کلستاتیک (خارش شدید ناشی از تجمع صفرا) به علت کلانژیت صفراوی اولیه به کار می‌رود.",
+      "کلانژیت صفراوی اولیه یک بیماری خودایمنی کبد است؛ یعنی دستگاه ایمنی (سیستم دفاعی طبیعی بدن) به‌تدریج به مجاری صفراوی کبد آسیب می‌زند. این مجاری صفرا (مایعی که به هضم چربی‌ها کمک می‌کند) را از کبد به روده می‌رسانند. وقتی مجاری آسیب ببینند، صفرا در کبد جمع می‌شود، به بافت کبد آسیب می‌زند و علائمی مانند خارش ایجاد می‌کند.",
+      "کلانژیت صفراوی اولیه بیماری نادری است و Lynavoy در ۱۲ نوامبر ۲۰۲۱ به‌عنوان «داروی یتیم» (دارویی برای بیماری‌های نادر) تعیین شد. اطلاعات بیشتر درباره این عنوان در وب‌سایت EMA موجود است.",
+      "Lynavoy حاوی ماده مؤثره لینریکسی‌بات است."
+     ],
+     "how": [
+      "Lynavoy فقط با نسخه پزشک قابل تهیه است و به شکل قرص عرضه می‌شود که دو بار در روز از راه دهان مصرف می‌شود.",
+      "اگر Lynavoy همراه با داروی متصل‌شونده به اسیدهای صفراوی (داروی دیگری برای درمان خارش کلستاتیک) مصرف شود، باید بین مصرف دو دارو حداقل ۴ ساعت فاصله باشد.",
+      "اگر پس از ۳ ماه مصرف روزانه Lynavoy بهبودی دیده نشود، پزشک باید درمان دیگری را در نظر بگیرد.",
+      "برای اطلاعات بیشتر درباره مصرف Lynavoy، بروشور دارو را بخوانید یا با پزشک یا داروساز خود تماس بگیرید."
+     ],
+     "mech": [
+      "ماده مؤثره Lynavoy، یعنی لینریکسی‌بات، عملکرد پروتئینی به نام انتقال‌دهنده اسید صفراوی ایلئوم (IBAT) را که در بخش پایانی روده کوچک (ایلئوم) قرار دارد مهار می‌کند. این پروتئین به انتقال اسیدهای صفراوی (جزء اصلی صفرا) از روده به خون و کبد کمک می‌کند. با مهار IBAT، اسیدهای صفراوی بیشتری از راه مدفوع دفع می‌شوند و مقدار آن‌ها در خون کاهش می‌یابد. در نتیجه خارش ناشی از کلانژیت صفراوی اولیه بهتر می‌شود. Lynavoy مواد دیگری را هم که گمان می‌رود در خارش نقش دارند کاهش می‌دهد."
+     ],
+     "risk": [
+      "برای فهرست کامل عوارض جانبی و محدودیت‌های Lynavoy، بروشور دارو را بخوانید.",
+      "شایع‌ترین عوارض جانبی Lynavoy (که ممکن است در بیش از ۱ نفر از هر ۱۰ نفر رخ دهد) اسهال و درد شکم است."
      ]
     }
    }
@@ -86,8 +102,8 @@
    "name": "Ubeslo",
    "inn": {
     "en": "obicetrapib hemicalcium",
-    "de": null,
-    "fa": null
+    "de": "Obicetrapib",
+    "fa": "اوبی‌سترپیب"
    },
    "atc": "C10AX22",
    "holder": "A. Menarini International Licensing S.A.",
@@ -148,7 +164,21 @@
     "de": null,
     "fa": {
      "uses": [
-      "برای بزرگسالان با کلسترول بالای خون (هیپرکلسترولمی اولیه) یا اختلال مختلط چربی خون، همراه با رژیم غذایی کاهنده کلسترول؛ همراه با استاتین یا در افرادی که نمی‌توانند استاتین مصرف کنند."
+      "Ubeslo دارویی است که در بزرگسالان برای درمان هیپرکلسترولمی اولیه (کلسترول بالای خون، مثلاً به علت یک اختلال ژنتیکی) یا دیس‌لیپیدمی مختلط (مقادیر غیرطبیعی چربی‌های مختلف خون از جمله کلسترول) به کار می‌رود. این دارو باید همراه با رژیم غذایی کاهنده کلسترول مصرف شود:",
+      "• همراه با یک استاتین (داروی کاهنده کلسترول) یا استاتین به‌همراه سایر داروهای کاهنده چربی خون، وقتی کلسترول LDL با وجود درمان با بالاترین دوز قابل تحمل استاتین همچنان بیش از حد بالا است. کلسترول LDL را اغلب «کلسترول بد» می‌نامند، زیرا مقدار بالای آن می‌تواند در دیواره سرخرگ‌ها رسوب کند و خطر بیماری‌های قلبی‌عروقی (قلب و رگ‌ها) را افزایش دهد؛",
+      "• به‌تنهایی یا همراه با سایر داروهای کاهنده چربی خون در افرادی که نمی‌توانند استاتین مصرف کنند.",
+      "Ubeslo حاوی ماده مؤثره اوبی‌سترپیب است."
+     ],
+     "how": [
+      "Ubeslo فقط با نسخه پزشک قابل تهیه است و به شکل قرصی عرضه می‌شود که یک بار در روز از راه دهان مصرف می‌شود.",
+      "برای اطلاعات بیشتر درباره مصرف Ubeslo، بروشور دارو را بخوانید یا با پزشک یا داروساز خود تماس بگیرید."
+     ],
+     "mech": [
+      "ماده مؤثره Ubeslo، یعنی اوبی‌سترپیب، فعالیت پروتئینی به نام CETP را که در جابه‌جایی کلسترول در خون نقش دارد مهار می‌کند. این کار مقدار کلسترول در دسترس کبد را کم می‌کند و باعث می‌شود کبد کلسترول LDL بیشتری از خون بردارد. در نتیجه مقدار کلسترول LDL خون کاهش می‌یابد."
+     ],
+     "risk": [
+      "برای فهرست کامل عوارض جانبی و محدودیت‌های Ubeslo، بروشور دارو را بخوانید.",
+      "شایع‌ترین عوارض جانبی Ubeslo (که ممکن است تا ۱ نفر از هر ۱۰ نفر را درگیر کند) شامل سرگیجه، سردرد، پرفشاری خون (فشار خون بالا)، درد شکم، افزایش قند (گلوکز) خون و افزایش کراتینین فسفوکیناز است؛ آنزیمی (پروتئینی) که هنگام آسیب عضله وارد خون می‌شود."
      ]
     }
    }
@@ -161,8 +191,8 @@
    "name": "Evlarco",
    "inn": {
     "en": "ezetimibe, obicetrapib hemicalcium",
-    "de": null,
-    "fa": null
+    "de": "Ezetimib, Obicetrapib",
+    "fa": "ازتیمیب، اوبی‌سترپیب"
    },
    "atc": "C10BA17",
    "holder": "A. Menarini International Licensing S.A.",
@@ -199,8 +229,7 @@
      "risk": [
       "For the full list of side effects and restrictions with Evlarco, see the package leaflet.",
       "The most common side effects with Evlarco (which may affect up to 1 in 10 people) include headache, dizziness, hypertension (high blood pressure), diarrhoea, abdominal (belly) pain, tiredness, increased levels of blood creatinine phosphokinase (an enzyme released into the blood when muscle is damaged) and increased levels of blood glucose (sugar).",
-      "When taken together with a statin, Evlarco must not be used during pregnancy or breast-feeding or by people with liver disease or those who have persistently high blood levels of liver enzymes called transaminases where the cause is unknown.",
-      "Evlarco (obicetrapib / ezetimibe) EMADOC-1829012207-62896"
+      "When taken together with a statin, Evlarco must not be used during pregnancy or breast-feeding or by people with liver disease or those who have persistently high blood levels of liver enzymes called transaminases where the cause is unknown."
      ],
      "stamp": null
     },
@@ -226,10 +255,34 @@
    },
    "img": null,
    "tr": {
-    "de": null,
+    "de": {
+     "risk": [
+      "Die vollständige Auflistung der Nebenwirkungen und Einschränkungen im Zusammenhang mit Evlarco ist der Packungsbeilage zu entnehmen.",
+      "Häufige Nebenwirkungen von Evlarco (die bis zu 1 von 10 Behandelten betreffen können) sind Kopfschmerzen, Schwindel, Hypertonie (hoher Blutdruck), Durchfall, Bauchschmerzen, Müdigkeit, erhöhte Blutwerte der Kreatinphosphokinase (ein Enzym, das bei Muskelschäden ins Blut freigesetzt wird) und erhöhte Blutzuckerwerte (Glukose).",
+      "Bei gemeinsamer Einnahme mit einem Statin darf Evlarco nicht während der Schwangerschaft oder Stillzeit angewendet werden, ebenso nicht bei Personen mit einer Lebererkrankung oder mit dauerhaft hohen Blutwerten bestimmter Leberenzyme (Transaminasen) unbekannter Ursache."
+     ]
+    },
     "fa": {
      "uses": [
-      "برای بزرگسالان با کلسترول بالای خون (هیپرکلسترولمی اولیه) یا اختلال مختلط چربی خون، همراه با رژیم غذایی کاهنده کلسترول."
+      "Evlarco دارویی است که در بزرگسالان برای درمان هیپرکلسترولمی اولیه (کلسترول بالای خون، مثلاً به علت یک اختلال ژنتیکی) یا دیس‌لیپیدمی مختلط (مقادیر غیرطبیعی چربی‌های مختلف خون از جمله کلسترول) به کار می‌رود. این دارو باید همراه با رژیم غذایی کاهنده کلسترول مصرف شود.",
+      "Evlarco در این موارد مصرف می‌شود:",
+      "• همراه با یک استاتین (داروی کاهنده کلسترول)، وقتی کلسترول LDL با وجود درمان با بالاترین دوز قابل تحمل استاتین به‌علاوه ازتیمیب همچنان بیش از حد بالا است.",
+      "کلسترول LDL را اغلب «کلسترول بد» می‌نامند، زیرا مقدار بالای آن می‌تواند در دیواره سرخرگ‌ها رسوب کند و خطر بیماری‌های قلبی‌عروقی (قلب و رگ‌ها) را افزایش دهد؛",
+      "• به‌تنهایی در افرادی که نمی‌توانند استاتین مصرف کنند، وقتی کلسترول LDL با مصرف ازتیمیب به‌تنهایی همچنان بیش از حد بالا است؛ یا",
+      "• در افرادی که هم‌اکنون داروهای حاوی اوبی‌سترپیب و ازتیمیب را جداگانه مصرف می‌کنند، با یا بدون استاتین.",
+      "Evlarco حاوی مواد مؤثره اوبی‌سترپیب و ازتیمیب است."
+     ],
+     "how": [
+      "Evlarco فقط با نسخه پزشک قابل تهیه است. این دارو به شکل قرصی عرضه می‌شود که یک بار در روز از راه دهان مصرف می‌شود.",
+      "برای اطلاعات بیشتر درباره مصرف Evlarco، بروشور دارو را بخوانید یا با پزشک یا داروساز خود تماس بگیرید."
+     ],
+     "mech": [
+      "Evlarco دو ماده مؤثره متفاوت دارد، اوبی‌سترپیب و ازتیمیب، که کلسترول LDL را از راه‌های مختلف کاهش می‌دهند. اوبی‌سترپیب فعالیت پروتئینی به نام CETP را که در جابه‌جایی کلسترول در خون نقش دارد مهار می‌کند. ازتیمیب فعالیت پروتئینی در روده به نام NPC1L1 را که در جذب کلسترول از غذا و صفرا نقش دارد مهار می‌کند. این دو اثر با هم مقدار کلسترولی را که به کبد می‌رسد یا در دسترس آن است کم می‌کنند؛ در نتیجه کبد کلسترول LDL بیشتری از خون برمی‌دارد و کلسترول LDL خون پایین می‌آید."
+     ],
+     "risk": [
+      "برای فهرست کامل عوارض جانبی و محدودیت‌های Evlarco، بروشور دارو را بخوانید.",
+      "شایع‌ترین عوارض جانبی Evlarco (که ممکن است تا ۱ نفر از هر ۱۰ نفر را درگیر کند) شامل سردرد، سرگیجه، پرفشاری خون (فشار خون بالا)، اسهال، درد شکم، خستگی، افزایش کراتینین فسفوکیناز خون (آنزیمی که هنگام آسیب عضله وارد خون می‌شود) و افزایش گلوکز (قند) خون است.",
+      "وقتی Evlarco همراه با استاتین مصرف می‌شود، نباید در دوران بارداری یا شیردهی، یا در افراد مبتلا به بیماری کبد یا کسانی که آنزیم‌های کبدی خونشان (ترانس‌آمینازها) به علت نامشخص پیوسته بالا است مصرف شود."
      ]
     }
    }
@@ -242,8 +295,8 @@
    "name": "Lyrokaul",
    "inn": {
     "en": "Lerodalcibep",
-    "de": null,
-    "fa": null
+    "de": "Lerodalcibep",
+    "fa": "لرودالسیبپ"
    },
    "atc": "C10AX19",
    "holder": "LIB Therapeutics B.V.",
@@ -306,7 +359,22 @@
     "de": null,
     "fa": {
      "uses": [
-      "برای کاهش کلسترول LDL («کلسترول بد») در بزرگسالان با هیپرکلسترولمی اولیه یا اختلال مختلط چربی خون، همراه با رژیم غذایی کاهنده کلسترول."
+      "Lyrokaul دارویی برای کاهش نوعی کلسترول خون به نام «لیپوپروتئین کم‌چگال» (LDL یا کلسترول «بد») است. این دارو در بزرگسالان برای درمان هیپرکلسترولمی اولیه (کلسترول بالای خون به علت یک اختلال ژنتیکی) یا دیس‌لیپیدمی مختلط (مقادیر غیرطبیعی چربی‌های مختلف از جمله کلسترول) به کار می‌رود و باید همراه با رژیم غذایی کاهنده کلسترول مصرف شود. Lyrokaul در این موارد مصرف می‌شود:",
+      "• همراه با یک استاتین (داروی کاهنده کلسترول) یا استاتین به‌همراه سایر داروها، وقتی کلسترول LDL با وجود درمان با بالاترین دوز استاتینی که بیمار می‌تواند مصرف کند همچنان بیش از حد بالا است.",
+      "• به‌تنهایی یا همراه با سایر داروهای کاهنده کلسترول در افرادی که نمی‌توانند استاتین مصرف کنند.",
+      "Lyrokaul حاوی ماده مؤثره لرودالسیبپ است."
+     ],
+     "how": [
+      "Lyrokaul یک بار در ماه به‌صورت تزریق زیر پوست شکم یا قسمت بالایی جلوی ران تجویز می‌شود. اگر تزریق را کادر درمان یا مراقب بیمار انجام دهد، می‌توان آن را در پشت بازو نیز تزریق کرد. بیمار یا مراقب او می‌تواند پس از آموزش مناسب دارو را خودش تزریق کند.",
+      "این دارو فقط با نسخه پزشک قابل تهیه است.",
+      "برای اطلاعات بیشتر درباره مصرف Lyrokaul، بروشور دارو را بخوانید یا با پزشک یا داروساز خود تماس بگیرید."
+     ],
+     "mech": [
+      "سلول‌های کبد گیرنده‌هایی دارند که کلسترول LDL را از خون برمی‌دارند. اما پروتئینی به نام PCSK9 به این گیرنده‌ها می‌چسبد و باعث تجزیه آن‌ها می‌شود. ماده مؤثره Lyrokaul، یعنی لرودالسیبپ، طوری طراحی شده که به PCSK9 متصل شود و مانع اثر آن بر گیرنده‌های کلسترول شود. به این ترتیب گیرنده‌های بیشتری برای برداشتن کلسترول LDL باقی می‌مانند و مقدار کلسترول LDL خون کاهش می‌یابد."
+     ],
+     "risk": [
+      "برای فهرست کامل عوارض جانبی و محدودیت‌های Lyrokaul، بروشور دارو را بخوانید.",
+      "شایع‌ترین عوارض جانبی Lyrokaul (که ممکن است تا ۱ نفر از هر ۱۰ نفر را درگیر کند) شامل واکنش‌های محل تزریق مانند قرمزی و کبودی است."
      ]
     }
    }
@@ -393,7 +461,24 @@
     "de": null,
     "fa": {
      "uses": [
-      "همراه با رژیم غذایی و ورزش، برای بزرگسالان و کودکان از ۱۰ سالگی مبتلا به دیابت نوع ۲."
+      "Liraglutide STADA دارویی است که علاوه بر رژیم غذایی و ورزش، در بزرگسالان و کودکان از ۱۰ سالگی مبتلا به دیابت نوع ۲ به کار می‌رود. Liraglutide STADA به این صورت مصرف می‌شود:",
+      "• به‌تنهایی، وقتی مصرف متفورمین (داروی دیگری برای دیابت نوع ۲) توصیه نمی‌شود؛",
+      "• به‌عنوان داروی «کمکی» در کنار سایر داروهای دیابت.",
+      "Liraglutide STADA حاوی ماده مؤثره لیراگلوتاید و یک «داروی هیبرید» است؛ یعنی شبیه یک داروی مرجع با همان ماده مؤثره است. داروی مرجع Liraglutide STADA داروی Victoza است.",
+      "تفاوت Liraglutide STADA با Victoza در روش ساخت ماده مؤثره است. ماده مؤثره Victoza با استفاده از سلول‌های زنده ساخته می‌شود، در حالی که در Liraglutide STADA با فرایندهای شیمیایی تولید می‌شود."
+     ],
+     "how": [
+      "Liraglutide STADA فقط با نسخه پزشک قابل تهیه است. این دارو محلول تزریقی در قلم‌های آماده تزریق است و یک بار در روز زیر پوست شکم، ران یا بازو تزریق می‌شود.",
+      "Liraglutide STADA را می‌توان با غذا یا بدون غذا و ترجیحاً هر روز در ساعت ثابتی مصرف کرد. درمان معمولاً با دوز کم شروع می‌شود. پس از حداقل یک هفته، پزشک برای کنترل بهتر قند خون دوز را افزایش می‌دهد. در برخی موارد، بسته به میزان اثر درمان، ممکن است دوز در فواصل هفتگی باز هم افزایش یابد.",
+      "وقتی Liraglutide STADA به درمان فعلی با متفورمین، تیازولیدین‌دیون یا مهارکننده هم‌انتقال‌دهنده سدیم-گلوکز ۲ (SGLT2i) اضافه می‌شود، نیازی به تغییر دوز این داروها نیست. وقتی Liraglutide STADA به درمان با سولفونیل‌اوره یا انسولین اضافه می‌شود، پزشک باید کاهش دوز داروی دیگر را در نظر بگیرد تا خطر هیپوگلیسمی (افت قند خون) کمتر شود.",
+      "برای اطلاعات بیشتر درباره مصرف Liraglutide STADA، بروشور دارو را بخوانید یا با پزشک یا داروساز خود تماس بگیرید."
+     ],
+     "mech": [
+      "دیابت نوع ۲ بیماری‌ای است که در آن لوزالمعده (پانکراس) به اندازه کافی انسولین برای کنترل گلوکز (قند) خون نمی‌سازد یا بدن نمی‌تواند از انسولین به‌طور مؤثر استفاده کند. ماده مؤثره Liraglutide STADA، یعنی لیراگلوتاید، یک «مقلد اینکرتین» است؛ یعنی مانند اینکرتین‌ها (هورمون‌های تولیدشده در روده) عمل می‌کند و از جمله مقدار انسولینی را که پانکراس در پاسخ به غذا آزاد می‌کند افزایش می‌دهد. این کار به کنترل قند خون کمک می‌کند."
+     ],
+     "risk": [
+      "برای فهرست کامل عوارض جانبی و محدودیت‌های Liraglutide STADA، بروشور دارو را بخوانید.",
+      "شایع‌ترین عوارض جانبی Liraglutide STADA (که ممکن است در بیش از ۱ نفر از هر ۱۰ نفر رخ دهد) شامل تهوع و اسهال است. این عوارض معمولاً چند روز یا چند هفته پس از شروع درمان برطرف می‌شوند."
      ]
     }
    }
@@ -406,8 +491,8 @@
    "name": "Redemplo",
    "inn": {
     "en": "plozasiran sodium",
-    "de": null,
-    "fa": null
+    "de": "Plozasiran",
+    "fa": "پلوزاسیران"
    },
    "atc": "C10AX",
    "holder": "Arrowhead Pharmaceuticals Ireland Limited",
@@ -471,7 +556,22 @@
     "de": null,
     "fa": {
      "uses": [
-      "همراه با رژیم غذایی کم‌چرب، برای کاهش تری‌گلیسیرید خون در بزرگسالان مبتلا به سندرم شیلومیکرونمی خانوادگی (FCS)."
+      "Redemplo دارویی است که همراه با رژیم غذایی کم‌چرب برای کاهش نوعی چربی خون به نام تری‌گلیسیرید در بزرگسالان مبتلا به سندرم شیلومیکرونمی خانوادگی (FCS) به کار می‌رود. این بیماری ارثی باعث بالا رفتن تری‌گلیسیرید خون می‌شود. تری‌گلیسیرید در بخش‌های مختلف بدن جمع می‌شود و علائمی مانند درد شکم، رسوب چربی زیر پوست و پانکراتیت (التهاب لوزالمعده) ایجاد می‌کند.",
+      "FCS بیماری نادری است و Redemplo در ۱۹ ژوئیه ۲۰۲۱ به‌عنوان «داروی یتیم» (دارویی برای بیماری‌های نادر) تعیین شد. اطلاعات بیشتر درباره این عنوان در وب‌سایت EMA موجود است.",
+      "Redemplo حاوی ماده مؤثره پلوزاسیران است."
+     ],
+     "how": [
+      "Redemplo فقط با نسخه پزشک قابل تهیه است؛ درمان باید زیر نظر پزشکی شروع و دنبال شود که در درمان بیماران مبتلا به FCS تجربه دارد.",
+      "Redemplo به شکل محلول تزریقی در سرنگ‌های آماده تزریق عرضه می‌شود. این دارو هر سه ماه یک بار زیر پوست شکم، جلوی ران یا پشت بازو تزریق می‌شود.",
+      "بیماران یا مراقبان آن‌ها پس از آموزش می‌توانند Redemplo را خودشان تزریق کنند.",
+      "برای اطلاعات بیشتر درباره مصرف Redemplo، بروشور دارو را بخوانید یا با پزشک یا داروساز خود تماس بگیرید."
+     ],
+     "mech": [
+      "ماده مؤثره Redemplo، یعنی پلوزاسیران، یک RNA مداخله‌گر کوچک (siRNA) است؛ قطعه کوتاهی از ماده ژنتیکی ساخته‌شده در آزمایشگاه که به APOC3 متصل می‌شود و تولید آن را مهار می‌کند. APOC3 پروتئینی است که تجزیه چربی‌ها را کند می‌کند. Redemplo با مهار تولید این پروتئین، تری‌گلیسیرید خون و در نتیجه تجمع چربی در بدن را کاهش می‌دهد و انتظار می‌رود خطر پانکراتیت را کم کند."
+     ],
+     "risk": [
+      "برای فهرست کامل عوارض جانبی و محدودیت‌های Redemplo، بروشور دارو را بخوانید.",
+      "شایع‌ترین عارضه جانبی Redemplo (که ممکن است در بیش از ۱ نفر از هر ۱۰ نفر رخ دهد) هیپرگلیسمی (قند خون بالا) است. سایر عوارض شایع (که ممکن است تا ۱ نفر از هر ۱۰ نفر را درگیر کند) شامل سردرد، تهوع و واکنش‌های محل تزریق است."
      ]
     }
    }
@@ -554,10 +654,32 @@
     "page": "https://commons.wikimedia.org/wiki/File:Furosemide.svg"
    },
    "tr": {
-    "de": null,
+    "de": {
+     "how": [
+      "Bopediat ist nur auf ärztliche Verschreibung erhältlich. Das Arzneimittel wird einmal oder zweimal täglich gegeben, und die Tagesdosis richtet sich nach dem Gewicht des Kindes. Die Schmelztabletten werden in den Mund gelegt, wo sie sich auflösen. Sie können auch in Wasser gegeben und mit einer Spritze in den Mund verabreicht werden.",
+      "Weitere Informationen zur Anwendung von Bopediat entnehmen Sie der Packungsbeilage, oder wenden Sie sich an Ihren Arzt oder Ihr medizinisches Fachpersonal."
+     ]
+    },
     "fa": {
      "uses": [
-      "برای نوزادان و کودکان زیر ۱۸ سال: درمان ورم (ادم) ناشی از بیماری قلب، کلیه یا کبد و فشار خون بالا به علت بیماری مزمن کلیه."
+      "Bopediat در نوزادان و کودکان زیر ۱۸ سال برای درمان این موارد به کار می‌رود:",
+      "• ادم (ورم بدن) ناشی از مشکلات قلب، کلیه یا کبد؛",
+      "• فشار خون بالا ناشی از بیماری مزمن (طولانی‌مدت) کلیه.",
+      "Bopediat حاوی ماده مؤثره فوروزماید و یک «داروی هیبرید» است؛ یعنی شبیه یک داروی مرجع با همان ماده مؤثره است، اما تفاوت‌های مشخصی بین این دو وجود دارد.",
+      "Bopediat به شکل قرص‌های بازشونده در دهان (قرص‌هایی که در دهان حل می‌شوند) و با قدرت کمتر از داروی مرجع عرضه می‌شود تا بتوان آن را به کودکان خردسال داد.",
+      "داروی مرجع Bopediat داروی Lasilix Faible است."
+     ],
+     "how": [
+      "Bopediat فقط با نسخه پزشک قابل تهیه است. دارو یک یا دو بار در روز داده می‌شود و دوز روزانه به وزن کودک بستگی دارد. قرص در دهان گذاشته می‌شود تا حل شود. همچنین می‌توان قرص را در آب حل کرد و با سرنگ در دهان کودک ریخت.",
+      "برای اطلاعات بیشتر درباره مصرف Bopediat، بروشور دارو را بخوانید یا با پزشک یا کادر درمان خود تماس بگیرید."
+     ],
+     "mech": [
+      "ماده مؤثره Bopediat، یعنی فوروزماید، در کلیه‌ها اثر می‌کند و به بدن کمک می‌کند آب اضافی را دفع کند. این دارو از بازگشت سدیم و کلرید به خون جلوگیری می‌کند. سدیم و کلرید سپس آب بیشتری را به ادرار می‌کشند. فوروزماید با دفع آب اضافی به کاهش ورم و پایین آمدن فشار خون کمک می‌کند."
+     ],
+     "risk": [
+      "برای فهرست کامل عوارض جانبی و محدودیت‌های Bopediat، بروشور دارو را بخوانید.",
+      "شایع‌ترین عوارض جانبی Bopediat (که ممکن است در بیش از ۱ نفر از هر ۱۰ نفر رخ دهد) شامل به هم خوردن تعادل املاح خون، کم‌آبی بدن، هیپوولمی (کم بودن حجم خون و مایعات بدن)، افزایش کراتینین (نشانه‌ای از اینکه شاید کلیه‌ها درست کار نمی‌کنند)، بالا بودن تری‌گلیسیرید (نوعی چربی) خون و افت فشار خون وضعیتی (افت ناگهانی فشار خون هنگام ایستادن) است.",
+      "Bopediat نباید در کودکانی مصرف شود که پتاسیم یا سدیم خونشان بسیار پایین است، حجم خون و مایعات بدنشان کم است، انسداد مجاری ادراری یا آسیب مغزی ناشی از مشکلات کبدی دارند یا دچار کم‌آبی هستند. همچنین نباید در کودکان مبتلا به آنوری (ناتوانی کلیه‌ها در تولید ادرار) یا نارسایی حاد (ناگهانی) کلیه همراه با آنوری که به درمان با فوروزماید پاسخ نمی‌دهد مصرف شود. این دارو در کودکان مبتلا به مشکلات شدید کبد یا نارسایی شدید کلیه نیز نباید مصرف شود."
      ]
     }
    }
@@ -636,7 +758,20 @@
     "de": null,
     "fa": {
      "uses": [
-      "همراه با رژیم غذایی و فعالیت بدنی، برای بزرگسالان مبتلا به کبد چرب التهابی (MASH) بدون سیروز."
+      "Kayshild دارویی است که همراه با رژیم غذایی و فعالیت بدنی برای درمان بزرگسالان مبتلا به استئاتوهپاتیت مرتبط با اختلال متابولیک (MASH) بدون سیروز به کار می‌رود. MASH (که با نام NASH یا استئاتوهپاتیت غیرالکلی نیز شناخته می‌شود) بیماری‌ای است که بر اثر تجمع چربی در کبد ایجاد می‌شود و به التهاب و آسیب کبد می‌انجامد. Kayshild در بزرگسالانی مصرف می‌شود که بافت کبدشان به‌طور متوسط یا پیشرفته زخمی (فیبروزه) شده است (فیبروز کبد مرحله F2 یا F3).",
+      "Kayshild حاوی ماده مؤثره سماگلوتاید است."
+     ],
+     "how": [
+      "Kayshild فقط با نسخه پزشک قابل تهیه است و به شکل محلول تزریقی در قلم‌های آماده تزریق عرضه می‌شود. این دارو یک بار در هفته زیر پوست شکم، بازو یا ران تزریق می‌شود. درمان با دوز کم شروع می‌شود و در ۱۶ هفته اول هر ۴ هفته به‌تدریج افزایش می‌یابد تا به دوز توصیه‌شده برسد.",
+      "برای اطلاعات بیشتر درباره مصرف Kayshild، بروشور دارو را بخوانید یا با پزشک یا کادر درمان خود تماس بگیرید."
+     ],
+     "mech": [
+      "ماده مؤثره Kayshild، یعنی سماگلوتاید، مانند GLP-1 (یک هورمون طبیعی بدن) عمل می‌کند. سماگلوتاید با تقلید از GLP-1 بر گیرنده‌هایی در مغز که گرسنگی را کنترل می‌کنند اثر می‌گذارد؛ فرد کمتر احساس گرسنگی و پس از غذا بیشتر احساس سیری می‌کند و در نتیجه کمتر غذا می‌خورد و وزن کم می‌کند. هم‌زمان، سماگلوتاید کنترل قند خون را بهبود می‌دهد تا بدن از آن بهتر استفاده کند. این به بهبود مشکلات متابولیک زمینه‌ساز MASH مانند اضافه‌وزن یا چاقی، دیابت نوع ۲ و قند یا چربی بالای خون کمک می‌کند.",
+      "سماگلوتاید همچنین تجمع چربی در کبد و التهاب ناشی از بیماری را کاهش می‌دهد."
+     ],
+     "risk": [
+      "برای فهرست کامل عوارض جانبی و محدودیت‌های Kayshild، بروشور دارو را بخوانید.",
+      "شایع‌ترین عوارض جانبی Kayshild (که ممکن است در بیش از ۱ نفر از هر ۱۰ نفر رخ دهد) شامل عوارض معده و روده مانند تهوع، اسهال، یبوست و استفراغ، و نیز احساس خستگی است."
      ]
     }
    }
@@ -650,7 +785,7 @@
    "inn": {
     "en": "Fenugreek seed",
     "de": "Bockshornsamen",
-    "fa": null
+    "fa": "دانه شنبلیله"
    },
    "atc": null,
    "holder": null,
@@ -703,28 +838,60 @@
    "tr": {
     "de": {
      "uses": [
-      "Traditionell angewendet bei vorübergehender Appetitlosigkeit und äußerlich bei leichten Hautentzündungen."
+      "Bockshornsamen ist die gebräuchliche Bezeichnung für den Samen der Pflanze Trigonella foenum-graecum L.",
+      "Arzneimittel mit Bockshornsamen enthalten die getrockneten Samen zerkleinert, pulverisiert oder als Dick- oder Trockenextrakt. Für Dick- oder Trockenextrakte wird das Pflanzenmaterial in ein Lösungsmittel gegeben, das Inhaltsstoffe herauslöst, sodass ein flüssiger Extrakt entsteht. Anschließend wird das Lösungsmittel teilweise oder vollständig verdampft.",
+      "Pflanzliche Arzneimittel mit diesen Zubereitungen aus Bockshornsamen gibt es meist als Tee zum Trinken oder zum Auftragen auf die Haut oder in fester Form zum Einnehmen.",
+      "Zubereitungen aus Bockshornsamen werden traditionell bei vorübergehender Appetitlosigkeit und zur symptomatischen Behandlung leichter Hautentzündungen (äußerliche Anwendung) verwendet.",
+      "Traditionelle medizinische Verwendung bedeutet, dass die Anwendung in diesem Anwendungsgebiet ausschließlich auf langjähriger medizinischer Verwendung beruht und nicht auf Ergebnissen klinischer Studien."
      ],
      "risk": [
+      "Genaue Hinweise zur Einnahme und dazu, wer das Arzneimittel anwenden kann, stehen in der Packungsbeilage.",
       "Nicht anwenden:",
-      "• bei Kindern und Jugendlichen unter 18 Jahren",
-      "• in Schwangerschaft und Stillzeit",
-      "• bei Allergie gegen Bockshornklee, Erdnuss, Soja oder andere Hülsenfrüchte",
-      "Bei Diabetes-Behandlung den Blutzucker eng kontrollieren.",
-      "Zum Arzt, wenn Beschwerden bei Einnahme länger als 2 Wochen oder auf der Haut länger als 1 Woche anhalten."
+      "• bei Kindern und Jugendlichen unter 18 Jahren.",
+      "• wenn Sie schwanger sind oder Ihr Kind stillen.",
+      "• wenn Sie allergisch gegen Bockshornklee, Erdnuss, Soja oder andere Pflanzen der Familie Fabaceae (Hülsenfrüchtler) sind.",
+      "Wenden Sie sich an einen Arzt oder Apotheker:",
+      "• wenn die Beschwerden bei Einnahme des Arzneimittels länger als 2 Wochen anhalten.",
+      "• wenn die Beschwerden bei Anwendung auf der Haut (äußerliche Anwendung) länger als 1 Woche anhalten oder sich verschlimmern.",
+      "Bei Einnahme kann Bockshornsamen den Blutzucker senken. Bei Patienten, die wegen Diabetes mellitus behandelt werden, sollte der Blutzucker deshalb engmaschig kontrolliert werden.",
+      "Zum Zeitpunkt der Bewertung waren in der Fachliteratur keine Wechselwirkungen mit anderen Arzneimitteln beschrieben.",
+      "Bei der Anwendung dieses Arzneimittels können Nebenwirkungen auftreten.",
+      "Bei Einnahme:",
+      "• Magen-Darm-Beschwerden wie Blähungen und Durchfall können auftreten.",
+      "Bei Einnahme oder bei Anwendung auf der Haut (äußerliche Anwendung):",
+      "• Allergische Reaktionen (Schwellung des Gesichts, pfeifende Atmung) oder Asthma und allergischer Schnupfen können auftreten.",
+      "Die Häufigkeit dieser Nebenwirkungen ist nicht bekannt.",
+      "Risiko einer Überdosierung:",
+      "• Hohe Dosen von Bockshornsamen-Pulver (mehr als 25 g pro Tag) haben Berichten zufolge leichte Magen-Darm-Beschwerden wie Durchfall und Blähungen verursacht."
      ]
     },
     "fa": {
      "uses": [
-      "به طور سنتی برای بی‌اشتهایی موقت و به صورت موضعی برای التهاب‌های خفیف پوست."
+      "شنبلیله نام رایج دانه گیاه Trigonella foenum-graecum L. است.",
+      "فرآورده‌های دارویی شنبلیله حاوی دانه خشک به شکل خردشده (به قطعات ریز)، پودرشده یا عصاره نرم یا خشک هستند. برای تهیه عصاره نرم یا خشک، ماده گیاهی را در حلال قرار می‌دهند تا ترکیبات آن حل شود و عصاره مایع به دست آید. سپس حلال به‌طور کامل یا جزئی تبخیر می‌شود تا عصاره نرم یا خشک حاصل شود.",
+      "داروهای گیاهی حاوی این فرآورده‌های شنبلیله معمولاً به شکل دمنوش برای نوشیدن یا استفاده روی پوست، یا به شکل جامد خوراکی عرضه می‌شوند.",
+      "فرآورده‌های شنبلیله به‌طور سنتی برای بی‌اشتهایی موقت و برای درمان علامتی التهاب‌های خفیف پوست (مصرف خارجی) به کار می‌روند.",
+      "مصرف دارویی سنتی یعنی کاربرد دارو در این مورد فقط بر پایه سابقه طولانی مصرف است و بر نتایج مطالعات بالینی استوار نیست."
      ],
      "risk": [
-      "مصرف نشود:",
-      "• در کودکان و نوجوانان زیر ۱۸ سال",
-      "• در بارداری و شیردهی",
-      "• در صورت آلرژی به شنبلیله، بادام‌زمینی، سویا یا سایر حبوبات",
-      "در درمان دیابت، قند خون باید به‌دقت کنترل شود.",
-      "اگر علائم هنگام مصرف خوراکی بیش از ۲ هفته یا روی پوست بیش از ۱ هفته ادامه یافت، به پزشک مراجعه کنید."
+      "دستور دقیق مصرف و اینکه چه کسانی می‌توانند این دارو را مصرف کنند در بروشور همراه دارو آمده است.",
+      "در این موارد مصرف نکنید:",
+      "• در کودکان و نوجوانان زیر ۱۸ سال.",
+      "• اگر باردار هستید یا به فرزندتان شیر می‌دهید.",
+      "• اگر به شنبلیله، بادام‌زمینی، سویا یا سایر گیاهان خانواده Fabaceae (حبوبات) حساسیت دارید.",
+      "در این موارد با پزشک یا داروساز مشورت کنید:",
+      "• اگر هنگام مصرف خوراکی دارو علائم شما بیش از ۲ هفته ادامه یابد.",
+      "• اگر هنگام استفاده روی پوست (مصرف خارجی) علائم شما بیش از ۱ هفته ادامه یابد یا بدتر شود.",
+      "شنبلیله در مصرف خوراکی ممکن است قند خون را پایین بیاورد؛ بنابراین در بیمارانی که برای دیابت درمان می‌شوند، قند خون باید به‌دقت کنترل شود.",
+      "تا زمان این ارزیابی، هیچ تداخلی با داروهای دیگر در منابع علمی گزارش نشده است.",
+      "ممکن است هنگام مصرف این دارو دچار برخی عوارض جانبی شوید.",
+      "در مصرف خوراکی:",
+      "• ممکن است ناراحتی‌های گوارشی مانند نفخ و اسهال رخ دهد.",
+      "در مصرف خوراکی یا استفاده روی پوست (مصرف خارجی):",
+      "• ممکن است واکنش‌های آلرژیک (ورم صورت، خس‌خس سینه) یا آسم و رینیت آلرژیک رخ دهد.",
+      "میزان شیوع این عوارض مشخص نیست.",
+      "خطر مصرف بیش از حد:",
+      "• گزارش شده است که مقدار زیاد پودر شنبلیله (بیش از ۲۵ گرم در روز) باعث علائم خفیف گوارشی مانند اسهال و نفخ می‌شود."
      ]
     }
    }
@@ -738,7 +905,7 @@
    "inn": {
     "en": "Holy thistle (St. Benedict's thistle)",
     "de": "Benediktenkraut",
-    "fa": null
+    "fa": "خار مقدس"
    },
    "atc": null,
    "holder": null,
@@ -782,28 +949,42 @@
    "tr": {
     "de": {
      "uses": [
-      "Traditionell angewendet bei vorübergehender Appetitlosigkeit, Verdauungsbeschwerden und leichten Krämpfen im Magen-Darm-Bereich."
+      "Benediktenkraut ist die gebräuchliche Bezeichnung für die oberirdischen Teile der Pflanze Cnicus benedictus L.",
+      "Arzneimittel mit Benediktenkraut enthalten die getrockneten oberirdischen Pflanzenteile zerkleinert, pulverisiert, als Flüssigextrakt oder als Tinktur. Für Flüssigextrakte und Tinkturen wird das Pflanzenmaterial in ein Lösungsmittel (z. B. Ethanol) gegeben, das die Inhaltsstoffe herauslöst.",
+      "Pflanzliche Arzneimittel mit Zubereitungen aus Benediktenkraut gibt es meist als Tee zum Trinken sowie in flüssiger oder fester Form zum Einnehmen.",
+      "Zubereitungen aus Benediktenkraut werden traditionell bei vorübergehender Appetitlosigkeit und zur Linderung von Verdauungsbeschwerden und leichten Krämpfen im Magen-Darm-Bereich verwendet. Traditionelle medizinische Verwendung bedeutet, dass die Anwendung in diesem Anwendungsgebiet ausschließlich auf langjähriger medizinischer Verwendung beruht und nicht auf Ergebnissen klinischer Studien."
      ],
      "risk": [
+      "Genaue Hinweise zur Einnahme und dazu, wer das Arzneimittel anwenden kann, stehen in der Packungsbeilage.",
       "Nicht anwenden:",
-      "• bei Kindern und Jugendlichen unter 18 Jahren",
-      "• in Schwangerschaft und Stillzeit",
-      "• bei Allergie gegen Benediktenkraut",
-      "Allergische Reaktionen sind möglich.",
-      "Zum Arzt, wenn die Beschwerden länger als 2 Wochen anhalten."
+      "• bei Kindern und Jugendlichen unter 18 Jahren.",
+      "• wenn Sie schwanger sind oder Ihr Kind stillen.",
+      "• wenn Sie allergisch gegen Benediktenkraut sind.",
+      "Wenden Sie sich an einen Arzt oder Apotheker, wenn die Beschwerden bei Anwendung des Arzneimittels länger als 2 Wochen anhalten.",
+      "Zum Zeitpunkt der Bewertung waren in der Fachliteratur keine Wechselwirkungen mit anderen Arzneimitteln beschrieben.",
+      "Bei der Anwendung dieses Arzneimittels können Nebenwirkungen auftreten.",
+      "Allergische Reaktionen können auftreten.",
+      "Die Häufigkeit dieser Nebenwirkungen ist nicht bekannt."
      ]
     },
     "fa": {
      "uses": [
-      "به طور سنتی برای بی‌اشتهایی موقت، سوءهاضمه و گرفتگی‌های خفیف دستگاه گوارش."
+      "خار مقدس نام رایج اندام‌های هوایی گیاه Cnicus benedictus L. است.",
+      "فرآورده‌های دارویی خار مقدس حاوی اندام‌های هوایی خشک گیاه به شکل خردشده (به قطعات ریز)، پودرشده، عصاره مایع یا تنتور هستند. برای تهیه عصاره مایع و تنتور، ماده گیاهی را در حلالی (مانند اتانول) قرار می‌دهند تا ترکیبات آن حل شود.",
+      "داروهای گیاهی حاوی اندام‌های هوایی خار مقدس معمولاً به شکل دمنوش برای نوشیدن و به شکل مایع یا جامد خوراکی عرضه می‌شوند.",
+      "فرآورده‌های اندام‌های هوایی خار مقدس به‌طور سنتی برای بی‌اشتهایی موقت و برای تسکین علائم سوءهاضمه و گرفتگی‌های خفیف دستگاه گوارش به کار می‌روند. مصرف دارویی سنتی یعنی کاربرد دارو در این مورد فقط بر پایه سابقه طولانی مصرف است و بر نتایج مطالعات بالینی استوار نیست."
      ],
      "risk": [
-      "مصرف نشود:",
-      "• در کودکان و نوجوانان زیر ۱۸ سال",
-      "• در بارداری و شیردهی",
-      "• در صورت آلرژی به این گیاه",
-      "واکنش‌های آلرژیک ممکن است رخ دهد.",
-      "اگر علائم بیش از ۲ هفته ادامه یافت، به پزشک مراجعه کنید."
+      "دستور دقیق مصرف و اینکه چه کسانی می‌توانند این دارو را مصرف کنند در بروشور همراه دارو آمده است.",
+      "در این موارد مصرف نکنید:",
+      "• در کودکان و نوجوانان زیر ۱۸ سال.",
+      "• اگر باردار هستید یا به فرزندتان شیر می‌دهید.",
+      "• اگر به خار مقدس حساسیت دارید.",
+      "اگر هنگام مصرف دارو علائم شما بیش از ۲ هفته ادامه یابد، با پزشک یا داروساز مشورت کنید.",
+      "تا زمان این ارزیابی، هیچ تداخلی با داروهای دیگر در منابع علمی گزارش نشده است.",
+      "ممکن است هنگام مصرف این دارو دچار برخی عوارض جانبی شوید.",
+      "ممکن است واکنش آلرژیک رخ دهد.",
+      "میزان شیوع این عوارض مشخص نیست."
      ]
     }
    }
@@ -817,7 +998,7 @@
    "inn": {
     "en": "Rosemary leaf",
     "de": "Rosmarinblätter",
-    "fa": null
+    "fa": "برگ رزماری"
    },
    "atc": null,
    "holder": null,
@@ -865,28 +1046,50 @@
    "tr": {
     "de": {
      "uses": [
-      "Traditionell angewendet bei Verdauungsbeschwerden und leichten Krämpfen im Magen-Darm-Bereich sowie bei leichten Muskel- und Gelenkschmerzen und leichten Durchblutungsstörungen."
+      "Rosmarinblätter ist die gebräuchliche Bezeichnung für die Blätter der Pflanze Rosmarinus officinalis L.",
+      "Arzneimittel mit Rosmarinblättern enthalten die getrockneten Blätter ganz, zerkleinert oder pulverisiert.",
+      "Pflanzliche Arzneimittel mit diesen Zubereitungen aus Rosmarinblättern gibt es meist als Tee zum Trinken und als Badezusatz.",
+      "Zubereitungen aus Rosmarinblättern werden traditionell zur Linderung von Verdauungsbeschwerden und leichten Krämpfen im Magen-Darm-Bereich sowie bei leichten Muskel- und Gelenkschmerzen und leichten peripheren Durchblutungsstörungen verwendet. Traditionelle medizinische Verwendung bedeutet, dass die Anwendung in diesem Anwendungsgebiet ausschließlich auf langjähriger medizinischer Verwendung beruht und nicht auf Ergebnissen klinischer Studien."
      ],
      "risk": [
+      "Genaue Hinweise zur Einnahme und dazu, wer das Arzneimittel anwenden kann, stehen in der Packungsbeilage.",
       "Nicht anwenden:",
-      "• bei Kindern und Jugendlichen unter 12 Jahren",
-      "• in Schwangerschaft und Stillzeit",
-      "• bei Allergie gegen Rosmarin",
-      "• bei Gallengangsverschluss, Gallenblasenentzündung, Gallensteinen oder Lebererkrankung",
-      "Nicht auf verletzte oder gereizte Haut auftragen."
+      "• bei Kindern und Jugendlichen unter 12 Jahren.",
+      "• wenn Sie schwanger sind oder Ihr Kind stillen.",
+      "• wenn Sie allergisch gegen Rosmarinblätter sind.",
+      "• wenn bei Ihnen ein Verschluss der Gallenwege, eine Gallenblasenentzündung, Gallensteine oder eine Lebererkrankung bekannt ist.",
+      "Nicht auf verletzter oder gereizter Haut anwenden.",
+      "Wenden Sie sich an einen Arzt oder Apotheker:",
+      "• wenn die Beschwerden bei Einnahme zur Linderung von Verdauungsbeschwerden und leichten Krämpfen im Magen-Darm-Bereich länger als 2 Wochen anhalten.",
+      "• wenn die Beschwerden bei Anwendung als Badezusatz gegen leichte Muskel- und Gelenkschmerzen und leichte periphere Durchblutungsstörungen länger als 4 Wochen anhalten oder sich verschlimmern.",
+      "Zum Zeitpunkt der Bewertung waren in der Fachliteratur keine Wechselwirkungen mit anderen Arzneimitteln beschrieben.",
+      "Bei der Anwendung dieses Arzneimittels können Nebenwirkungen auftreten.",
+      "Überempfindlichkeitsreaktionen wie eine Kontaktdermatitis können auftreten.",
+      "Die Häufigkeit dieser Nebenwirkung ist nicht bekannt."
      ]
     },
     "fa": {
      "uses": [
-      "به طور سنتی برای سوءهاضمه و گرفتگی‌های خفیف دستگاه گوارش و نیز دردهای خفیف عضلات و مفاصل و اختلالات جزئی گردش خون."
+      "برگ رزماری نام رایج برگ‌های گیاه Rosmarinus officinalis L. است.",
+      "فرآورده‌های دارویی برگ رزماری حاوی برگ خشک کامل، خردشده (به قطعات ریز) یا پودرشده هستند.",
+      "داروهای گیاهی حاوی این فرآورده‌های برگ رزماری معمولاً به شکل دمنوش برای نوشیدن و به‌عنوان افزودنی حمام عرضه می‌شوند.",
+      "فرآورده‌های برگ رزماری به‌طور سنتی برای تسکین علائم سوءهاضمه و گرفتگی‌های خفیف دستگاه گوارش و نیز برای تسکین دردهای خفیف عضلات و مفاصل و اختلالات خفیف گردش خون محیطی به کار می‌روند. مصرف دارویی سنتی یعنی کاربرد دارو در این مورد فقط بر پایه سابقه طولانی مصرف است و بر نتایج مطالعات بالینی استوار نیست."
      ],
      "risk": [
-      "مصرف نشود:",
-      "• در کودکان و نوجوانان زیر ۱۲ سال",
-      "• در بارداری و شیردهی",
-      "• در صورت آلرژی به رزماری",
-      "• در انسداد مجرای صفرا، التهاب کیسه صفرا، سنگ صفرا یا بیماری کبد",
-      "روی پوست زخمی یا تحریک‌شده استفاده نشود."
+      "دستور دقیق مصرف و اینکه چه کسانی می‌توانند این دارو را مصرف کنند در بروشور همراه دارو آمده است.",
+      "در این موارد مصرف نکنید:",
+      "• در کودکان و نوجوانان زیر ۱۲ سال.",
+      "• اگر باردار هستید یا به فرزندتان شیر می‌دهید.",
+      "• اگر به برگ رزماری حساسیت دارید.",
+      "• اگر انسداد مجرای صفراوی، التهاب کیسه صفرا، سنگ صفرا یا هرگونه بیماری کبد دارید.",
+      "روی پوست زخمی یا تحریک‌شده استفاده نکنید.",
+      "در این موارد با پزشک یا داروساز مشورت کنید:",
+      "• اگر هنگام مصرف خوراکی دارو برای تسکین سوءهاضمه و گرفتگی‌های خفیف دستگاه گوارش، علائم بیش از ۲ هفته ادامه یابد.",
+      "• اگر هنگام استفاده به‌عنوان افزودنی حمام برای تسکین دردهای خفیف عضلات و مفاصل و اختلالات خفیف گردش خون محیطی، علائم بیش از ۴ هفته ادامه یابد یا بدتر شود.",
+      "تا زمان این ارزیابی، هیچ تداخلی با داروهای دیگر در منابع علمی گزارش نشده است.",
+      "ممکن است هنگام مصرف این دارو دچار برخی عوارض جانبی شوید.",
+      "ممکن است واکنش حساسیتی مانند درماتیت تماسی رخ دهد.",
+      "میزان شیوع این عارضه مشخص نیست."
      ]
     }
    }
@@ -899,8 +1102,8 @@
    "name": "Exdensur",
    "inn": {
     "en": "depemokimab",
-    "de": null,
-    "fa": null
+    "de": "Depemokimab",
+    "fa": "دپموکیماب"
    },
    "atc": "R03DX12",
    "holder": "GlaxoSmithKline Trading Services Limited",
@@ -966,7 +1169,23 @@
     "de": null,
     "fa": {
      "uses": [
-      "برای آسم شدید از ۱۲ سالگی که با داروهای استنشاقی به‌خوبی کنترل نمی‌شود، و در بزرگسالان برای التهاب شدید بینی و سینوس‌ها همراه با پولیپ بینی."
+      "Exdensur دارویی است که برای درمان این موارد به کار می‌رود:",
+      "• آسم شدید در افراد ۱۲ ساله و بالاتر که آسمشان با کورتیکواستروئید استنشاقی به‌علاوه یک داروی دیگر آسم به‌خوبی کنترل نمی‌شود. این دارو فقط برای افرادی است که نوعی التهاب راه‌های هوایی به نام «التهاب نوع ۲» دارند که با مقدار بالای ائوزینوفیل‌ها (نوعی گلبول سفید مؤثر در التهاب) مشخص می‌شود. دارو علاوه بر درمان نگهدارنده مصرف می‌شود.",
+      "• التهاب شدید بینی و سینوس‌ها همراه با توده‌هایی (پولیپ) که راه هوایی بینی را مسدود می‌کنند (رینوسینوزیت مزمن همراه با پولیپ بینی). دارو در بزرگسالان علاوه بر کورتیکواستروئید داخل بینی مصرف می‌شود، وقتی کورتیکواستروئید خوراکی یا تزریقی، با یا بدون جراحی، به اندازه کافی مؤثر نبوده است.",
+      "Exdensur حاوی ماده مؤثره دپموکیماب است."
+     ],
+     "how": [
+      "Exdensur فقط با نسخه پزشک قابل تهیه است و باید توسط پزشکی تجویز شود که در تشخیص و درمان آسم یا رینوسینوزیت مزمن همراه با پولیپ بینی تجربه دارد.",
+      "این دارو در قلم‌ها و سرنگ‌های آماده تزریق عرضه می‌شود و هر ۶ ماه یک بار زیر پوست، معمولاً در ران یا شکم، تزریق می‌شود. اگر پزشک یا پرستار مناسب بداند، بیمار یا مراقب او پس از آموزش می‌تواند دارو را خودش تزریق کند.",
+      "این دارو برای مصرف طولانی‌مدت است و پزشک باید به‌طور منظم بررسی کند که آیا ادامه درمان لازم است.",
+      "برای اطلاعات بیشتر درباره مصرف Exdensur، بروشور دارو را بخوانید یا با پزشک یا داروساز خود تماس بگیرید."
+     ],
+     "mech": [
+      "برخی بیماران مبتلا به انواعی از آسم و رینوسینوزیت مزمن همراه با پولیپ بینی، ائوزینوفیل بیش از حد تولید می‌کنند. پروتئینی به نام اینترلوکین-۵ (IL-5) تولید و بقای ائوزینوفیل‌ها را تحریک می‌کند. ماده مؤثره Exdensur، یعنی دپموکیماب، یک پادتن مونوکلونال (نوعی پروتئین) است که برای اتصال به IL-5 طراحی شده است. دپموکیماب با اتصال به این پروتئین فعالیت آن را مهار و تعداد ائوزینوفیل‌ها را کم می‌کند. این کار التهاب را کاهش می‌دهد و علائم بهتر می‌شوند."
+     ],
+     "risk": [
+      "برای فهرست کامل عوارض جانبی و محدودیت‌های Exdensur، بروشور دارو را بخوانید.",
+      "شایع‌ترین عوارض جانبی Exdensur (که ممکن است تا ۱ نفر از هر ۱۰ نفر را درگیر کند) واکنش‌های محل تزریق از جمله درد، قرمزی، ورم و خارش است."
      ]
     }
    }
@@ -979,8 +1198,8 @@
    "name": "Teizeild",
    "inn": {
     "en": "teplizumab",
-    "de": null,
-    "fa": null
+    "de": "Teplizumab",
+    "fa": "تپلیزوماب"
    },
    "atc": "A10XX01",
    "holder": "Sanofi Winthrop Industrie",
@@ -1044,7 +1263,23 @@
     "de": null,
     "fa": {
      "uses": [
-      "برای بزرگسالان و کودکان از ۸ سالگی با دیابت نوع ۱ در مرحله ۲، جهت به تأخیر انداختن پیشرفت بیماری به مرحله ۳."
+      "Teizeild داروی دیابتی است که برای درمان بزرگسالان و کودکان از ۸ سالگی با دیابت نوع ۱ در مرحله ۲ به کار می‌رود. هدف، به تأخیر انداختن پیشرفت بیماری به مرحله ۳ است.",
+      "در دیابت نوع ۱، دستگاه ایمنی (سیستم دفاعی طبیعی بدن) به سلول‌های تولیدکننده انسولین در پانکراس (سلول‌های بتا) حمله می‌کند. انسولین هورمونی است که مقدار گلوکز (قند) خون را تنظیم می‌کند. در مرحله ۲ بیماری، قند خون شروع به بالا رفتن می‌کند و غیرطبیعی می‌شود، زیرا پانکراس دیگر نمی‌تواند انسولین کافی تولید کند. علائم معمولاً در مرحله ۳ ظاهر می‌شوند؛ در این مرحله پانکراس انسولین کمتری تولید می‌کند و برای کنترل قند خون به درمان با انسولین نیاز است.",
+      "Teizeild حاوی ماده مؤثره تپلیزوماب است."
+     ],
+     "how": [
+      "Teizeild فقط با نسخه پزشک قابل تهیه است. چون ممکن است عوارض جانبی جدی مانند سندرم آزادسازی سیتوکین رخ دهد (بخش خطرات را در پایین ببینید)، دارو باید توسط کادر درمانی داده شود که به امکانات پزشکی برای درمان فوری این عوارض دسترسی دارد.",
+      "سندرم آزادسازی سیتوکین وضعیتی بالقوه خطرناک برای جان بیمار است که می‌تواند باعث تب، استفراغ، تنگی نفس، درد عضلات و مفاصل و افت فشار خون شود.",
+      "Teizeild به‌صورت انفوزیون (سرم) در ورید طی حداقل ۳۰ دقیقه داده می‌شود. دارو یک بار در روز به مدت ۱۴ روز پیاپی داده می‌شود. در ۵ روز اول درمان با Teizeild، داروهای دیگری برای کمک به پیشگیری از سندرم آزادسازی سیتوکین داده می‌شود. در صورت بروز برخی عوارض جانبی، ممکن است لازم باشد درمان با Teizeild موقتاً یا کاملاً قطع شود.",
+      "برای اطلاعات بیشتر درباره مصرف Teizeild، بروشور دارو را بخوانید یا با پزشک یا داروساز خود تماس بگیرید."
+     ],
+     "mech": [
+      "نحوه دقیق اثر Teizeild هنوز کاملاً شناخته نشده است. ماده مؤثره Teizeild، یعنی تپلیزوماب، یک پادتن مونوکلونال (نوعی پروتئین) است که برای اتصال به CD3، مولکولی روی سطح سلول‌های T، طراحی شده است. سلول‌های T سلول‌های ایمنی هستند که در حمله به سلول‌های بتای تولیدکننده انسولین در پانکراس نقش دارند. گمان می‌رود تپلیزوماب با اتصال به CD3 فعالیت سلول‌های T را تغییر می‌دهد؛ در نتیجه تخریب سلول‌های بتا کند می‌شود و پیشرفت بیماری به تأخیر می‌افتد."
+     ],
+     "risk": [
+      "برای فهرست کامل عوارض جانبی و محدودیت‌های Teizeild، بروشور دارو را بخوانید.",
+      "شایع‌ترین عوارض جانبی Teizeild (که ممکن است در بیش از ۱ نفر از هر ۱۰ نفر رخ دهد) شامل لنفوپنی (کم بودن لنفوسیت‌ها، نوعی گلبول سفید)، لکوپنی (کم بودن گلبول‌های سفید)، نوتروپنی (کم بودن نوتروفیل‌ها، نوعی گلبول سفید) و بثورات پوستی است.",
+      "برخی عوارض جانبی ممکن است جدی باشند. شایع‌ترین آن‌ها (که ممکن است تا ۱ نفر از هر ۱۰۰ نفر را درگیر کند) سندرم آزادسازی سیتوکین است."
      ]
     }
    }
@@ -1057,8 +1292,8 @@
    "name": "Kyinsu",
    "inn": {
     "en": "insulin icodec, semaglutide",
-    "de": null,
-    "fa": null
+    "de": "Insulin icodec, Semaglutid",
+    "fa": "انسولین آیکودک، سماگلوتاید"
    },
    "atc": "A10AE57",
    "holder": "Novo Nordisk A/S",
@@ -1098,10 +1333,44 @@
    },
    "img": null,
    "tr": {
-    "de": null,
+    "de": {
+     "uses": [
+      "Kyinsu ist ein Arzneimittel zur Behandlung von nicht ausreichend eingestelltem Typ-2-Diabetes. Es wird zusammen mit Diät, Bewegung und Diabetes-Arzneimitteln zum Einnehmen angewendet.",
+      "Kyinsu enthält die Wirkstoffe Insulin icodec und Semaglutid."
+     ],
+     "how": [
+      "Kyinsu ist als Fertigpen erhältlich. Es wird einmal wöchentlich unter die Haut des Oberschenkels, des Oberarms oder des Bauchs injiziert. Nach entsprechender Schulung können sich Patienten Kyinsu selbst injizieren.",
+      "Vor Beginn der Anwendung von Kyinsu sollte die Behandlung mit einem Insulin oder einem GLP-1-Rezeptoragonisten beendet werden. Bei der Umstellung auf Kyinsu wird der Blutzucker des Patienten regelmäßig kontrolliert, und der Arzt passt die Dosis an den Bedarf des Patienten an.",
+      "Kyinsu ist nur auf ärztliche Verschreibung erhältlich. Weitere Informationen zur Anwendung von Kyinsu entnehmen Sie der Packungsbeilage, oder wenden Sie sich an Ihren Arzt oder Apotheker."
+     ],
+     "mech": [
+      "Typ-2-Diabetes ist eine Erkrankung, bei der der Körper nicht genug Insulin produziert, um den Blutzuckerspiegel zu regulieren, oder das Insulin nicht wirksam nutzen kann.",
+      "Kyinsu enthält zwei Wirkstoffe, Insulin icodec und Semaglutid, die beide zur Regulierung des Blutzuckerspiegels beitragen. Insulin icodec wirkt auf dieselbe Weise wie körpereigenes Insulin, aber über einen längeren Zeitraum.",
+      "Semaglutid, ein GLP-1-Rezeptoragonist, wirkt auf dieselbe Weise wie GLP-1 (ein im Darm gebildetes Hormon), indem es die Insulinmenge erhöht, die die Bauchspeicheldrüse als Reaktion auf Nahrung freisetzt. Dies trägt zur Regulierung des Blutzuckerspiegels bei."
+     ],
+     "risk": [
+      "Die vollständige Auflistung der Nebenwirkungen und Einschränkungen im Zusammenhang mit Kyinsu ist der Packungsbeilage zu entnehmen.",
+      "Sehr häufige Nebenwirkungen von Kyinsu (die mehr als 1 von 10 Behandelten betreffen können) sind Hypoglykämie (niedriger Blutzucker) und Nebenwirkungen an Magen und Darm wie Übelkeit, Durchfall und Erbrechen."
+     ]
+    },
     "fa": {
      "uses": [
-      "برای دیابت نوع ۲ که به اندازه کافی کنترل نشده است، همراه با رژیم غذایی، ورزش و داروهای خوراکی دیابت."
+      "Kyinsu دارویی برای درمان دیابت نوع ۲ است که به اندازه کافی کنترل نشده است. این دارو همراه با رژیم غذایی، ورزش و داروهای خوراکی دیابت مصرف می‌شود.",
+      "Kyinsu حاوی مواد مؤثره انسولین آیکودک و سماگلوتاید است."
+     ],
+     "how": [
+      "Kyinsu در قلم‌های آماده تزریق عرضه می‌شود. این دارو یک بار در هفته زیر پوست ران، بازو یا شکم تزریق می‌شود. بیماران در صورت آموزش مناسب می‌توانند Kyinsu را خودشان تزریق کنند.",
+      "پیش از شروع Kyinsu، درمان با انسولین یا آگونیست گیرنده GLP-1 باید قطع شود. هنگام تغییر درمان به Kyinsu، قند خون بیمار به‌طور منظم آزمایش می‌شود و پزشک دوز را متناسب با نیاز بیمار تنظیم می‌کند.",
+      "Kyinsu فقط با نسخه پزشک قابل تهیه است. برای اطلاعات بیشتر درباره مصرف Kyinsu، بروشور دارو را بخوانید یا با پزشک یا داروساز خود تماس بگیرید."
+     ],
+     "mech": [
+      "دیابت نوع ۲ بیماری‌ای است که در آن بدن به اندازه کافی انسولین برای کنترل قند خون تولید نمی‌کند یا نمی‌تواند از انسولین به‌طور مؤثر استفاده کند.",
+      "Kyinsu دو ماده مؤثره دارد: انسولین آیکودک و سماگلوتاید، که هر دو به کنترل قند خون کمک می‌کنند. انسولین آیکودک مانند انسولین طبیعی بدن عمل می‌کند، اما اثر آن طولانی‌تر است.",
+      "سماگلوتاید، که یک آگونیست گیرنده GLP-1 است، مانند GLP-1 (هورمونی که در روده تولید می‌شود) عمل می‌کند و مقدار انسولینی را که پانکراس در پاسخ به غذا آزاد می‌کند افزایش می‌دهد. این کار به کنترل قند خون کمک می‌کند."
+     ],
+     "risk": [
+      "برای فهرست کامل عوارض جانبی و محدودیت‌های Kyinsu، بروشور دارو را بخوانید.",
+      "شایع‌ترین عوارض جانبی Kyinsu (که ممکن است در بیش از ۱ نفر از هر ۱۰ نفر رخ دهد) شامل هیپوگلیسمی (افت قند خون) و عوارض معده و روده از جمله تهوع، اسهال و استفراغ است."
      ]
     }
    }
@@ -1114,8 +1383,8 @@
    "name": "Brinsupri",
    "inn": {
     "en": "Brensocatib monohydrate",
-    "de": null,
-    "fa": null
+    "de": "Brensocatib",
+    "fa": "برنسوکاتیب"
    },
    "atc": "R03",
    "holder": "Insmed Netherlands B.V.",
@@ -1173,7 +1442,20 @@
     "de": null,
     "fa": {
      "uses": [
-      "برای افراد از ۱۲ سالگی مبتلا به برونشکتازی غیر مرتبط با فیبروز کیستیک که در ۱۲ ماه گذشته دو بار یا بیشتر دچار تشدید علائم شده‌اند."
+      "Brinsupri دارویی است که برای درمان برونشکتازی غیرمرتبط با فیبروز کیستیک در افراد ۱۲ ساله و بالاتر به کار می‌رود که در ۱۲ ماه گذشته دو بار یا بیشتر دچار تشدید بیماری (شعله‌ور شدن یا بدتر شدن علائم) شده‌اند.",
+      "برونشکتازی غیرمرتبط با فیبروز کیستیک یک بیماری التهابی مزمن (طولانی‌مدت) ریه است که به راه‌های هوایی آسیب دائمی می‌زند و باعث افزایش تولید خلط، عفونت‌های مکرر و سرفه مداوم می‌شود.",
+      "Brinsupri حاوی ماده مؤثره برنسوکاتیب است."
+     ],
+     "how": [
+      "Brinsupri فقط با نسخه پزشک قابل تهیه است و به شکل قرصی عرضه می‌شود که یک بار در روز، با غذا یا بدون غذا، از راه دهان مصرف می‌شود.",
+      "برای اطلاعات بیشتر درباره مصرف Brinsupri، بروشور دارو را بخوانید یا با پزشک یا داروساز خود تماس بگیرید."
+     ],
+     "mech": [
+      "در برونشکتازی غیرمرتبط با فیبروز کیستیک، برخی گلبول‌های سفید به نام نوتروفیل مقدار زیادی پروتئین التهابی در راه‌های هوایی آزاد می‌کنند که به ریه آسیب می‌زند. ماده مؤثره Brinsupri، یعنی برنسوکاتیب، پروتئینی به نام دی‌پپتیدیل پپتیداز ۱ (DPP1) را که پروتئین‌های التهابی داخل نوتروفیل‌ها را فعال می‌کند مهار می‌کند. به این ترتیب التهاب راه‌های هوایی و آسیب ریه در این بیماران کاهش می‌یابد."
+     ],
+     "risk": [
+      "برای فهرست کامل عوارض جانبی و محدودیت‌های Brinsupri، بروشور دارو را بخوانید.",
+      "شایع‌ترین عوارض جانبی Brinsupri (که ممکن است تا ۱ نفر از هر ۱۰ نفر را درگیر کند) شامل سردرد، هیپرکراتوز (ضخیم و سفت شدن پوست)، درماتیت (التهاب پوست)، بثورات پوستی، عفونت‌های دستگاه تنفسی فوقانی (بینی و گلو) و خشکی پوست است."
      ]
     }
    }
@@ -1186,8 +1468,8 @@
    "name": "Winlevi",
    "inn": {
     "en": "clascoterone",
-    "de": null,
-    "fa": null
+    "de": "Clascoteron",
+    "fa": "کلاسکوترون"
    },
    "atc": "D10AX06",
    "holder": "Cassiopea S.p.A.",
@@ -1252,7 +1534,23 @@
     "de": null,
     "fa": {
      "uses": [
-      "برای درمان آکنه (جوش) در بزرگسالان و آکنه صورت در نوجوانان از ۱۲ سالگی."
+      "Winlevi دارویی برای درمان آکنه ولگاریس در بزرگسالان و آکنه ولگاریس صورت در نوجوانان از ۱۲ سالگی است. آکنه ولگاریس (که آکنه نیز نامیده می‌شود) وضعیتی است که در آن منافذ پوست با چربی اضافی و سلول‌های پوست مسدود می‌شوند.",
+      "Winlevi حاوی ماده مؤثره کلاسکوترون است."
+     ],
+     "how": [
+      "Winlevi به شکل کرم عرضه می‌شود که دو بار در روز، صبح و شب، با حداقل هشت ساعت فاصله روی ناحیه مبتلا به آکنه مالیده می‌شود.",
+      "این دارو فقط با نسخه پزشک قابل تهیه است. درمان باید زیر نظر پزشکی شروع و دنبال شود که در تشخیص و درمان آکنه تجربه دارد.",
+      "برای اطلاعات بیشتر درباره مصرف Winlevi، بروشور دارو را بخوانید یا با پزشک یا داروساز خود تماس بگیرید."
+     ],
+     "mech": [
+      "ماده مؤثره Winlevi، یعنی کلاسکوترون، گیرنده‌های (هدف‌های) آندروژن‌ها (هورمون‌های جنسی مردانه مانند تستوسترون) را مهار می‌کند که باعث می‌شوند غدد پوست چربی تولید کنند. این چربی همراه با سلول‌های پوست منافذ را مسدود می‌کند و آکنه به وجود می‌آید.",
+      "انتظار می‌رود کلاسکوترون با مهار این گیرنده‌ها فعالیت غدد را کاهش دهد. با این حال، نحوه دقیق اثر دارو بر آکنه به‌خوبی شناخته نشده است."
+     ],
+     "risk": [
+      "برای فهرست کامل عوارض جانبی و محدودیت‌های Winlevi، بروشور دارو را بخوانید.",
+      "شایع‌ترین عوارض جانبی Winlevi (که ممکن است تا ۱ نفر از هر ۱۰ نفر را درگیر کند) شامل واکنش‌های موضعی پوست مانند اریتم (قرمزی پوست)، پوسته‌ریزی/خشکی، خارش و سوزش است.",
+      "این واکنش‌ها معمولاً در طول مصرف Winlevi خودبه‌خود برطرف می‌شوند.",
+      "Winlevi نباید در دوران بارداری مصرف شود."
      ]
     }
    }
@@ -1265,8 +1563,8 @@
    "name": "Tryngolza",
    "inn": {
     "en": "olezarsen sodium",
-    "de": null,
-    "fa": null
+    "de": "Olezarsen",
+    "fa": "اولزارسن"
    },
    "atc": "C10AX",
    "holder": "Swedish Orphan Biovitrum AB (publ)",
@@ -1306,10 +1604,44 @@
    },
    "img": null,
    "tr": {
-    "de": null,
+    "de": {
+     "uses": [
+      "Tryngolza ist ein Arzneimittel, das zusammen mit einer Diät bei Erwachsenen zur Behandlung folgender Erkrankungen angewendet wird:",
+      "• familiäres Chylomikronämie-Syndrom (FCS), eine genetisch bedingte Erkrankung, die zu hohen Blutwerten bestimmter Fette, der sogenannten Triglyzeride, führt. Das überschüssige Fett sammelt sich in verschiedenen Körperteilen an und verursacht Symptome wie Bauchschmerzen, Fettablagerungen unter der Haut und Pankreatitis (Entzündung der Bauchspeicheldrüse). Tryngolza wird bei FCS angewendet, das durch einen Gentest bestätigt wurde;",
+      "• schwere Hypertriglyzeridämie, bei der die Triglyzeridwerte im Blut sehr hoch sind (mindestens 880 mg/dl bzw. 10 mmol/l). Tryngolza wird zusammen mit anderen Arzneimitteln angewendet, die die Blutfettwerte senken.",
+      "FCS ist selten, und Tryngolza wurde am 21. August 2024 als Arzneimittel für seltene Leiden („Orphan-Arzneimittel“) ausgewiesen. Weitere Informationen zur Ausweisung als Arzneimittel für seltene Leiden finden Sie auf den Internetseiten der EMA.",
+      "Tryngolza enthält den Wirkstoff Olezarsen."
+     ],
+     "how": [
+      "Tryngolza ist nur auf ärztliche Verschreibung erhältlich, und zwar als Injektionslösung in Fertigpens. Es wird einmal im Monat unter die Haut des Bauchs, der Vorderseite des Oberschenkels oder der Rückseite des Oberarms injiziert. Nach entsprechender Schulung können Patienten oder ihre Betreuungspersonen Tryngolza selbst injizieren.",
+      "Weitere Informationen zur Anwendung von Tryngolza entnehmen Sie der Packungsbeilage, oder wenden Sie sich an Ihren Arzt oder Apotheker."
+     ],
+     "mech": [
+      "Der Wirkstoff in Tryngolza, Olezarsen, ist ein „Antisense-Oligonukleotid“, ein sehr kurzes Stück synthetischer (künstlich hergestellter) RNA (eine Art genetisches Material). Er hemmt die Bildung des Proteins Apolipoprotein C-III (apoC-III), das den Abbau und die Entfernung von Triglyzeriden aus dem Blut verlangsamt. Durch die Hemmung dieses Proteins senkt Olezarsen die Triglyzeridwerte im Blut und damit die Ansammlung von Fetten im Körper."
+     ],
+     "risk": [
+      "Die vollständige Auflistung der Nebenwirkungen und Einschränkungen im Zusammenhang mit Tryngolza ist der Packungsbeilage zu entnehmen.",
+      "Sehr häufige Nebenwirkungen von Tryngolza (die mehr als 1 von 10 Behandelten betreffen können) sind Reaktionen an der Injektionsstelle und Gelenkschmerzen. Kopfschmerzen, Erbrechen und Muskelschmerzen können bis zu 1 von 10 Behandelten betreffen."
+     ]
+    },
     "fa": {
      "uses": [
-      "همراه با رژیم غذایی، برای بزرگسالان مبتلا به سندرم شیلومیکرونمی خانوادگی (FCS) یا تری‌گلیسیرید بسیار بالای خون."
+      "Tryngolza دارویی است که همراه با رژیم غذایی در بزرگسالان برای درمان این موارد به کار می‌رود:",
+      "• سندرم شیلومیکرونمی خانوادگی (FCS)، یک بیماری ژنتیکی که باعث بالا رفتن نوعی چربی خون به نام تری‌گلیسیرید می‌شود. چربی اضافی در بخش‌های مختلف بدن جمع می‌شود و علائمی مانند درد شکم، رسوب چربی زیر پوست و پانکراتیت (التهاب لوزالمعده) ایجاد می‌کند. Tryngolza برای درمان FCS که با آزمایش ژنتیک تأیید شده باشد به کار می‌رود؛",
+      "• هیپرتری‌گلیسیریدمی شدید، یعنی وقتی تری‌گلیسیرید خون بسیار بالا و حداقل ۸۸۰ میلی‌گرم در دسی‌لیتر (۱۰ میلی‌مول در لیتر) است. Tryngolza همراه با سایر داروهای کاهنده چربی خون مصرف می‌شود.",
+      "FCS بیماری نادری است و Tryngolza در ۲۱ اوت ۲۰۲۴ به‌عنوان «داروی یتیم» (دارویی برای بیماری‌های نادر) تعیین شد. اطلاعات بیشتر درباره این عنوان در وب‌سایت EMA موجود است.",
+      "Tryngolza حاوی ماده مؤثره اولزارسن است."
+     ],
+     "how": [
+      "Tryngolza فقط با نسخه پزشک قابل تهیه است و به شکل محلول تزریقی در قلم‌های آماده تزریق عرضه می‌شود. این دارو یک بار در ماه زیر پوست شکم، جلوی ران یا پشت بازو تزریق می‌شود. بیماران یا مراقبان آن‌ها پس از آموزش می‌توانند Tryngolza را خودشان تزریق کنند.",
+      "برای اطلاعات بیشتر درباره مصرف Tryngolza، بروشور دارو را بخوانید یا با پزشک یا داروساز خود تماس بگیرید."
+     ],
+     "mech": [
+      "ماده مؤثره Tryngolza، یعنی اولزارسن، یک «الیگونوکلئوتید آنتی‌سنس» است؛ قطعه بسیار کوتاهی از RNA مصنوعی (نوعی ماده ژنتیکی). این ماده برای مهار تولید پروتئینی به نام آپولیپوپروتئین C-III (apoC-III) طراحی شده است که تجزیه و پاک‌سازی تری‌گلیسیرید از خون را کند می‌کند. اولزارسن با مهار تولید این پروتئین، تری‌گلیسیرید خون و در نتیجه تجمع چربی در بدن را کاهش می‌دهد."
+     ],
+     "risk": [
+      "برای فهرست کامل عوارض جانبی و محدودیت‌های Tryngolza، بروشور دارو را بخوانید.",
+      "شایع‌ترین عوارض جانبی Tryngolza (که ممکن است در بیش از ۱ نفر از هر ۱۰ نفر رخ دهد) شامل واکنش‌های محل تزریق و درد مفاصل است. سردرد، استفراغ و درد عضلانی ممکن است تا ۱ نفر از هر ۱۰ نفر را درگیر کند."
      ]
     }
    }
@@ -1322,8 +1654,8 @@
    "name": "Rezdiffra",
    "inn": {
     "en": "resmetirom",
-    "de": null,
-    "fa": null
+    "de": "Resmetirom",
+    "fa": "رسمتیروم"
    },
    "atc": "A05",
    "holder": "Madrigal Pharmaceuticals EU Limited",
@@ -1384,7 +1716,21 @@
     "de": null,
     "fa": {
      "uses": [
-      "همراه با رژیم غذایی و فعالیت بدنی، برای بزرگسالان مبتلا به کبد چرب التهابی (MASH)."
+      "Rezdiffra دارویی است که همراه با رژیم غذایی و فعالیت بدنی برای درمان بزرگسالان مبتلا به استئاتوهپاتیت مرتبط با اختلال متابولیک (MASH) به کار می‌رود. MASH (که با نام NASH یا استئاتوهپاتیت غیرالکلی نیز شناخته می‌شود) بیماری‌ای است که بر اثر تجمع چربی در کبد ایجاد می‌شود و به التهاب و آسیب کبد می‌انجامد. Rezdiffra در بزرگسالانی مصرف می‌شود که بافت کبدشان به‌طور متوسط یا قابل توجه زخمی (فیبروزه) شده است (فیبروز مرحله ۲ یا ۳).",
+      "Rezdiffra حاوی ماده مؤثره رسمتیروم است."
+     ],
+     "how": [
+      "Rezdiffra فقط با نسخه پزشک قابل تهیه است. این دارو به شکل قرص عرضه می‌شود که یک بار در روز از راه دهان مصرف می‌شود.",
+      "Rezdiffra نباید همراه با داروهایی مانند جمفیبروزیل مصرف شود که CYP2C8 را به‌شدت مهار می‌کنند. CYP2C8 یک آنزیم کبدی است که به تجزیه بسیاری از داروها کمک می‌کند و مهار آن می‌تواند بر تجزیه Rezdiffra اثر بگذارد. اگر Rezdiffra همراه با مهارکننده‌های متوسط CYP2C8 (مانند کلوپیدوگرل، دفراسیروکس و تری‌فلونوماید) مصرف شود، دوز آن باید کاهش یابد.",
+      "برای اطلاعات بیشتر درباره مصرف Rezdiffra، بروشور دارو را بخوانید یا با پزشک یا داروساز خود تماس بگیرید."
+     ],
+     "mech": [
+      "در بیماران مبتلا به MASH، پروتئینی به نام گیرنده بتای هورمون تیروئید (THR-beta) که به تجزیه چربی کمک می‌کند درست کار نمی‌کند. ماده مؤثره Rezdiffra، یعنی رسمتیروم، در سلول‌های کبد به THR-beta متصل می‌شود و آن را فعال می‌کند. این کار تجزیه چربی را افزایش می‌دهد و چربی ذخیره‌شده در کبد را کم می‌کند؛ در نتیجه می‌تواند به کاهش التهاب و فیبروز و بهبود کار کبد کمک کند."
+     ],
+     "risk": [
+      "برای فهرست کامل عوارض جانبی و محدودیت‌های Rezdiffra، بروشور دارو را بخوانید.",
+      "شایع‌ترین عوارض جانبی Rezdiffra (که ممکن است در بیش از ۱ نفر از هر ۱۰ نفر رخ دهد) شامل اسهال و تهوع است. اسهال معمولاً در شروع درمان رخ می‌دهد، خفیف تا متوسط است و به‌طور میانگین طی ۲ تا ۳ هفته برطرف می‌شود.",
+      "خارش ممکن است تا ۱ نفر از هر ۱۰ نفر را درگیر کند. کوله‌سیستیت (التهاب کیسه صفرا که اغلب بر اثر بسته شدن مجرای صفراوی با سنگ صفرا ایجاد می‌شود) و کهیر (بثورات خارش‌دار) ممکن است تا ۱ نفر از هر ۱۰۰۰ نفر را درگیر کند."
      ]
     }
    }
@@ -1397,8 +1743,8 @@
    "name": "Alyftrek",
    "inn": {
     "en": "deutivacaftor, tezacaftor, vanzacaftor calcium dihydrate",
-    "de": null,
-    "fa": null
+    "de": "Deutivacaftor, Tezacaftor, Vanzacaftor",
+    "fa": "دئوتیواکافتور، تزاکافتور، وانزاکافتور"
    },
    "atc": "R07AX33",
    "holder": "Vertex Pharmaceuticals (Ireland) Limited",
@@ -1432,8 +1778,7 @@
      ],
      "risk": [
       "For the full list of side effects and restrictions with Alyftrek, see the package leaflet.",
-      "The most common side effects with Alyftrek (which may affect more than 1 in 10 people) include headache and diarrhoea. Some side effects can be serious. The most frequent with Alyftrek (which may affect up to 1 in 100 people) include an increase in liver enzymes which may be a sign of problems with the liver.",
-      "Alyftrek (deutivacaftor / tezacaftor / vanzacaftor)"
+      "The most common side effects with Alyftrek (which may affect more than 1 in 10 people) include headache and diarrhoea. Some side effects can be serious. The most frequent with Alyftrek (which may affect up to 1 in 100 people) include an increase in liver enzymes which may be a sign of problems with the liver."
      ],
      "stamp": "2025-06"
     },
@@ -1466,7 +1811,24 @@
     "de": null,
     "fa": {
      "uses": [
-      "برای درمان فیبروز کیستیک در افراد از ۶ سالگی."
+      "Alyftrek دارویی است که در افراد ۶ ساله و بالاتر برای درمان فیبروز کیستیک به کار می‌رود؛ یک بیماری ارثی با اثرات شدید بر ریه‌ها، دستگاه گوارش و سایر اندام‌ها.",
+      "فیبروز کیستیک می‌تواند بر اثر جهش‌های (تغییرات) مختلف در ژنی ایجاد شود که دستور ساخت پروتئینی به نام «تنظیم‌کننده هدایت غشایی فیبروز کیستیک» (CFTR) را در خود دارد.",
+      "جهش‌های ژن CFTR بر اساس مشکلی که در تولید پروتئین CFTR ایجاد می‌کنند در پنج گروه (گروه I تا V) قرار می‌گیرند. Alyftrek در افرادی مصرف می‌شود که فیبروز کیستیک آن‌ها ناشی از حداقل یک جهش غیر از گروه I است. در جهش‌های گروه I هیچ پروتئین CFTR تولید نمی‌شود.",
+      "فیبروز کیستیک بیماری نادری است و Alyftrek در ۱۲ نوامبر ۲۰۲۱ به‌عنوان «داروی یتیم» (دارویی برای بیماری‌های نادر) تعیین شد. اطلاعات بیشتر درباره این عنوان در وب‌سایت EMA موجود است.",
+      "Alyftrek حاوی مواد مؤثره دئوتیواکافتور، تزاکافتور و وانزاکافتور است."
+     ],
+     "how": [
+      "Alyftrek فقط با نسخه پزشک قابل تهیه است و فقط باید توسط کادر درمانی تجویز شود که در درمان فیبروز کیستیک تجربه دارد.",
+      "Alyftrek به شکل قرص عرضه می‌شود که یک بار در روز همراه با غذای حاوی چربی از راه دهان مصرف می‌شود. دوز به وزن بیمار بستگی دارد. اگر بیمار هم‌زمان دارویی از گروه «مهارکننده‌های متوسط یا قوی CYP3A» مانند برخی آنتی‌بیوتیک‌ها یا داروهای ضد عفونت قارچی مصرف کند، ممکن است لازم باشد دوز Alyftrek کاهش یابد، زیرا این داروها می‌توانند بر عملکرد Alyftrek در بدن اثر بگذارند.",
+      "برای اطلاعات بیشتر درباره مصرف Alyftrek، بروشور دارو را بخوانید یا با پزشک یا داروساز خود تماس بگیرید."
+     ],
+     "mech": [
+      "فیبروز کیستیک بر اثر جهش در ژن CFTR ایجاد می‌شود. این ژن باعث تولید پروتئین CFTR می‌شود که روی سطح سلول‌ها تولید مخاط در ریه‌ها و شیره‌های گوارشی در روده را تنظیم می‌کند. جهش‌ها تعداد پروتئین‌های CFTR روی سطح سلول را کم می‌کنند یا بر عملکرد آن اثر می‌گذارند؛ در نتیجه مخاط و شیره‌های گوارشی بیش از حد غلیظ می‌شوند که به انسداد، التهاب، افزایش خطر عفونت ریه و هضم و رشد ضعیف می‌انجامد.",
+      "دو ماده مؤثره Alyftrek، یعنی وانزاکافتور و تزاکافتور، تعداد پروتئین‌های CFTR را روی سطح سلول افزایش می‌دهند و ماده دیگر، دئوتیواکافتور، فعالیت پروتئین معیوب CFTR را بهتر می‌کند. این اثرها با هم غلظت مخاط ریه و شیره‌های گوارشی را کم می‌کنند و به تسکین علائم بیماری کمک می‌کنند."
+     ],
+     "risk": [
+      "برای فهرست کامل عوارض جانبی و محدودیت‌های Alyftrek، بروشور دارو را بخوانید.",
+      "شایع‌ترین عوارض جانبی Alyftrek (که ممکن است در بیش از ۱ نفر از هر ۱۰ نفر رخ دهد) شامل سردرد و اسهال است. برخی عوارض جانبی ممکن است جدی باشند. شایع‌ترین عارضه جدی Alyftrek (که ممکن است تا ۱ نفر از هر ۱۰۰ نفر را درگیر کند) افزایش آنزیم‌های کبدی است که می‌تواند نشانه مشکلات کبد باشد."
      ]
     }
    }
@@ -1480,7 +1842,7 @@
    "inn": {
     "en": "Beremagene geperpavec",
     "de": "Beremagen geperpavec",
-    "fa": null
+    "fa": "برماژن ژپرپاوک"
    },
    "atc": "D03AX16",
    "holder": "Krystal Biotech Netherlands B.V.",
@@ -1547,7 +1909,24 @@
     "de": null,
     "fa": {
      "uses": [
-      "برای درمان زخم‌ها در بیماران مبتلا به اپیدرمولیز بولوزای دیستروفیک."
+      "Vyjuvek دارویی است که برای درمان زخم‌ها در بیماران مبتلا به اپیدرمولیز بولوزای دیستروفیک به کار می‌رود.",
+      "اپیدرمولیز بولوزای دیستروفیک یک بیماری ارثی پوست است که پوست را بسیار شکننده می‌کند و باعث تاول و جای زخم شدید می‌شود. Vyjuvek برای بیماران مبتلا به این بیماری است که در ژن COL7A1 (زنجیره آلفا ۱ کلاژن نوع VII) جهش دارند.",
+      "اپیدرمولیز بولوزای دیستروفیک بیماری نادری است و Vyjuvek در ۱۶ آوریل ۲۰۱۸ به‌عنوان «داروی یتیم» (دارویی برای بیماری‌های نادر) تعیین شد. اطلاعات بیشتر درباره این عنوان در وب‌سایت EMA موجود است.",
+      "Vyjuvek حاوی ماده مؤثره برماژن ژپرپاوک است."
+     ],
+     "how": [
+      "Vyjuvek فقط با نسخه پزشک قابل تهیه است و درمان باید توسط کادر درمانی شروع شود که در درمان بیماران مبتلا به اپیدرمولیز بولوزای دیستروفیک تجربه دارد.",
+      "Vyjuvek به شکل ژل عرضه می‌شود که یک بار در هفته روی زخم‌ها مالیده می‌شود. چون برای دارو حداکثر دوز هفتگی توصیه شده است، ممکن است نتوان درمان همه زخم‌ها را هم‌زمان شروع کرد. Vyjuvek باید تا بسته شدن زخم‌ها استفاده شود و اگر زخمی وجود ندارد نباید استفاده شود.",
+      "Vyjuvek باید توسط کادر درمان استفاده شود. اگر کادر درمان مناسب بداند، بیمار یا مراقب او نیز می‌تواند پس از آموزش Vyjuvek را استفاده کند.",
+      "برای اطلاعات بیشتر درباره مصرف Vyjuvek، بروشور دارو را بخوانید یا با پزشک یا داروساز خود تماس بگیرید."
+     ],
+     "mech": [
+      "بیماران مبتلا به اپیدرمولیز بولوزای دیستروفیک در ژن COL7A1 جهش (تغییر) دارند. به علت این جهش، سلول‌های پوست نمی‌توانند شکل سالم پروتئینی به نام کلاژن نوع VII (COL7) را بسازند که به نگه داشتن لایه‌های پوست کنار هم کمک می‌کند. ماده مؤثره Vyjuvek برماژن ژپرپاوک است؛ ویروسی (هرپس سیمپلکس ۱) که طوری تغییر یافته که ژن COL7A1 را در خود دارد. وقتی Vyjuvek روی زخم مالیده می‌شود، ژن COL7A1 وارد سلول‌های پوست می‌شود و آن‌ها می‌توانند پروتئین COL7 تولید کنند. این پروتئین به چسبیدن لایه‌های پوست به هم کمک می‌کند و به این ترتیب بهبود زخم را تسریع می‌کند.",
+      "ویروس به‌کاررفته در این دارو نمی‌تواند در بدن انسان تکثیر شود یا بیماری ایجاد کند."
+     ],
+     "risk": [
+      "برای فهرست کامل عوارض جانبی و محدودیت‌های Vyjuvek، بروشور دارو را بخوانید.",
+      "شایع‌ترین عوارض جانبی Vyjuvek (که ممکن است تا ۱ نفر از هر ۱۰ نفر را درگیر کند) شامل لرز و خارش است."
      ]
     }
    }
@@ -1560,8 +1939,8 @@
    "name": "Nemluvio",
    "inn": {
     "en": "nemolizumab",
-    "de": null,
-    "fa": null
+    "de": "Nemolizumab",
+    "fa": "نمولیزوماب"
    },
    "atc": "D11AH12",
    "holder": "Galderma S.A. (Netherlands Branch)",
@@ -1620,7 +1999,20 @@
     "de": null,
     "fa": {
      "uses": [
-      "برای بزرگسالان و نوجوانان از ۱۲ سالگی مبتلا به اگزمای آتوپیک، یا بزرگسالان مبتلا به پروریگو ندولاریس متوسط تا شدید."
+      "Nemluvio دارویی است که برای درمان بزرگسالان و نوجوانان ۱۲ ساله و بالاتر مبتلا به درماتیت آتوپیک (که اگزمای آتوپیک نیز نامیده می‌شود و در آن پوست خارش‌دار، قرمز و خشک است) یا بزرگسالان مبتلا به پروریگو ندولاریس متوسط تا شدید (یک بیماری پوستی طولانی‌مدت با برجستگی‌هایی همراه با خارش شدید) به کار می‌رود.",
+      "این دارو وقتی قابل استفاده است که بیمار بتواند درمان سیستمیک (داروی خوراکی یا تزریقی) دریافت کند.",
+      "Nemluvio حاوی ماده مؤثره نمولیزوماب است."
+     ],
+     "how": [
+      "Nemluvio در قلم‌ها و سرنگ‌های آماده تزریق عرضه و زیر پوست تزریق می‌شود. این دارو فقط با نسخه پزشک قابل تهیه است؛ درمان باید زیر نظر کادر درمانی شروع و دنبال شود که در تشخیص و درمان بیماری‌های مورد مصرف Nemluvio تجربه دارد.",
+      "برای اطلاعات بیشتر درباره مصرف Nemluvio، بروشور دارو را بخوانید یا با پزشک یا داروساز خود تماس بگیرید."
+     ],
+     "mech": [
+      "ماده مؤثره Nemluvio، یعنی نمولیزوماب، یک پادتن مونوکلونال (نوعی پروتئین) است که برای اتصال به اینترلوکین ۳۱ (IL-31) و مهار عمل آن طراحی شده است. IL-31 در التهاب و خارش پوست در افراد مبتلا به درماتیت آتوپیک و پروریگو ندولاریس نقش دارد. Nemluvio با مهار IL-31 این علائم را تسکین می‌دهد."
+     ],
+     "risk": [
+      "برای فهرست کامل عوارض جانبی و محدودیت‌های Nemluvio، بروشور دارو را بخوانید.",
+      "در افراد مبتلا به درماتیت آتوپیک و پروریگو ندولاریس، شایع‌ترین عوارض جانبی Nemluvio (که ممکن است تا ۱ نفر از هر ۱۰ نفر را درگیر کند) شامل واکنش‌های آلرژیک و واکنش‌های محل تزریق است. در افراد مبتلا به پروریگو ندولاریس، سردرد، درماتیت آتوپیک و اگزما نیز ممکن است تا ۱ نفر از هر ۱۰ نفر را درگیر کند."
      ]
     }
    }
@@ -1633,8 +2025,8 @@
    "name": "Yuvanci",
    "inn": {
     "en": "macitentan, tadalafil",
-    "de": null,
-    "fa": null
+    "de": "Macitentan, Tadalafil",
+    "fa": "ماسیتنتان، تادالافیل"
    },
    "atc": "C02KX54",
    "holder": "Janssen-Cilag International NV",
@@ -1708,7 +2100,27 @@
     "de": null,
     "fa": {
      "uses": [
-      "برای درمان طولانی‌مدت بزرگسالان مبتلا به فشار خون شریانی ریوی (PAH)."
+      "Yuvanci دارویی برای درمان طولانی‌مدت بزرگسالان مبتلا به پرفشاری شریانی ریه (PAH) است.",
+      "این دارو حاوی مواد مؤثره ماسیتنتان و تادالافیل است و به‌عنوان جایگزین برای افرادی به کار می‌رود که هم‌اکنون ماسیتنتان و تادالافیل را به‌صورت داروهای جداگانه برای PAH مصرف می‌کنند.",
+      "در افراد مبتلا به PAH رگ‌های خونی ریه تنگ شده‌اند؛ این باعث فشار غیرطبیعی بالا در سرخرگ‌های ریه و علائمی مانند تنگی نفس و خستگی می‌شود.",
+      "Yuvanci در افرادی مصرف می‌شود که محدودیت متوسط یا قابل توجه در فعالیت بدنی دارند (به‌ترتیب معادل کلاس عملکردی II یا III سازمان جهانی بهداشت)."
+     ],
+     "how": [
+      "درمان با Yuvanci باید زیر نظر پزشکی شروع و دنبال شود که در تشخیص و درمان PAH تجربه دارد. این دارو فقط با نسخه پزشک قابل تهیه است.",
+      "Yuvanci به شکل قرص عرضه می‌شود. بیمار هر روز یک قرص تقریباً در ساعت ثابتی مصرف می‌کند.",
+      "برای اطلاعات بیشتر درباره مصرف Yuvanci، بروشور دارو را بخوانید یا با پزشک یا داروساز خود تماس بگیرید."
+     ],
+     "mech": [
+      "گیرنده‌های اندوتلین بخشی از سازوکار طبیعی بدن هستند که باعث تنگ شدن رگ‌های خونی می‌شود.",
+      "در افراد مبتلا به PAH این سازوکار بیش از حد فعال است و رگ‌های کوچک ریه را به‌شدت تنگ می‌کند؛ در نتیجه فشار خون ریه بالا می‌رود و پمپاژ خون برای قلب دشوار می‌شود.",
+      "یکی از مواد مؤثره Yuvanci، یعنی ماسیتنتان، گیرنده‌های اندوتلین را مهار می‌کند. این کار به گشاد شدن رگ‌های خونی ریه و کاهش فشار خون در سرخرگ‌های ریه کمک می‌کند.",
+      "ماده مؤثره دیگر Yuvanci، یعنی تادالافیل، آنزیمی به نام PDE-5 را مهار می‌کند که در رگ‌های خونی ریه وجود دارد و به‌طور معمول ماده‌ای به نام cGMP را تجزیه می‌کند. با مهار این آنزیم، cGMP تجمع می‌یابد و چون cGMP باعث شل و گشاد شدن رگ‌ها می‌شود، به کاهش فشار خون در سرخرگ‌های ریه کمک می‌کند."
+     ],
+     "risk": [
+      "برای فهرست کامل عوارض جانبی و محدودیت‌های Yuvanci، بروشور دارو را بخوانید.",
+      "شایع‌ترین عوارض جانبی Yuvanci (که ممکن است در بیش از ۱ نفر از هر ۱۰ نفر رخ دهد) شامل کم‌خونی (کم بودن گلبول‌های قرمز)، کاهش هموگلوبین (پروتئینی در گلبول‌های قرمز که اکسیژن را در بدن حمل می‌کند)، ادم (ورم یا احتباس مایعات) و سردرد است.",
+      "شایع‌ترین عوارض جانبی جدی گزارش‌شده Yuvanci (که ممکن است تا ۱ نفر از هر ۱۰ نفر را درگیر کند) شامل کم‌خونی، تپش قلب (ضربان محکم که ممکن است تند یا نامنظم باشد)، افت فشار خون، خونریزی واژن بین دوره‌های قاعدگی، ادم (ورم) و آنفلوانزا است.",
+      "Yuvanci نباید در افرادی مصرف شود که در ۹۰ روز گذشته سکته قلبی حاد (ناگهانی) داشته‌اند، مشکلات شدید کبد دارند، فشار خونشان بسیار پایین است یا تاکنون دچار نوروپاتی ایسکمیک قدامی غیرآرتریتی عصب بینایی (NAION) شده‌اند. همچنین نباید در دوران بارداری، در زنانی که امکان باردار شدن دارند یا در زنان شیرده مصرف شود. افرادی که نیترات‌ها یا داروهای محرک گوانیلات سیکلاز مانند ریوسیگوات (داروهای دیگر درمان PAH) مصرف می‌کنند نباید Yuvanci مصرف کنند."
      ]
     }
    }
@@ -1721,8 +2133,8 @@
    "name": "Anzupgo",
    "inn": {
     "en": "Delgocitinib",
-    "de": null,
-    "fa": null
+    "de": "Delgocitinib",
+    "fa": "دلگوسیتینیب"
    },
    "atc": "D11AH11",
    "holder": "LEO Pharma A/S",
@@ -1781,7 +2193,20 @@
     "de": null,
     "fa": {
      "uses": [
-      "برای اگزمای مزمن متوسط تا شدید دست در بزرگسالان و نوجوانان از ۱۲ سالگی، هنگامی که کورتون‌های پوستی مناسب یا کافی نیستند."
+      "Anzupgo برای درمان اگزمای مزمن دست با شدت متوسط تا شدید (بیماری طولانی‌مدتی که در آن پوست دست‌ها خارش‌دار، قرمز و خشک است) در بزرگسالان و نوجوانان از ۱۲ سالگی به کار می‌رود که نمی‌توانند از کورتیکواستروئید موضعی استفاده کنند یا این داروها در آن‌ها به اندازه کافی مؤثر نیست.",
+      "Anzupgo حاوی ماده مؤثره دلگوسیتینیب است."
+     ],
+     "how": [
+      "Anzupgo فقط با نسخه پزشک قابل تهیه است و درمان باید زیر نظر پزشکی شروع و دنبال شود که در تشخیص و درمان اگزمای مزمن دست تجربه دارد.",
+      "Anzupgo به شکل کرم عرضه می‌شود که دو بار در روز به‌صورت لایه‌ای نازک روی پوست مبتلای دست‌ها و مچ‌ها مالیده می‌شود. کرم باید در فواصل منظم استفاده شود و درمان تا بهبود یا از بین رفتن علائم ادامه یابد. اگر علائم برگردند، می‌توان درمان را در صورت نیاز دوباره شروع کرد. اگر پس از ۱۲ هفته درمان پیوسته بهبودی دیده نشود، درمان باید قطع شود.",
+      "برای اطلاعات بیشتر درباره مصرف Anzupgo، بروشور دارو را بخوانید یا با پزشک یا داروساز خود تماس بگیرید."
+     ],
+     "mech": [
+      "ماده مؤثره Anzupgo، یعنی دلگوسیتینیب، عمل آنزیم‌هایی (پروتئین‌هایی) به نام ژانوس کینازها را مهار می‌کند. این آنزیم‌ها نقش مهمی در روند التهاب اگزمای مزمن دست دارند. دلگوسیتینیب به کاهش التهاب و سایر علائم بیماری کمک می‌کند."
+     ],
+     "risk": [
+      "برای فهرست کامل عوارض جانبی و محدودیت‌های Anzupgo، بروشور دارو را بخوانید.",
+      "شایع‌ترین عوارض جانبی Anzupgo (که ممکن است تا ۱ نفر از هر ۱۰ نفر را درگیر کند) شامل واکنش‌های محل استفاده مانند خارش، قرمزی، درد و احساس سوزش یا گزگز است."
      ]
     }
    }
@@ -1794,8 +2219,8 @@
    "name": "Iqirvo",
    "inn": {
     "en": "Elafibranor",
-    "de": null,
-    "fa": null
+    "de": "Elafibranor",
+    "fa": "الافیبرانور"
    },
    "atc": "A05AX06",
    "holder": "Ipsen Pharma",
@@ -1861,7 +2286,24 @@
     "de": null,
     "fa": {
      "uses": [
-      "برای بزرگسالان مبتلا به بیماری کبدی کلانژیت صفراوی اولیه."
+      "Iqirvo برای درمان بزرگسالان مبتلا به نوعی بیماری کبدی به نام کلانژیت صفراوی اولیه به کار می‌رود.",
+      "کلانژیت صفراوی اولیه یک بیماری خودایمنی است که در آن مجاری صفراوی کبد به‌تدریج تخریب می‌شوند. این مجاری مایعی به نام صفرا را از کبد به روده می‌برند تا به هضم چربی‌ها کمک کند. بر اثر آسیب مجاری، صفرا در کبد جمع می‌شود و به بافت کبد آسیب می‌زند. این وضعیت ممکن است به زخم شدن بافت کبد و نارسایی کبد بینجامد و خطر سرطان کبد را افزایش دهد.",
+      "Iqirvo همراه با داروی دیگری به نام اورسودئوکسی‌کولیک اسید (UDCA) در بیمارانی مصرف می‌شود که UDCA به‌تنهایی در آن‌ها به اندازه کافی مؤثر نیست، و به‌تنهایی در بیمارانی که نمی‌توانند UDCA مصرف کنند.",
+      "کلانژیت صفراوی اولیه بیماری نادری است و Iqirvo در ۲۵ ژوئیه ۲۰۱۹ به‌عنوان «داروی یتیم» (دارویی برای بیماری‌های نادر) تعیین شد. اطلاعات بیشتر درباره این عنوان در وب‌سایت EMA موجود است.",
+      "Iqirvo حاوی ماده مؤثره الافیبرانور است."
+     ],
+     "how": [
+      "Iqirvo به شکل قرص عرضه می‌شود که یک بار در روز از راه دهان مصرف می‌شود. این دارو فقط با نسخه پزشک قابل تهیه است.",
+      "برای اطلاعات بیشتر درباره مصرف Iqirvo، بروشور دارو را بخوانید یا با پزشک یا داروساز خود تماس بگیرید."
+     ],
+     "mech": [
+      "ماده مؤثره Iqirvo، یعنی الافیبرانور، به گیرنده‌های سلولی (هدف‌هایی) به نام «گیرنده‌های PPAR» متصل می‌شود و آن‌ها را فعال می‌کند. گمان می‌رود این گیرنده‌ها در کنترل مقدار اسید صفراوی و در روند التهاب و زخم شدن کبد نقش داشته باشند. Iqirvo با فعال کردن PPARها مقدار اسید صفراوی را تنظیم می‌کند.",
+      "این دارو همچنین اثر ضدالتهابی بر کبد دارد."
+     ],
+     "risk": [
+      "برای فهرست کامل عوارض جانبی و محدودیت‌های Iqirvo، بروشور دارو را بخوانید.",
+      "شایع‌ترین عوارض جانبی Iqirvo (که ممکن است در بیش از ۱ نفر از هر ۱۰ نفر رخ دهد) شامل درد شکم، اسهال، تهوع و استفراغ است. در مطالعه بالینی، این عوارض بیشتر خفیف تا متوسط بودند، در اوایل درمان رخ دادند و معمولاً طی چند روز تا چند هفته برطرف شدند.",
+      "Iqirvo نباید در زنانی مصرف شود که باردار هستند یا ممکن است باردار باشند، و نیز در زنانی که امکان باردار شدن دارند و از روش پیشگیری از بارداری استفاده نمی‌کنند."
      ]
     }
    }
@@ -1874,8 +2316,8 @@
    "name": "Kayfanda",
    "inn": {
     "en": "odevixibat sesquihydrate",
-    "de": null,
-    "fa": null
+    "de": "Odevixibat",
+    "fa": "اودویکسی‌بات"
    },
    "atc": "A05AX05",
    "holder": "Ipsen Pharma",
@@ -1938,7 +2380,22 @@
     "de": null,
     "fa": {
      "uses": [
-      "برای خارش شدید ناشی از تجمع صفرا در سندرم آلاژیل، در بیماران از ۶ ماهگی."
+      "Kayfanda دارویی برای درمان خارش کلستاتیک (خارش شدید ناشی از تجمع صفرا) به علت سندرم آلاژیل در بیماران ۶ ماهه و بالاتر است.",
+      "سندرم آلاژیل یک بیماری ارثی است که در آن صفرا (مایعی که در کبد تولید می‌شود و به تجزیه چربی‌ها کمک می‌کند) نمی‌تواند به‌درستی از کبد خارج شود و در نتیجه اسید صفراوی در کبد و خون جمع می‌شود. یکی از علائم این تجمع، خارش کلستاتیک است.",
+      "Kayfanda حاوی ماده مؤثره اودویکسی‌بات است."
+     ],
+     "how": [
+      "Kayfanda فقط با نسخه پزشک قابل تهیه است و درمان باید زیر نظر پزشکی شروع و دنبال شود که در درمان سندرم آلاژیل تجربه دارد.",
+      "Kayfanda به شکل کپسول عرضه می‌شود که یک بار در روز از راه دهان مصرف می‌شود؛ یا می‌توان کپسول را باز کرد و محتوای آن را روی غذا یا مایعات پاشید. دوز به وزن بیمار بستگی دارد.",
+      "اگر درمان باعث اسهال شدیدی شود که بیش از سه روز طول بکشد، یا برای درمان کم‌آبی ناشی از اسهال به مایعات وریدی نیاز باشد، ممکن است دوز Kayfanda کاهش یابد. پس از برطرف شدن مشکل، دوز را می‌توان افزایش داد.",
+      "برای اطلاعات بیشتر درباره مصرف Kayfanda، بروشور دارو را بخوانید یا با پزشک یا داروساز خود تماس بگیرید."
+     ],
+     "mech": [
+      "ماده مؤثره Kayfanda، یعنی اودویکسی‌بات، عمل پروتئینی به نام انتقال‌دهنده اسید صفراوی ایلئوم (IBAT) را که به انتقال اسید صفراوی از روده به خون و کبد کمک می‌کند مهار می‌کند. با مهار IBAT، اسید صفراوی بیشتر از راه روده دفع می‌شود و مقدار آن در خون کاهش می‌یابد؛ در نتیجه علائم خارش کلستاتیک تسکین می‌یابد."
+     ],
+     "risk": [
+      "برای فهرست کامل عوارض جانبی و محدودیت‌های Kayfanda، بروشور دارو را بخوانید.",
+      "شایع‌ترین عارضه جانبی Kayfanda (که ممکن است در بیش از ۱ نفر از هر ۱۰ نفر رخ دهد) اسهال است."
      ]
     }
    }
@@ -1951,8 +2408,8 @@
    "name": "Winrevair",
    "inn": {
     "en": "sotatercept",
-    "de": null,
-    "fa": null
+    "de": "Sotatercept",
+    "fa": "سوتاترسپت"
    },
    "atc": "C02KX06",
    "holder": "Merck Sharp & Dohme B.V.",
@@ -1995,10 +2452,50 @@
    },
    "img": null,
    "tr": {
-    "de": null,
+    "de": {
+     "uses": [
+      "Winrevair ist ein Arzneimittel, das bei Erwachsenen mit pulmonaler arterieller Hypertonie (PAH) die körperliche Belastbarkeit verbessern soll. Patienten mit PAH haben einen ungewöhnlich hohen Blutdruck in den Lungenarterien, der Symptome wie Atemnot, Müdigkeit und Ohnmacht verursacht.",
+      "Winrevair wird in Kombination mit anderen PAH-Arzneimitteln bei Patienten mit mäßiger bis schwerer Einschränkung der körperlichen Aktivität angewendet (entsprechend WHO-Funktionsklasse II bis IV).",
+      "PAH ist selten, und Winrevair wurde am 9. Dezember 2020 als Arzneimittel für seltene Leiden („Orphan-Arzneimittel“) ausgewiesen. Weitere Informationen zur Ausweisung als Arzneimittel für seltene Leiden finden Sie auf den Internetseiten der EMA.",
+      "Winrevair enthält den Wirkstoff Sotatercept."
+     ],
+     "how": [
+      "Die Behandlung mit Winrevair sollte von einem Arzt eingeleitet und überwacht werden, der Erfahrung in der Diagnose und Behandlung von PAH hat. Das Arzneimittel ist nur auf ärztliche Verschreibung erhältlich.",
+      "Winrevair ist als Pulver erhältlich, das mit Wasser zu einer Lösung gemischt wird. Es wird alle 3 Wochen unter die Haut des Bauchs, des Oberarms oder des oberen Oberschenkels injiziert. Nach entsprechender Schulung können Patienten oder ihre Betreuungsperson Winrevair selbst injizieren.",
+      "Da Winrevair den Hämoglobinwert (das Protein in roten Blutkörperchen, das Sauerstoff im Körper transportiert) erhöhen und die Zahl der Blutplättchen (Bestandteile, die die Blutgerinnung unterstützen) senken kann, kontrolliert der Arzt diese Werte vor jeder der ersten 5 Dosen von Winrevair. Danach werden die Untersuchungen alle 3 bis 6 Monate wiederholt. Beim Auftreten bestimmter Nebenwirkungen muss der Arzt möglicherweise die Dosis anpassen oder die Behandlung unterbrechen oder beenden.",
+      "Weitere Informationen zur Anwendung von Winrevair entnehmen Sie der Packungsbeilage, oder wenden Sie sich an Ihren Arzt oder Apotheker."
+     ],
+     "mech": [
+      "Der Wirkstoff in Winrevair, Sotatercept, bindet an das Protein Aktivin und hemmt es. Dadurch verhindert er, dass sich kleine Blutgefäße in der Lunge verdicken und verengen. Das senkt den Blutdruck und erleichtert dem Herzen das Pumpen des Blutes."
+     ],
+     "risk": [
+      "Die vollständige Auflistung der Nebenwirkungen und Einschränkungen im Zusammenhang mit Winrevair ist der Packungsbeilage zu entnehmen.",
+      "Sehr häufige Nebenwirkungen von Winrevair (die mehr als 1 von 10 Behandelten betreffen können) sind Kopfschmerzen, Epistaxis (Nasenbluten), Teleangiektasie (kleine rote Blutgefäße in der Haut), Durchfall, erhöhte Hämoglobinwerte, Schwindel, Rückenschmerzen, Hautausschlag, Thrombozytopenie (niedrige Blutplättchenzahl) und Zahnfleischbluten.",
+      "Einige Nebenwirkungen können schwerwiegend sein. Die häufigsten schwerwiegenden Nebenwirkungen von Winrevair (die bis zu 1 von 100 Behandelten betreffen können) sind Thrombozytopenie, Epistaxis und Schwindel.",
+      "Winrevair darf nicht bei Patienten angewendet werden, deren Blutplättchenzahl dauerhaft niedrig ist (weniger als 50 x 10⁹/l), da es das Blutungsrisiko erhöhen kann. Winrevair sollte auch nicht während der Schwangerschaft angewendet werden, da es dem ungeborenen Kind schaden kann."
+     ]
+    },
     "fa": {
      "uses": [
-      "برای بهبود توان فعالیت بدنی در بزرگسالان مبتلا به فشار خون شریانی ریوی (PAH)."
+      "Winrevair دارویی است که برای بهبود توانایی فعالیت بدنی در بزرگسالان مبتلا به پرفشاری شریانی ریه (PAH) به کار می‌رود. در بیماران مبتلا به PAH فشار خون در سرخرگ‌های ریه به‌طور غیرطبیعی بالا است و علائمی مانند تنگی نفس، خستگی و غش ایجاد می‌کند.",
+      "Winrevair همراه با سایر داروهای PAH در بیمارانی مصرف می‌شود که محدودیت متوسط تا شدید در فعالیت بدنی دارند (معادل کلاس عملکردی II تا IV سازمان جهانی بهداشت).",
+      "PAH بیماری نادری است و Winrevair در ۹ دسامبر ۲۰۲۰ به‌عنوان «داروی یتیم» (دارویی برای بیماری‌های نادر) تعیین شد. اطلاعات بیشتر درباره این عنوان در وب‌سایت EMA موجود است.",
+      "Winrevair حاوی ماده مؤثره سوتاترسپت است."
+     ],
+     "how": [
+      "درمان با Winrevair باید زیر نظر پزشکی شروع و دنبال شود که در تشخیص و درمان PAH تجربه دارد. این دارو فقط با نسخه پزشک قابل تهیه است.",
+      "Winrevair به شکل پودری عرضه می‌شود که با آب مخلوط و به محلول تبدیل می‌شود. این دارو هر ۳ هفته زیر پوست شکم، بازو یا بالای ران تزریق می‌شود. بیمار یا مراقب او پس از آموزش می‌تواند Winrevair را خودش تزریق کند.",
+      "چون Winrevair می‌تواند هموگلوبین (پروتئینی در گلبول‌های قرمز که اکسیژن را در بدن حمل می‌کند) را افزایش و پلاکت‌ها (اجزایی که به لخته شدن خون کمک می‌کنند) را کاهش دهد، پزشک مقدار آن‌ها را پیش از هر یک از ۵ دوز اول Winrevair بررسی می‌کند. این آزمایش‌ها سپس هر ۳ تا ۶ ماه تکرار می‌شوند. در صورت بروز برخی عوارض جانبی، ممکن است لازم باشد پزشک دوز را تنظیم یا درمان را موقتاً یا کاملاً قطع کند.",
+      "برای اطلاعات بیشتر درباره مصرف Winrevair، بروشور دارو را بخوانید یا با پزشک یا داروساز خود تماس بگیرید."
+     ],
+     "mech": [
+      "ماده مؤثره Winrevair، یعنی سوتاترسپت، به پروتئینی به نام اکتیوین متصل می‌شود و آن را مهار می‌کند. به این ترتیب از ضخیم و تنگ شدن رگ‌های کوچک ریه جلوگیری می‌شود، فشار خون پایین می‌آید و پمپاژ خون برای قلب آسان‌تر می‌شود."
+     ],
+     "risk": [
+      "برای فهرست کامل عوارض جانبی و محدودیت‌های Winrevair، بروشور دارو را بخوانید.",
+      "شایع‌ترین عوارض جانبی Winrevair (که ممکن است در بیش از ۱ نفر از هر ۱۰ نفر رخ دهد) شامل سردرد، خون‌دماغ، تلانژکتازی (رگ‌های خونی کوچک و قرمز در پوست)، اسهال، افزایش هموگلوبین، سرگیجه، کمردرد، بثورات پوستی، ترومبوسیتوپنی (کم بودن پلاکت‌های خون) و خونریزی لثه است.",
+      "برخی عوارض جانبی ممکن است جدی باشند. شایع‌ترین عوارض جدی Winrevair (که ممکن است تا ۱ نفر از هر ۱۰۰ نفر را درگیر کند) شامل ترومبوسیتوپنی، خون‌دماغ و سرگیجه است.",
+      "Winrevair نباید به بیمارانی داده شود که پلاکت خونشان پیوسته پایین است (کمتر از ۵۰ × ۱۰⁹ در لیتر)، زیرا ممکن است خطر خونریزی را افزایش دهد. Winrevair در دوران بارداری نیز نباید مصرف شود، زیرا ممکن است به جنین آسیب برساند."
      ]
     }
    }
@@ -2011,8 +2508,8 @@
    "name": "Awiqli",
    "inn": {
     "en": "insulin icodec",
-    "de": null,
-    "fa": null
+    "de": "Insulin icodec",
+    "fa": "انسولین آیکودک"
    },
    "atc": "A10AE07",
    "holder": "Novo Nordisk A/S",
@@ -2068,7 +2565,29 @@
      "stamp": null
     }
    },
-   "img": null
+   "img": null,
+   "tr": {
+    "de": null,
+    "fa": {
+     "uses": [
+      "Awiqli دارویی برای درمان بزرگسالان مبتلا به دیابت است. این دارو حاوی ماده مؤثره انسولین آیکودک، یک انسولین طولانی‌اثر، است."
+     ],
+     "how": [
+      "Awiqli فقط با نسخه پزشک قابل تهیه است. این دارو یک بار در هفته، هر هفته در همان روز، زیر پوست شکم، ران یا بازو تزریق می‌شود. دوز بر اساس قند خون بیمار تنظیم می‌شود که باید به‌طور منظم آزمایش شود.",
+      "در بیماران مبتلا به دیابت نوع ۱، Awiqli باید همراه با انسولین کوتاه‌اثر مصرف شود تا نیاز به انسولین در وعده‌های غذایی تأمین شود.",
+      "در بیماران مبتلا به دیابت نوع ۲، Awiqli را می‌توان به‌تنهایی یا همراه با سایر داروهای دیابت، از جمله انسولین کوتاه‌اثر، مصرف کرد.",
+      "هنگام تغییر درمان از یک انسولین طولانی‌اثر دیگر، دوز اول Awiqli را می‌توان ۵۰ درصد افزایش داد تا قند خون سریع‌تر کنترل شود. در بیماران مبتلا به دیابت نوع ۱، دوز اول Awiqli باید همیشه ۵۰ درصد افزایش یابد.",
+      "برای اطلاعات بیشتر درباره مصرف Awiqli، بروشور دارو را بخوانید یا با پزشک یا کادر درمان خود تماس بگیرید."
+     ],
+     "mech": [
+      "دیابت بیماری‌ای است که در آن قند خون بالا است؛ یا چون بدن نمی‌تواند انسولین تولید کند (دیابت نوع ۱)، یا چون بدن انسولین کافی نمی‌سازد یا نمی‌تواند از آن به‌طور مؤثر استفاده کند (دیابت نوع ۲). انسولین جایگزین موجود در Awiqli مانند انسولین خود بدن عمل می‌کند و به ورود گلوکز از خون به سلول‌ها کمک می‌کند. این کار قند خون را کنترل می‌کند و علائم و عوارض دیابت را کاهش می‌دهد. انسولین آیکودک در خون به پروتئینی به نام آلبومین متصل می‌شود؛ در نتیجه مدت بیشتری در بدن می‌ماند و اثرش طولانی‌تر می‌شود."
+     ],
+     "risk": [
+      "برای فهرست کامل عوارض جانبی و محدودیت‌های Awiqli، بروشور دارو را بخوانید.",
+      "شایع‌ترین عوارض جانبی Awiqli (که ممکن است در بیش از ۱ نفر از هر ۱۰ نفر رخ دهد) شامل هیپوگلیسمی (افت قند خون) است. در بیماران مبتلا به دیابت نوع ۱، افت قند خون در مقایسه با انسولین پایه روزانه شایع‌تر است."
+     ]
+    }
+   }
   },
   {
    "id": "ema-006113-emblaveo",
@@ -2078,8 +2597,8 @@
    "name": "Emblaveo",
    "inn": {
     "en": "avibactam, aztreonam",
-    "de": null,
-    "fa": null
+    "de": "Avibactam, Aztreonam",
+    "fa": "آویباکتام، آزترئونام"
    },
    "atc": "J01DF51",
    "holder": "Pfizer Europe MA EEIG",
@@ -2149,7 +2668,24 @@
     "de": null,
     "fa": {
      "uses": [
-      "آنتی‌بیوتیک برای بزرگسالان: عفونت‌های پیچیده شکم، ذات‌الریه بیمارستانی، عفونت‌های پیچیده مجاری ادراری و عفونت با برخی باکتری‌های گرم منفی هنگامی که گزینه‌های درمانی محدود است."
+      "Emblaveo آنتی‌بیوتیکی است که در بزرگسالان برای درمان این موارد به کار می‌رود:",
+      "• عفونت‌های پیچیده (دشواردرمان) داخل شکم؛ پنومونی بیمارستانی (عفونت ریه که در دوران بستری در بیمارستان ایجاد می‌شود)، از جمله پنومونی مرتبط با ونتیلاتور (پنومونی در بیمارانی که برای کمک به تنفس از دستگاهی به نام ونتیلاتور استفاده می‌کنند)؛",
+      "• عفونت‌های پیچیده دستگاه ادراری (بخش‌هایی از بدن که ادرار را جمع و دفع می‌کنند)، از جمله پیلونفریت (عفونت کلیه)؛",
+      "• عفونت‌های ناشی از انواعی از باکتری‌ها به نام باکتری‌های گرم‌منفی هوازی، وقتی گزینه‌های درمانی بیمار محدود است.",
+      "Emblaveo حاوی مواد مؤثره آزترئونام و آویباکتام است."
+     ],
+     "how": [
+      "این دارو فقط با نسخه پزشک قابل تهیه است و پزشک باید راهنماهای رسمی مصرف درست آنتی‌بیوتیک‌ها را در نظر بگیرد. درمان عفونت‌های ناشی از باکتری‌های گرم‌منفی هوازی فقط باید پس از مشورت با پزشکی شروع شود که در درمان بیماری‌های عفونی تجربه دارد.",
+      "Emblaveo به‌صورت انفوزیون (سرم) در ورید داده می‌شود که ۳ ساعت طول می‌کشد. دارو بسته به عملکرد کلیه‌های بیمار هر ۶ تا ۱۲ ساعت داده می‌شود. طول درمان بسته به نوع عفونت ۵ تا ۱۴ روز است.",
+      "برای اطلاعات بیشتر درباره مصرف Emblaveo، بروشور دارو را بخوانید یا با پزشک یا داروساز خود تماس بگیرید."
+     ],
+     "mech": [
+      "مواد مؤثره Emblaveo، یعنی آزترئونام و آویباکتام، به روش‌های مختلف اثر می‌کنند. آزترئونام نوعی آنتی‌بیوتیک به نام مونوباکتام است که به گروه بزرگ‌تر آنتی‌بیوتیک‌های بتالاکتام تعلق دارد. این ماده مانع ساخت دیواره سلولی برخی باکتری‌ها می‌شود و به این ترتیب آن‌ها را از بین می‌برد.",
+      "آویباکتام عمل برخی آنزیم‌های باکتری به نام بتالاکتاماز را مهار می‌کند. این آنزیم‌ها به باکتری‌ها امکان می‌دهند آنتی‌بیوتیک‌های بتالاکتام مانند آزترئونام را تجزیه کنند و به آن مقاوم شوند. آویباکتام با مهار این آنزیم‌ها باعث می‌شود آزترئونام بر باکتری‌هایی که در غیر این صورت مقاوم بودند اثر کند."
+     ],
+     "risk": [
+      "برای فهرست کامل عوارض جانبی و محدودیت‌های Emblaveo، بروشور دارو را بخوانید.",
+      "شایع‌ترین عوارض جانبی Emblaveo (که ممکن است تا ۱ نفر از هر ۱۰ نفر را درگیر کند) شامل کم‌خونی، اسهال و افزایش آنزیم‌های کبدی خون است."
      ]
     }
    }
@@ -2162,8 +2698,8 @@
    "name": "Exblifep",
    "inn": {
     "en": "cefepime dihydrochloride monohydrate, Enmetazobactam",
-    "de": null,
-    "fa": null
+    "de": "Cefepim, Enmetazobactam",
+    "fa": "سفپیم، انمتازوباکتام"
    },
    "atc": "J01DE51",
    "holder": "Advanz Pharma Limited",
@@ -2239,7 +2775,28 @@
     "de": null,
     "fa": {
      "uses": [
-      "آنتی‌بیوتیک برای بزرگسالان: عفونت‌های پیچیده مجاری ادراری، ذات‌الریه بیمارستانی و عفونت خون مرتبط با آن‌ها."
+      "Exblifep آنتی‌بیوتیکی است که در بزرگسالان برای درمان این موارد به کار می‌رود:",
+      "• عفونت‌های پیچیده (دشواردرمان) دستگاه ادراری (بخش‌هایی از بدن که ادرار را جمع و دفع می‌کنند)، از جمله پیلونفریت (عفونت کلیه)؛",
+      "• پنومونی بیمارستانی (عفونت ریه که در بیمارستان ایجاد می‌شود)، از جمله پنومونی مرتبط با ونتیلاتور (پنومونی در بیمارانی که برای کمک به تنفس از دستگاهی به نام ونتیلاتور استفاده می‌کنند)؛",
+      "• باکتریمی (وجود باکتری در خون) وقتی با عفونت پیچیده دستگاه ادراری یا پنومونی بیمارستانی مرتبط است یا گمان می‌رود مرتبط باشد.",
+      "پزشک باید راهنماهای رسمی مصرف درست آنتی‌بیوتیک‌ها را در نظر بگیرد.",
+      "Exblifep دو ماده مؤثره دارد: سفپیم و انمتازوباکتام."
+     ],
+     "how": [
+      "این دارو فقط با نسخه پزشک قابل تهیه است.",
+      "Exblifep به‌صورت انفوزیون (سرم) در ورید داده می‌شود. انفوزیون هر ۸ ساعت انجام می‌شود و ۲ ساعت (برای عفونت پیچیده دستگاه ادراری، از جمله پیلونفریت) یا ۴ ساعت (برای پنومونی بیمارستانی، از جمله پنومونی مرتبط با ونتیلاتور) طول می‌کشد.",
+      "طول درمان بسته به شدت و محل عفونت و پاسخ به درمان ۷ تا ۱۴ روز است.",
+      "برای اطلاعات بیشتر درباره مصرف Exblifep، بروشور دارو را بخوانید یا با پزشک یا داروساز خود تماس بگیرید."
+     ],
+     "mech": [
+      "مواد مؤثره Exblifep، یعنی سفپیم و انمتازوباکتام، به روش‌های مختلف اثر می‌کنند.",
+      "سفپیم نوعی آنتی‌بیوتیک به نام سفالوسپورین است که به گروه بزرگ‌تر آنتی‌بیوتیک‌های «بتالاکتام» تعلق دارد. این ماده مانع ساخت دیواره سلولی برخی باکتری‌ها می‌شود و به این ترتیب باکتری‌ها را از بین می‌برد.",
+      "انمتازوباکتام عمل برخی آنزیم‌های باکتری به نام بتالاکتاماز را مهار می‌کند. این آنزیم‌ها به باکتری‌ها امکان می‌دهند آنتی‌بیوتیک‌های بتالاکتام مانند سفپیم را تجزیه کنند و به آن مقاوم شوند. انمتازوباکتام با مهار این آنزیم‌ها باعث می‌شود سفپیم بر باکتری‌هایی که در غیر این صورت مقاوم بودند اثر کند."
+     ],
+     "risk": [
+      "برای فهرست کامل عوارض جانبی و محدودیت‌های Exblifep، بروشور دارو را بخوانید.",
+      "شایع‌ترین عوارض جانبی Exblifep (که ممکن است تا ۱ نفر از هر ۱۰ نفر را درگیر کند) شامل بالا بودن آلانین آمینوترانسفراز و آسپارتات آمینوترانسفراز (آنزیم‌های کبدی)، اسهال و فلبیت (التهاب ورید) در محل انفوزیون است. عوارض جانبی جدی Exblifep شامل کولیت (التهاب روده بزرگ) ناشی از باکتری Clostridioides difficile است (که ممکن است در بیش از ۱ نفر از هر ۱۰۰۰ نفر رخ دهد).",
+      "Exblifep نباید در افرادی مصرف شود که به آنتی‌بیوتیک‌های گروه سفالوسپورین حساسیت (آلرژی) دارند یا به سایر آنتی‌بیوتیک‌های بتالاکتام حساسیت شدید دارند."
      ]
     }
    }
@@ -2253,7 +2810,7 @@
    "inn": {
     "en": "gefapixant",
     "de": "Gefapixant",
-    "fa": null
+    "fa": "گفاپیکسانت"
    },
    "atc": "R05DB29",
    "holder": "Merck Sharp & Dohme B.V.",
@@ -2316,7 +2873,19 @@
     "de": null,
     "fa": {
      "uses": [
-      "برای بزرگسالان مبتلا به سرفه مزمن که علت آن نامشخص است یا درمان‌های دیگر مؤثر نبوده‌اند."
+      "Lyfnua دارویی برای درمان بزرگسالان مبتلا به سرفه مزمن (طولانی‌مدت) است که علت آن مشخص نیست یا درمان‌های دیگر در آن مؤثر نبوده‌اند.",
+      "این دارو حاوی ماده مؤثره گفاپیکسانت است."
+     ],
+     "how": [
+      "Lyfnua به شکل قرص عرضه می‌شود که دو بار در روز از راه دهان مصرف می‌شود؛ این دارو فقط با نسخه پزشک قابل تهیه است.",
+      "برای اطلاعات بیشتر درباره مصرف Lyfnua، بروشور دارو را بخوانید یا با پزشک یا داروساز خود تماس بگیرید."
+     ],
+     "mech": [
+      "در پاسخ به التهاب یا تحریک راه‌های هوایی، سلول‌های پوشش داخلی این راه‌ها مقدار زیادی از ماده‌ای به نام ATP تولید می‌کنند. ATP به گیرنده‌های (هدف‌های) مشخصی روی سلول‌های عصبی راه‌های هوایی متصل می‌شود، اعصاب را تحریک می‌کند و میل به سرفه ایجاد می‌کند. ماده مؤثره Lyfnua، یعنی گفاپیکسانت، این گیرنده‌ها را مهار می‌کند و مانع می‌شود که اعصاب رفلکس سرفه را فعال کنند."
+     ],
+     "risk": [
+      "برای فهرست کامل عوارض جانبی و محدودیت‌های Lyfnua، بروشور دارو را بخوانید.",
+      "شایع‌ترین عوارض جانبی Lyfnua (که ممکن است در بیش از ۱ نفر از هر ۱۰ نفر رخ دهد) شامل اختلالات چشایی است: دیس‌ژوزی (تغییر حس چشایی)، آژوزی (از دست دادن حس چشایی) و هیپوژوزی (کاهش حس چشایی)."
      ]
     }
    }
@@ -2329,8 +2898,8 @@
    "name": "Aquipta",
    "inn": {
     "en": "atogepant",
-    "de": null,
-    "fa": null
+    "de": "Atogepant",
+    "fa": "آتوژپانت"
    },
    "atc": "N02CD07",
    "holder": "AbbVie Deutschland GmbH & Co. KG",
@@ -2390,7 +2959,20 @@
     "de": null,
     "fa": {
      "uses": [
-      "برای درمان میگرن با یا بدون اورا در بزرگسالان، و برای پیشگیری در افرادی که دست‌کم ۴ روز در ماه میگرن دارند."
+      "Aquipta دارویی است که در بزرگسالان برای درمان میگرن با یا بدون اورا (تجربه غیرعادی بینایی یا سایر حواس) به کار می‌رود. همچنین برای پیشگیری از میگرن در بزرگسالانی مصرف می‌شود که حداقل ۴ روز در ماه میگرن دارند.",
+      "Aquipta حاوی ماده مؤثره آتوژپانت است."
+     ],
+     "how": [
+      "Aquipta فقط با نسخه پزشک قابل تهیه است. این دارو به شکل قرص عرضه می‌شود که برای پیشگیری از میگرن یک بار در روز و برای درمان میگرن در صورت نیاز از راه دهان مصرف می‌شود.",
+      "افرادی که Aquipta را برای پیشگیری از میگرن مصرف می‌کنند نباید از این دارو برای درمان حمله میگرن استفاده کنند، زیرا حداکثر دوز روزانه توصیه‌شده را از قبل مصرف کرده‌اند.",
+      "برای اطلاعات بیشتر درباره مصرف Aquipta، بروشور دارو را بخوانید یا با پزشک یا داروساز خود تماس بگیرید."
+     ],
+     "mech": [
+      "نحوه دقیق اثر Aquipta کاملاً شناخته نشده است. ماده مؤثره Aquipta، یعنی آتوژپانت، به گیرنده‌های (هدف‌های) پروتئین‌هایی به نام CGRP و آمیلین-۱ متصل می‌شود. این پروتئین‌ها در ایجاد میگرن نقش دارند. دارو با اتصال به این گیرنده‌ها مانع اتصال CGRP و آمیلین-۱ به آن‌ها می‌شود. این کار به درمان و پیشگیری از میگرن کمک می‌کند."
+     ],
+     "risk": [
+      "برای فهرست کامل عوارض جانبی و محدودیت‌های Aquipta، بروشور دارو را بخوانید.",
+      "شایع‌ترین عوارض جانبی Aquipta هنگام مصرف برای پیشگیری از میگرن (که ممکن است تا ۱ نفر از هر ۱۰ نفر را درگیر کند) شامل تهوع، یبوست، خستگی، خواب‌آلودگی، کاهش اشتها و کاهش وزن است. هنگام مصرف برای درمان میگرن، شایع‌ترین عارضه جانبی Aquipta (که ممکن است تا ۱ نفر از هر ۱۰ نفر را درگیر کند) تهوع است."
      ]
     }
    }
@@ -2473,7 +3055,22 @@
     "de": null,
     "fa": {
      "uses": [
-      "برای درمان کوتاه‌مدت بی‌خوابی اولیه (کیفیت بد خواب) در بیماران ۵۵ ساله و بالاتر."
+      "Melatonin Neurim دارویی است که به‌تنهایی برای درمان کوتاه‌مدت بی‌خوابی اولیه (کیفیت پایین خواب) در بیماران ۵۵ ساله و بالاتر به کار می‌رود. «اولیه» یعنی برای بی‌خوابی هیچ علت مشخصی، از جمله علت جسمی، روانی یا محیطی، پیدا نشده است.",
+      "Melatonin Neurim حاوی ماده مؤثره ملاتونین است.",
+      "این دارو همان Circadin است که قبلاً در اتحادیه اروپا مجوز گرفته است. شرکت سازنده Circadin موافقت کرده است که داده‌های علمی آن برای Melatonin Neurim استفاده شود («رضایت آگاهانه»)."
+     ],
+     "how": [
+      "Melatonin Neurim فقط با نسخه پزشک قابل تهیه است.",
+      "این دارو به شکل قرص عرضه می‌شود؛ دوز توصیه‌شده یک قرص در روز است که یک تا دو ساعت پیش از خواب و پس از غذا مصرف می‌شود. این دوز را می‌توان تا ۱۳ هفته ادامه داد.",
+      "برای اطلاعات بیشتر درباره مصرف Melatonin Neurim، بروشور دارو را بخوانید یا با پزشک یا داروساز خود تماس بگیرید."
+     ],
+     "mech": [
+      "ماده مؤثره Melatonin Neurim، یعنی ملاتونین، هورمونی طبیعی است که در تنظیم چرخه خواب بدن نقش دارد. مقدار ملاتونین خون به‌طور معمول با تاریک شدن هوا بالا می‌رود و در نیمه‌شب به اوج می‌رسد. افراد مسن ممکن است ملاتونین کمتری تولید کنند و دچار بی‌خوابی شوند. Melatonin Neurim مقدار ملاتونین خون آن‌ها را افزایش می‌دهد و به خوابیدن کمک می‌کند. ماده مؤثره Melatonin Neurim طی چند ساعت به‌آهستگی آزاد می‌شود (قرص آهسته‌رهش) که تولید طبیعی ملاتونین در بدن را تقلید می‌کند."
+     ],
+     "risk": [
+      "شایع‌ترین عوارض جانبی Melatonin Neurim (که ممکن است تا ۱ نفر از هر ۱۰۰ نفر را درگیر کند) شامل سردرد، نازوفارنژیت (التهاب بینی و گلو)، کمردرد و درد مفاصل است.",
+      "این عوارض در افرادی که دارونما مصرف می‌کردند نیز شایع بود.",
+      "برای فهرست کامل عوارض جانبی و محدودیت‌های Melatonin Neurim، بروشور دارو را بخوانید."
      ]
     }
    }
@@ -2486,8 +3083,8 @@
    "name": "Rayvow",
    "inn": {
     "en": "lasmiditan succinate",
-    "de": null,
-    "fa": null
+    "de": "Lasmiditan",
+    "fa": "لاسمیدیتان"
    },
    "atc": "N02CC08",
    "holder": "Eli Lilly Nederland B.V.",
@@ -2551,7 +3148,23 @@
     "de": null,
     "fa": {
      "uses": [
-      "برای درمان میگرن با یا بدون اورا در بزرگسالان."
+      "Rayvow دارویی برای درمان میگرن با یا بدون اورا (تجربه‌های غیرعادی بینایی یا سایر حواس) در بزرگسالان است.",
+      "Rayvow حاوی ماده مؤثره لاسمیدیتان است."
+     ],
+     "how": [
+      "Rayvow به شکل قرص عرضه می‌شود و از راه دهان مصرف می‌شود. دوز شروع توصیه‌شده ۱۰۰ میلی‌گرم است. دوز ممکن است بسته به پاسخ بیمار به درمان تنظیم شود.",
+      "اگر میگرن پس از دوز اول ۵۰ یا ۱۰۰ میلی‌گرم برطرف شود و سپس در عرض ۲۴ ساعت برگردد، می‌توان دوز دوم با همان مقدار را حداقل دو ساعت پس از دوز اول مصرف کرد. در هیچ بازه ۲۴ ساعته‌ای نباید بیش از ۲۰۰ میلی‌گرم مصرف شود.",
+      "اگر میگرن پس از دوز اول برطرف نشود، بعید است دوز دوم برای همان حمله مؤثر باشد.",
+      "این دارو فقط با نسخه پزشک قابل تهیه است.",
+      "برای اطلاعات بیشتر درباره مصرف Rayvow، بروشور دارو را بخوانید یا با پزشک یا داروساز خود تماس بگیرید."
+     ],
+     "mech": [
+      "علائم میگرن را می‌توان از طریق یک پیام‌رسان شیمیایی به نام سروتونین (۵-هیدروکسی‌تریپتامین، 5-HT) در گیرنده‌های (محل‌های هدف) مشخصی در مغز، از جمله گیرنده 5-HT1F، کاهش داد. ماده مؤثره Rayvow، یعنی لاسمیدیتان، آگونیست گیرنده 5-HT1F است؛ یعنی یکی از این گیرنده‌های سروتونین را فعال می‌کند. نحوه دقیق اثر دارو کاملاً شناخته نشده است، اما گمان می‌رود لاسمیدیتان با اتصال به این گیرنده‌ها هم مقدار سایر پیام‌رسان‌های شیمیایی مؤثر در میگرن را در مغز کاهش دهد و هم مسیرهای درد را سرکوب کند."
+     ],
+     "risk": [
+      "شایع‌ترین عارضه جانبی Rayvow (که ممکن است در بیش از ۱ نفر از هر ۱۰ نفر رخ دهد) سرگیجه است.",
+      "سایر عوارض جانبی (که ممکن است تا ۱ نفر از هر ۱۰ نفر را درگیر کند) خواب‌آلودگی، خستگی، پارستزی (احساس غیرطبیعی مانند سوزن‌سوزن شدن)، تهوع، ورتیگو (احساس چرخش)، هیپوستزی (کاهش حس لامسه) و ضعف عضلانی است.",
+      "برای فهرست کامل عوارض جانبی و محدودیت‌های Rayvow، بروشور دارو را بخوانید."
      ]
     }
    }
@@ -2564,8 +3177,8 @@
    "name": "Quviviq",
    "inn": {
     "en": "daridorexant hydrochloride",
-    "de": null,
-    "fa": null
+    "de": "Daridorexant",
+    "fa": "داریدورکسانت"
    },
    "atc": "N05CJ03",
    "holder": "Idorsia Pharmaceuticals Deutschland GmbH",
@@ -2628,7 +3241,21 @@
     "de": null,
     "fa": {
      "uses": [
-      "برای بزرگسالان مبتلا به بی‌خوابی که دست‌کم ۳ ماه ادامه داشته و بر عملکرد روزانه تأثیر قابل توجهی دارد."
+      "Quviviq دارویی برای درمان بزرگسالان مبتلا به بی‌خوابی (دشواری در خوابیدن) است که حداقل ۳ ماه طول کشیده و تأثیر قابل توجهی بر عملکرد روزانه آن‌ها دارد.",
+      "Quviviq حاوی ماده مؤثره داریدورکسانت است."
+     ],
+     "how": [
+      "این دارو فقط با نسخه پزشک قابل تهیه است. دارو به شکل قرص عرضه می‌شود و دوز توصیه‌شده یک قرص ۵۰ میلی‌گرمی در شب، حداکثر ۳۰ دقیقه پیش از رفتن به رختخواب، است. اگر پزشک دوز کمتر را مناسب بداند، دوز می‌تواند یک قرص ۲۵ میلی‌گرمی در شب باشد.",
+      "اگر Quviviq همراه غذا یا کمی پس از آن مصرف شود، ممکن است اثر آن دیرتر شروع شود. اگر مشکلات کبدی دارید یا برخی داروهای دیگر را مصرف می‌کنید، پزشک ممکن است دوز کمتری تجویز کند. درمان باید تا حد امکان کوتاه باشد و پزشک باید ظرف ۳ ماه آن را دوباره ارزیابی کند.",
+      "برای اطلاعات بیشتر درباره مصرف Quviviq، بروشور دارو را بخوانید یا با پزشک یا داروساز خود تماس بگیرید."
+     ],
+     "mech": [
+      "ماده مؤثره Quviviq، یعنی داریدورکسانت، یک آنتاگونیست دوگانه گیرنده اورکسین (DORA) است. این ماده عمل اورکسین را مهار می‌کند؛ ماده‌ای که مغز تولید می‌کند و باعث بیداری می‌شود. Quviviq این کار را با اتصال به دو نوع گیرنده (هدف) اورکسین انجام می‌دهد. به این ترتیب Quviviq کمک می‌کند فرد سریع‌تر به خواب برود، مدت بیشتری در خواب بماند و در طول روز عملکرد بهتری داشته باشد."
+     ],
+     "risk": [
+      "شایع‌ترین عوارض جانبی Quviviq (که ممکن است تا ۱ نفر از هر ۱۰ نفر را درگیر کند) سردرد و خواب‌آلودگی است. بیشتر عوارض جانبی خفیف یا متوسط هستند.",
+      "Quviviq نباید در افرادی مصرف شود که به هر یک از مواد تشکیل‌دهنده دارو حساسیت (آلرژی) دارند، مبتلا به نارکولپسی (نوعی اختلال خواب که باعث به خواب رفتن ناگهانی و غیرمنتظره می‌شود) هستند یا «مهارکننده‌های قوی CYP3A4» (گروهی از داروها) مصرف می‌کنند.",
+      "برای فهرست کامل عوارض جانبی و محدودیت‌های Quviviq، بروشور دارو را بخوانید."
      ]
     }
    }
@@ -2641,8 +3268,8 @@
    "name": "Vydura",
    "inn": {
     "en": "rimegepant",
-    "de": null,
-    "fa": null
+    "de": "Rimegepant",
+    "fa": "ریمژپانت"
    },
    "atc": "N02CD06",
    "holder": "Pfizer Europe MA EEIG",
@@ -2698,10 +3325,32 @@
    },
    "img": null,
    "tr": {
-    "de": null,
+    "de": {
+     "how": [
+      "Vydura ist als gefriergetrocknetes Plättchen erhältlich, das auf oder unter die Zunge gelegt wird, wo es sich auflöst.",
+      "Vydura wird zur Behandlung der Migräne einmal täglich und zur Vorbeugung von Migräne einmal alle zwei Tage angewendet.",
+      "Das Arzneimittel ist nur auf ärztliche Verschreibung erhältlich.",
+      "Weitere Informationen zur Anwendung von Vydura entnehmen Sie der Packungsbeilage, oder wenden Sie sich an Ihren Arzt oder Apotheker."
+     ]
+    },
     "fa": {
      "uses": [
-      "برای درمان میگرن با یا بدون اورا در بزرگسالان، و برای پیشگیری در افرادی که دست‌کم ۴ حمله میگرن در ماه دارند."
+      "Vydura دارویی برای درمان میگرن با یا بدون اورا (تجربه‌های غیرعادی بینایی یا سایر حواس) در بزرگسالان است. همچنین برای پیشگیری از میگرن در بزرگسالانی مصرف می‌شود که حداقل ۴ حمله میگرن در ماه دارند.",
+      "Vydura حاوی ماده مؤثره ریمژپانت است."
+     ],
+     "how": [
+      "Vydura به شکل ورقه خشک‌شده انجمادی عرضه می‌شود که روی زبان یا زیر زبان گذاشته می‌شود و همان‌جا حل می‌شود.",
+      "Vydura برای درمان میگرن یک بار در روز و برای پیشگیری از میگرن یک روز در میان یک بار مصرف می‌شود.",
+      "این دارو فقط با نسخه پزشک قابل تهیه است.",
+      "برای اطلاعات بیشتر درباره مصرف Vydura، بروشور دارو را بخوانید یا با پزشک یا داروساز خود تماس بگیرید."
+     ],
+     "mech": [
+      "یک پیام‌رسان شیمیایی به نام پپتید مرتبط با ژن کلسی‌تونین (CGRP) در ایجاد میگرن نقش دارد. ماده مؤثره Vydura، یعنی ریمژپانت، به گیرنده (هدف) CGRP متصل می‌شود. به این ترتیب دارو مانع اتصال CGRP به گیرنده می‌شود. این کار به درمان میگرن کمک می‌کند و از بروز آن نیز جلوگیری می‌کند."
+     ],
+     "risk": [
+      "شایع‌ترین عارضه جانبی Vydura (که ممکن است تا ۱ نفر از هر ۱۰ نفر را درگیر کند) تهوع است.",
+      "حساسیت (واکنش آلرژیک)، از جمله تنگی نفس و بثورات شدید پوستی، ممکن است تا ۱ نفر از هر ۱۰۰ نفر را درگیر کند.",
+      "برای فهرست کامل عوارض جانبی و محدودیت‌های Vydura، بروشور دارو را بخوانید."
      ]
     }
    }
@@ -2714,8 +3363,8 @@
    "name": "Vyepti",
    "inn": {
     "en": "Eptinezumab",
-    "de": null,
-    "fa": null
+    "de": "Eptinezumab",
+    "fa": "اپتینزوماب"
    },
    "atc": "N02CD",
    "holder": "H. Lundbeck A/S",
@@ -2774,7 +3423,20 @@
     "de": null,
     "fa": {
      "uses": [
-      "برای پیشگیری از میگرن در بزرگسالانی که دست‌کم ۴ روز در ماه میگرن دارند."
+      "Vyepti دارویی برای پیشگیری از میگرن در بزرگسالانی است که حداقل ۴ روز در ماه میگرن دارند.",
+      "Vyepti حاوی ماده مؤثره اپتینزوماب است."
+     ],
+     "how": [
+      "این دارو فقط با نسخه پزشک قابل تهیه است. درمان باید زیر نظر کادر درمانی شروع و پیگیری شود که در تشخیص و درمان میگرن تجربه دارد.",
+      "Vyepti هر ۱۲ هفته یک بار به‌صورت انفوزیون (سرم) در ورید طی ۳۰ دقیقه داده می‌شود. دوز توصیه‌شده ۱۰۰ میلی‌گرم است. بسته به پاسخ بیمار، این دوز ممکن است به ۳۰۰ میلی‌گرم افزایش یابد.",
+      "برای اطلاعات بیشتر درباره مصرف Vyepti، بروشور دارو را بخوانید یا با پزشک یا داروساز خود تماس بگیرید."
+     ],
+     "mech": [
+      "ماده‌ای در بدن به نام پپتید مرتبط با ژن کلسی‌تونین (CGRP) در ایجاد میگرن نقش دارد. ماده مؤثره Vyepti، یعنی اپتینزوماب، یک پادتن مونوکلونال (نوعی پروتئین) است که طوری طراحی شده که به CGRP متصل شود و مانع اتصال آن به هدفش روی سلول‌های بدن شود؛ به این ترتیب به پیشگیری از میگرن کمک می‌کند."
+     ],
+     "risk": [
+      "شایع‌ترین عوارض جانبی Vyepti (که ممکن است تا ۱ نفر از هر ۱۰ نفر را درگیر کند) نازوفارنژیت (التهاب بینی و گلو)، واکنش‌های حساسیتی (آلرژیک) و خستگی است.",
+      "برای فهرست کامل عوارض جانبی Vyepti، بروشور دارو را بخوانید."
      ]
     }
    }
@@ -2787,8 +3449,8 @@
    "name": "Sibnayal",
    "inn": {
     "en": "potassium citrate monohydrated, potassium hydrogen carbonate",
-    "de": null,
-    "fa": null
+    "de": "Kaliumcitrat, Kaliumhydrogencarbonat",
+    "fa": "پتاسیم سیترات، پتاسیم هیدروژن کربنات"
    },
    "atc": "A12BA30",
    "holder": "Advicenne S.A.",
@@ -2847,7 +3509,20 @@
     "de": null,
     "fa": {
      "uses": [
-      "برای بیماران از یک سالگی مبتلا به اسیدوز توبولی دیستال کلیه (dRTA) که در آن کلیه‌ها اسید را به‌خوبی دفع نمی‌کنند."
+      "Sibnayal دارویی برای درمان بیماران از یک سالگی مبتلا به اسیدوز توبولی دیستال کلیه (dRTA) است؛ بیماری‌ای که در آن کلیه‌ها اسید را به اندازه کافی از راه ادرار دفع نمی‌کنند. در نتیجه اسید در خون جمع می‌شود و علائمی مانند مشکلات شنوایی و رشد، استفراغ، سنگ کلیه و کاهش هوشیاری ایجاد می‌کند. این بیماری همچنین باعث افت پتاسیم خون می‌شود که می‌تواند به ضعف عضلانی و فلج بینجامد.",
+      "Sibnayal حاوی مواد مؤثره پتاسیم سیترات و پتاسیم هیدروژن کربنات است."
+     ],
+     "how": [
+      "Sibnayal به شکل گرانول آهسته‌رهش خوراکی عرضه می‌شود و فقط با نسخه پزشک قابل تهیه است. آهسته‌رهش یعنی ماده مؤثره Sibnayal پس از مصرف، طی چند ساعت به‌آهستگی در بدن آزاد می‌شود. دوز شروع به سن و وزن بیمار بستگی دارد و به‌تدریج افزایش می‌یابد تا به دوز مناسبی برسد که اسید و پتاسیم خون را به‌خوبی کنترل کند. Sibnayal دو بار در روز، معمولاً با فاصله دوازده ساعت، مصرف می‌شود.",
+      "برای اطلاعات بیشتر درباره مصرف Sibnayal، بروشور دارو را بخوانید یا با پزشک یا داروساز خود تماس بگیرید."
+     ],
+     "mech": [
+      "Sibnayal ترکیبی از دو نمک است: پتاسیم سیترات و پتاسیم هیدروژن کربنات.",
+      "چون این ترکیب قلیایی و حاوی پتاسیم است، اسید اضافی خون را خنثی می‌کند و پتاسیم را به حد طبیعی برمی‌گرداند؛ در نتیجه علائم بیماری تسکین می‌یابد."
+     ],
+     "risk": [
+      "شایع‌ترین عارضه جانبی Sibnayal (که ممکن است در بیش از ۱ نفر از هر ۱۰ نفر رخ دهد) درد شکم است. تهوع در شروع درمان، درد معده و درد روده ممکن است تا ۱ نفر از هر ۱۰ نفر را درگیر کند. برای فهرست کامل عوارض جانبی Sibnayal، بروشور دارو را بخوانید.",
+      "Sibnayal نباید در بیمارانی مصرف شود که عملکرد کلیه آن‌ها به‌طور متوسط یا شدید مختل است یا مبتلا به هیپرکالمی (پتاسیم بالای خون) هستند. برای فهرست کامل محدودیت‌ها، بروشور دارو را بخوانید."
      ]
     }
    }
@@ -2898,8 +3573,7 @@
       "Bradycardia (slow heart rate) can affect up to 1 in 10 people.",
       "When used for general anaesthesia the most common side effects with Byfavo (which may affect more than 1 in 10 people) are hypotension, nausea, vomiting and bradycardia.",
       "For the full list of side effects of Byfavo, see the package leaflet.",
-      "Byfavo must not be used in patients who are allergic to remimazolam, other benzodiazepines, or any other ingredients of Byfavo. Byfavo must also not be used in patients with unstable myasthenia gravis (a disease causing muscle weakness).",
-      "Byfavo (remimazolam)"
+      "Byfavo must not be used in patients who are allergic to remimazolam, other benzodiazepines, or any other ingredients of Byfavo. Byfavo must also not be used in patients with unstable myasthenia gravis (a disease causing muscle weakness)."
      ],
      "stamp": "2023-03"
     },
@@ -2939,7 +3613,27 @@
     "de": null,
     "fa": {
      "uses": [
-      "داروی آرام‌بخش که پیش از آزمایش یا اقدام پزشکی به بزرگسالان داده می‌شود تا آرام و خواب‌آلود شوند. فقط توسط کادر درمان."
+      "Byfavo داروی آرام‌بخشی است که پیش از یک آزمایش یا اقدام پزشکی به بزرگسالان داده می‌شود تا احساس آرامش و خواب‌آلودگی کنند.",
+      "Byfavo همچنین در بزرگسالان برای ایجاد و حفظ بیهوشی عمومی (بیهوشی کنترل‌شده برای جلوگیری از درد هنگام جراحی) به کار می‌رود.",
+      "Byfavo حاوی ماده مؤثره رمیمازولام است."
+     ],
+     "how": [
+      "وقتی Byfavo به‌عنوان آرام‌بخش استفاده می‌شود، باید توسط کادر درمانی داده شود که در آرام‌بخشی تجربه دارد.",
+      "در طول اقدام پزشکی باید یک نفر از کادر درمان نیز برای پایش بیمار حضور داشته باشد. تجهیزات احیا و دارویی (پادزهر) برای خنثی کردن اثر Byfavo باید در دسترس فوری باشد.",
+      "وقتی Byfavo برای بیهوشی عمومی استفاده می‌شود، باید توسط پزشک آموزش‌دیده در بیهوشی و در بیمارستان یا مرکزی مجهز به امکانات جراحی داده شود.",
+      "Byfavo به‌صورت تزریق در ورید داده می‌شود. وقتی به‌عنوان آرام‌بخش استفاده می‌شود، دوز به میزان خواب‌آلودگی مورد نیاز، مصرف داروهای دیگر مانند اپیوئیدها و سن و وزن بیمار بستگی دارد.",
+      "وقتی برای بیهوشی عمومی استفاده می‌شود، دوز به پاسخ هر بیمار و داروهای دیگری که برای آماده‌سازی جراحی داده شده‌اند بستگی دارد.",
+      "Byfavo فقط با نسخه پزشک قابل تهیه است. برای اطلاعات بیشتر درباره مصرف Byfavo، بروشور دارو را بخوانید یا با پزشک یا داروساز خود تماس بگیرید."
+     ],
+     "mech": [
+      "ماده مؤثره Byfavo، یعنی رمیمازولام، به گروهی از داروهای آرام‌بخش به نام بنزودیازپین‌ها تعلق دارد. این ماده به محل مشخصی روی گیرنده (هدف) انتقال‌دهنده عصبی گاما-آمینوبوتیریک اسید (GABA) در مغز متصل می‌شود. انتقال‌دهنده‌های عصبی مواد شیمیایی‌ای هستند که سلول‌های عصبی از طریق آن‌ها با هم ارتباط برقرار می‌کنند و GABA فعالیت الکتریکی مغز را کاهش می‌دهد. رمیمازولام با فعال کردن گیرنده GABA-A فعالیت مغز را کم می‌کند. میزان اثر Byfavo بر فعالیت مغز به دوز و سایر داروهای استفاده‌شده در طول اقدام پزشکی بستگی دارد."
+     ],
+     "risk": [
+      "هنگام استفاده به‌عنوان آرام‌بخش، شایع‌ترین عوارض جانبی Byfavo (که ممکن است در بیش از ۱ نفر از هر ۱۰ نفر رخ دهد) افت فشار خون و دپرسیون تنفسی (کاهش و ضعیف شدن تنفس) است.",
+      "برادی‌کاردی (کندی ضربان قلب) ممکن است تا ۱ نفر از هر ۱۰ نفر را درگیر کند.",
+      "هنگام استفاده برای بیهوشی عمومی، شایع‌ترین عوارض جانبی Byfavo (که ممکن است در بیش از ۱ نفر از هر ۱۰ نفر رخ دهد) افت فشار خون، تهوع، استفراغ و برادی‌کاردی است.",
+      "برای فهرست کامل عوارض جانبی Byfavo، بروشور دارو را بخوانید.",
+      "Byfavo نباید در بیمارانی مصرف شود که به رمیمازولام، سایر بنزودیازپین‌ها یا هر یک از مواد تشکیل‌دهنده Byfavo حساسیت دارند. Byfavo همچنین نباید در بیماران مبتلا به میاستنی گراویس ناپایدار (بیماری‌ای که باعث ضعف عضلانی می‌شود) مصرف شود."
      ]
     }
    }
@@ -2952,8 +3646,8 @@
    "name": "Palforzia",
    "inn": {
     "en": "defatted powder of Arachis hypogaea L., semen (peanuts)",
-    "de": null,
-    "fa": null
+    "de": "Entfettetes Erdnusspulver",
+    "fa": "پودر بادام‌زمینی چربی‌گرفته"
    },
    "atc": "V01",
    "holder": "Stallergenes",
@@ -3017,10 +3711,32 @@
    },
    "img": null,
    "tr": {
-    "de": null,
+    "de": {
+     "uses": [
+      "Palforzia ist ein Arzneimittel zur Behandlung der Erdnussallergie bei Kindern im Alter von 1 bis 17 Jahren und bei Patienten, die während der Behandlung erwachsen werden. Während der Einnahme dieses Arzneimittels meiden die Patienten Erdnüsse weiterhin.",
+      "Palforzia enthält Erdnusspulver."
+     ]
+    },
     "fa": {
      "uses": [
-      "برای آلرژی به بادام‌زمینی در کودکان ۱ تا ۱۷ سال و بیمارانی که در طول درمان بزرگسال می‌شوند. در این مدت باید همچنان از خوردن بادام‌زمینی پرهیز شود."
+      "Palforzia دارویی برای درمان آلرژی به بادام‌زمینی در کودکان ۱ تا ۱۷ ساله و بیمارانی است که در طول درمان به بزرگسالی می‌رسند. در مدت مصرف این دارو، بیماران همچنان از خوردن بادام‌زمینی پرهیز می‌کنند.",
+      "Palforzia حاوی پودر بادام‌زمینی است."
+     ],
+     "how": [
+      "Palforzia به شکل پودر در کپسول یا ساشه عرضه می‌شود. بیمار کپسول یا ساشه را باز می‌کند و پودر را با مقدار کمی غذای نرم (مانند پوره میوه، ماست یا شیربرنج) مخلوط می‌کند.",
+      "در مرحله اول درمان که در مرکز درمانی انجام می‌شود، بیمار طی چند ساعت در یک روز و زیر نظر پزشک دوزهای افزایشی Palforzia دریافت می‌کند. در مرحله دوم، پزشک دوزهای افزایشی تجویز می‌کند که بیمار در صورت تحمل باید هر یک را به مدت دو هفته هر روز مصرف کند. این مرحله افزایش دوز زیر نظر پزشک حداقل ۲۲ هفته طول می‌کشد. اگر بیمار همچنان درمان را تحمل کند، در مرحله سوم یک دوز روزانه برای حفظ اثر دارو تجویز می‌شود.",
+      "Palforzia فقط با نسخه پزشک قابل تهیه است. درمان باید توسط کادر درمانی شروع شود که صلاحیت درمان بیماری‌های آلرژیک را دارد. چون این دارو می‌تواند در برخی بیماران واکنش آلرژیک جدی ایجاد کند، در مرحله اول درمان باید امکانات درمان این واکنش‌ها در محل موجود باشد. بیمار یا مراقب او باید همیشه آدرنالین خودتزریق همراه داشته باشد.",
+      "برای اطلاعات بیشتر درباره مصرف Palforzia، بروشور دارو را بخوانید یا با پزشک یا داروساز خود تماس بگیرید."
+     ],
+     "mech": [
+      "Palforzia در افراد مبتلا به آلرژی به بادام‌زمینی، توانایی بدن را برای تحمل مقدار کم بادام‌زمینی به‌تدریج افزایش می‌دهد (حساسیت‌زدایی). Palforzia می‌تواند به کاهش شدت واکنش آلرژیک پس از تماس با بادام‌زمینی کمک کند. این دارو در برابر آلرژی به سایر آجیل‌ها یا غذاها مؤثر نیست.",
+      "Palforzia علائم آلرژی به بادام‌زمینی را درمان نمی‌کند و نباید هنگام واکنش آلرژیک مصرف شود."
+     ],
+     "risk": [
+      "برای فهرست کامل عوارض جانبی و محدودیت‌های Palforzia، بروشور دارو را بخوانید.",
+      "در کودکان ۱ تا ۳ ساله، شایع‌ترین عوارض جانبی (که ممکن است تا ۳ نفر از هر ۱۰ بیمار را درگیر کند) شامل کهیر (بثورات خارش‌دار)، سرفه، اریتم (قرمزی پوست)، عطسه، درد شکم، استفراغ و آبریزش بینی است.",
+      "در کودکان ۴ تا ۱۷ ساله، شایع‌ترین عوارض جانبی Palforzia (که ممکن است در بیش از ۱ نفر از هر ۵ نفر رخ دهد) شامل درد و ناراحتی شکم، تحریک گلو و دهان، خارش پوست، تهوع، استفراغ و کهیر است.",
+      "Palforzia نباید توسط بیمارانی مصرف شود که آسم شدید یا کنترل‌نشده دارند، یا تاکنون مشکل بلع یا اسید معده یا اختلال شدید ماست‌سل (بیماری‌ای که واکنش‌های شبه‌آلرژیک ایجاد می‌کند) داشته‌اند. بیمارانی که در دو ماه گذشته واکنش آلرژیک شدید داشته‌اند نیز نباید آن را مصرف کنند. Palforzia نباید به کودکان ۱ تا ۳ ساله‌ای داده شود که در ۱۲ ماه گذشته سندرم انتروکولیت ناشی از پروتئین غذا (FPIES) داشته‌اند یا در نوزادی مشکل رشد و تکامل داشته‌اند."
      ]
     }
    }
@@ -3033,8 +3749,8 @@
    "name": "Xenleta",
    "inn": {
     "en": "lefamulin acetate",
-    "de": null,
-    "fa": null
+    "de": "Lefamulin",
+    "fa": "لفامولین"
    },
    "atc": "J01XX",
    "holder": "Venipharm",
@@ -3104,7 +3820,26 @@
     "de": null,
     "fa": {
      "uses": [
-      "آنتی‌بیوتیک برای بزرگسالان مبتلا به ذات‌الریه اکتسابی از جامعه، هنگامی که آنتی‌بیوتیک‌های دیگر مناسب یا مؤثر نیستند."
+      "Xenleta آنتی‌بیوتیکی است که در بزرگسالان برای درمان پنومونی اکتسابی از جامعه (عفونت ریه که خارج از بیمارستان ایجاد شده است) به کار می‌رود، وقتی سایر آنتی‌بیوتیک‌ها مناسب نیستند یا اثر نمی‌کنند.",
+      "Xenleta حاوی ماده مؤثره لفامولین است."
+     ],
+     "how": [
+      "Xenleta فقط با نسخه پزشک قابل تهیه است و پزشک تجویزکننده باید راهنماهای رسمی مصرف آنتی‌بیوتیک‌ها را در نظر بگیرد.",
+      "Xenleta را می‌توان به‌صورت قرص از راه دهان یا به‌صورت انفوزیون (سرم) در ورید مصرف کرد.",
+      "دوز توصیه‌شده قرص Xenleta ۶۰۰ میلی‌گرم هر ۱۲ ساعت است که حداقل ۱ ساعت پیش از غذا یا ۲ ساعت پس از غذا مصرف می‌شود. طول درمان ۵ روز است.",
+      "انفوزیون Xenleta طی ۱ ساعت با دوز ۱۵۰ میلی‌گرم هر ۱۲ ساعت داده می‌شود. می‌توان درمان را به قرص Xenleta تغییر داد و کل طول درمان ۷ روز است.",
+      "برای اطلاعات بیشتر درباره مصرف Xenleta، بروشور دارو را بخوانید یا با پزشک یا داروساز خود تماس بگیرید."
+     ],
+     "mech": [
+      "ماده مؤثره Xenleta، یعنی لفامولین، به گروهی از داروها به نام پلورومیوتیلین‌ها تعلق دارد.",
+      "لفامولین در کار RNA (ماده ژنتیکی) باکتری اختلال ایجاد می‌کند و تولید پروتئین‌های باکتری را مهار می‌کند. در نتیجه باکتری‌ها نمی‌توانند تکثیر شوند و سرانجام از بین می‌روند."
+     ],
+     "risk": [
+      "شایع‌ترین عوارض جانبی Xenleta (که ممکن است تا ۱ نفر از هر ۱۰ نفر را درگیر کند) قرمزی، درد یا ورم در محل انفوزیون؛ اسهال، تهوع یا استفراغ (بیشتر با قرص)؛ افزایش آنزیم‌های کبدی (نشانه مشکلات کبد)، سردرد، هیپوکالمی (پتاسیم پایین خون) و بی‌خوابی (دشواری در خوابیدن) است.",
+      "شایع‌ترین واکنش جدی، در کمتر از ۱ نفر از هر ۱۰ بیمار، فیبریلاسیون دهلیزی (ضربان غیرطبیعی و سریع حفره‌های بالایی قلب) است.",
+      "Xenleta نباید در بیمارانی مصرف شود که به ماده مؤثره Xenleta یا هر آنتی‌بیوتیک دیگر از گروه پلورومیوتیلین حساسیت (آلرژی) دارند. این دارو نباید همراه با برخی داروها مصرف شود که ممکن است تداخل ایجاد کنند و اثر Xenleta یا داروهای دیگر را تغییر دهند.",
+      "Xenleta نباید به بیمارانی داده شود که فاصله QT طولانی دارند (فعالیت الکتریکی غیرطبیعی قلب که بر ریتم آن اثر می‌گذارد)، داروهای طولانی‌کننده فاصله QT مصرف می‌کنند یا املاح خونشان نامتعادل است (به‌ویژه پتاسیم پایین). همچنین نباید به بیمارانی داده شود که مشکلات قلبی مانند ریتم غیرطبیعی قلب یا نارسایی قلبی (وقتی قلب به اندازه کافی خوب کار نمی‌کند) دارند.",
+      "برای فهرست کامل عوارض جانبی و محدودیت‌های Xenleta، بروشور دارو را بخوانید."
      ]
     }
    }
@@ -3117,8 +3852,8 @@
    "name": "Fetcroja",
    "inn": {
     "en": "cefiderocol sulfate tosilate",
-    "de": null,
-    "fa": null
+    "de": "Cefiderocol",
+    "fa": "سفیدروکول"
    },
    "atc": "J01D",
    "holder": "Shionogi B.V.",
@@ -3177,7 +3912,20 @@
     "de": null,
     "fa": {
      "uses": [
-      "آنتی‌بیوتیک برای بزرگسالان با عفونت ناشی از باکتری‌های هوازی گرم منفی، هنگامی که درمان‌های دیگر ممکن است مؤثر نباشند."
+      "Fetcroja آنتی‌بیوتیکی است که در بزرگسالان برای درمان عفونت‌های ناشی از باکتری‌های گرم‌منفی هوازی به کار می‌رود. این دارو برای مواقعی است که درمان‌های دیگر ممکن است مؤثر نباشند.",
+      "Fetcroja حاوی ماده مؤثره سفیدروکول است."
+     ],
+     "how": [
+      "Fetcroja فقط با نسخه پزشک قابل تهیه است. این دارو فقط باید پس از مشورت با پزشکی استفاده شود که در درمان بیماران مبتلا به بیماری‌های عفونی تجربه کافی دارد.",
+      "Fetcroja به‌صورت انفوزیون (سرم) در ورید طی ۳ ساعت داده می‌شود. دوز معمول ۲ گرم هر ۸ ساعت است و طول درمان به نوع عفونت بستگی دارد.",
+      "برای اطلاعات بیشتر درباره مصرف Fetcroja، بروشور دارو را بخوانید یا با پزشک یا داروساز خود تماس بگیرید."
+     ],
+     "mech": [
+      "ماده مؤثره Fetcroja، یعنی سفیدروکول، به گروه آنتی‌بیوتیک‌های سفالوسپورین تعلق دارد. این ماده از سیستم خود باکتری برای جذب آهن استفاده می‌کند تا وارد سلول باکتری شود و در آنجا ساخت دیواره سلولی را مهار می‌کند و باکتری را از بین می‌برد."
+     ],
+     "risk": [
+      "شایع‌ترین عوارض جانبی (که ممکن است تا ۱ نفر از هر ۱۰ نفر را درگیر کند) اسهال، استفراغ، تهوع و سرفه بود. برای فهرست کامل عوارض جانبی Fetcroja، بروشور دارو را بخوانید.",
+      "Fetcroja نباید در بیمارانی مصرف شود که به هر یک از آنتی‌بیوتیک‌های سفالوسپورین حساسیت (آلرژی) دارند یا به گروه بزرگ‌تر آنتی‌بیوتیک‌های بتالاکتام (مانند پنی‌سیلین‌ها یا کارباپنم‌ها) واکنش شدید داشته‌اند. برای فهرست کامل محدودیت‌ها، بروشور دارو را بخوانید."
      ]
     }
    }
@@ -3191,7 +3939,7 @@
    "inn": {
     "en": "Ginseng root",
     "de": "Ginsengwurzel",
-    "fa": null
+    "fa": "ریشه جینسنگ"
    },
    "atc": null,
    "holder": null,
@@ -3239,28 +3987,50 @@
    "tr": {
     "de": {
      "uses": [
-      "Traditionell angewendet bei Schwächezuständen wie Müdigkeit und Kraftlosigkeit."
+      "Ginsengwurzel ist die gebräuchliche Bezeichnung für den unterirdischen Teil der Pflanze Panax ginseng C.A. Mey.",
+      "Arzneimittel mit Ginseng enthalten den unterirdischen Teil der Pflanze, entweder getrocknet (weißer Ginseng) oder zuerst mit Dampf behandelt und dann getrocknet (roter Ginseng). Er wird zerkleinert, pulverisiert oder als Flüssig-, Dick- oder Trockenextrakt zubereitet. Für Extrakte wird das Pflanzenmaterial in ein Lösungsmittel (z. B. Ethanol oder Methanol) gegeben, das Inhaltsstoffe herauslöst, sodass ein flüssiger Extrakt entsteht. Für Dick- oder Trockenextrakte wird das Lösungsmittel anschließend teilweise oder vollständig verdampft.",
+      "Pflanzliche Arzneimittel mit diesen Zubereitungen aus Ginsengwurzel gibt es meist als Tee zum Trinken oder in flüssiger oder fester Form zum Einnehmen.",
+      "Zubereitungen aus Ginsengwurzel werden traditionell zur symptomatischen Behandlung von Schwächezuständen (Asthenie) wie Müdigkeit und Schwäche verwendet.",
+      "Traditionelle medizinische Verwendung bedeutet, dass die Anwendung in diesem Anwendungsgebiet ausschließlich auf langjähriger medizinischer Verwendung beruht und nicht auf Ergebnissen klinischer Studien."
      ],
      "risk": [
+      "Genaue Hinweise zur Einnahme und dazu, wer das Arzneimittel anwenden kann, stehen in der Packungsbeilage.",
       "Nicht anwenden:",
-      "• bei Kindern und Jugendlichen unter 18 Jahren",
-      "• in Schwangerschaft und Stillzeit",
-      "• bei Allergie gegen die Pflanze",
-      "Mögliche Nebenwirkungen: Magenbeschwerden, Übelkeit, Erbrechen, Durchfall, Verstopfung, Hautausschlag, Juckreiz, Schlaflosigkeit.",
-      "Zum Arzt, wenn die Beschwerden länger als 2 Wochen anhalten."
+      "• bei Kindern und Jugendlichen unter 18 Jahren, da keine ausreichenden Daten vorliegen.",
+      "• wenn Sie schwanger sind oder stillen, da keine ausreichenden Daten vorliegen.",
+      "• wenn Sie allergisch gegen die Pflanze sind.",
+      "Wenden Sie sich an einen Arzt oder Apotheker, wenn die Beschwerden bei Anwendung des Arzneimittels länger als 2 Wochen anhalten.",
+      "Zum Zeitpunkt der Bewertung waren in der Fachliteratur keine Wechselwirkungen mit anderen Arzneimitteln beschrieben.",
+      "Bei der Anwendung dieses Arzneimittels können Nebenwirkungen auftreten.",
+      "Folgende Nebenwirkungen können auftreten:",
+      "• Magenbeschwerden, Übelkeit, Erbrechen, Durchfall und Verstopfung,",
+      "• Überempfindlichkeitsreaktionen der Haut wie Nesselsucht oder Juckreiz,",
+      "• Schlaflosigkeit.",
+      "Die Häufigkeit dieser Nebenwirkungen ist nicht bekannt."
      ]
     },
     "fa": {
      "uses": [
-      "به طور سنتی برای ضعف و خستگی."
+      "ریشه جینسنگ نام رایج بخش زیرزمینی گیاه Panax ginseng C.A. Mey. است.",
+      "فرآورده‌های دارویی جینسنگ حاوی بخش زیرزمینی گیاه هستند که یا خشک شده است (جینسنگ سفید) یا ابتدا بخارپز و سپس خشک شده است (جینسنگ قرمز). این بخش خردشده (به قطعات ریز) یا پودر می‌شود یا به شکل عصاره مایع، نرم یا خشک تهیه می‌شود. برای تهیه عصاره، ماده گیاهی را در حلالی (مانند اتانول یا متانول) قرار می‌دهند تا ترکیبات آن حل شود و عصاره مایع به دست آید. سپس حلال به‌طور کامل یا جزئی تبخیر می‌شود تا عصاره نرم یا خشک حاصل شود.",
+      "داروهای گیاهی حاوی این فرآورده‌های ریشه جینسنگ معمولاً به شکل دمنوش برای نوشیدن یا به شکل مایع یا جامد خوراکی عرضه می‌شوند.",
+      "فرآورده‌های ریشه جینسنگ به‌طور سنتی برای درمان علامتی بی‌رمقی مانند خستگی و ضعف به کار می‌روند.",
+      "مصرف دارویی سنتی یعنی کاربرد دارو در این مورد فقط بر پایه سابقه طولانی مصرف است و بر نتایج مطالعات بالینی استوار نیست."
      ],
      "risk": [
-      "مصرف نشود:",
-      "• در کودکان و نوجوانان زیر ۱۸ سال",
-      "• در بارداری و شیردهی",
-      "• در صورت آلرژی به این گیاه",
-      "عوارض احتمالی: ناراحتی معده، تهوع، استفراغ، اسهال، یبوست، بثورات پوستی، خارش، بی‌خوابی.",
-      "اگر علائم بیش از ۲ هفته ادامه یافت، به پزشک مراجعه کنید."
+      "دستور دقیق مصرف و اینکه چه کسانی می‌توانند این دارو را مصرف کنند در بروشور همراه دارو آمده است.",
+      "در این موارد مصرف نکنید:",
+      "• در کودکان و نوجوانان زیر ۱۸ سال، به علت نبود داده‌های کافی.",
+      "• اگر باردار هستید یا به فرزندتان شیر می‌دهید، به علت نبود داده‌های کافی.",
+      "• اگر به این گیاه حساسیت دارید.",
+      "اگر هنگام مصرف دارو علائم شما بیش از ۲ هفته ادامه یابد، با پزشک یا داروساز مشورت کنید.",
+      "تا زمان این ارزیابی، هیچ تداخلی با داروهای دیگر در منابع علمی گزارش نشده است.",
+      "ممکن است هنگام مصرف این دارو دچار برخی عوارض جانبی شوید.",
+      "ممکن است دچار این عوارض شوید:",
+      "• ناراحتی معده، تهوع، استفراغ، اسهال و یبوست،",
+      "• واکنش‌های حساسیتی پوست مانند کهیر یا خارش،",
+      "• بی‌خوابی.",
+      "میزان شیوع این عوارض مشخص نیست."
      ]
     }
    }
@@ -3274,7 +4044,7 @@
    "inn": {
     "en": "ferric maltol",
     "de": "Eisen(III)-Maltol",
-    "fa": null
+    "fa": "فریک مالتول"
    },
    "atc": "B03AB",
    "holder": "Norgine B.V.",
@@ -3340,7 +4110,21 @@
     "de": null,
     "fa": {
      "uses": [
-      "داروی حاوی آهن برای درمان کمبود آهن در بزرگسالان و نوجوانان از ۱۲ سالگی."
+      "Feraccru داروی حاوی آهن است که برای درمان کمبود آهن در بزرگسالان و نوجوانان ۱۲ ساله و بالاتر به کار می‌رود.",
+      "Feraccru حاوی ماده مؤثره فریک مالتول است."
+     ],
+     "how": [
+      "Feraccru فقط با نسخه پزشک قابل تهیه است و به شکل کپسول عرضه می‌شود. دوز توصیه‌شده یک کپسول دو بار در روز، صبح و شب، با معده خالی است. طول درمان به شدت کمبود آهن بستگی دارد، اما معمولاً حداقل ۱۲ هفته درمان لازم است.",
+      "برای اطلاعات بیشتر درباره مصرف Feraccru، بروشور دارو را بخوانید یا با پزشک یا داروساز خود تماس بگیرید."
+     ],
+     "mech": [
+      "ماده مؤثره Feraccru، یعنی فریک مالتول، ترکیبی حاوی آهن است. پس از مصرف خوراکی، سلول‌های روده آن را جذب می‌کنند؛ سپس آهن از ترکیب آزاد، در بدن منتقل و ذخیره می‌شود و به بازگشت مقدار آهن به حد طبیعی در بیماران مبتلا به کمبود آهن کمک می‌کند. آهن جزء ضروری ساخت هموگلوبین (پروتئینی در گلبول‌های قرمز که اکسیژن را در بدن حمل می‌کند) است.",
+      "پس از پر شدن دوباره ذخایر آهن، بدن می‌تواند هموگلوبین بیشتری تولید کند و کم‌خونی (کم بودن گلبول‌های قرمز) را اصلاح کند."
+     ],
+     "risk": [
+      "برای فهرست کامل عوارض جانبی و محدودیت‌های Feraccru، بروشور دارو را بخوانید.",
+      "شایع‌ترین عوارض جانبی Feraccru (که ممکن است تا ۱ نفر از هر ۱۰ نفر را درگیر کند) شامل عوارض معده و روده مانند درد شکم، نفخ (دفع گاز)، یبوست، ناراحتی و اتساع شکم و اسهال است؛ شدت این عوارض معمولاً خفیف تا متوسط است. عوارض جانبی شدید شامل درد شکم، یبوست و اسهال است.",
+      "Feraccru نباید در بیماران مبتلا به اختلال تجمع بیش از حد آهن (هموکروماتوز) یا بیمارانی که بارها خون دریافت می‌کنند مصرف شود."
      ]
     }
    }
@@ -3353,8 +4137,8 @@
    "name": "Mouse-ear hawkweed",
    "inn": {
     "en": "Mouse-ear hawkweed",
-    "de": "Kleines Habichtskraut mit Wurzeln",
-    "fa": null
+    "de": "Kleines Habichtskraut",
+    "fa": "پیلوسلا (علف شاهین)"
    },
    "atc": null,
    "holder": null,
@@ -3400,28 +4184,46 @@
    "tr": {
     "de": {
      "uses": [
-      "Traditionell angewendet zur Erhöhung der Harnmenge bei leichten Beschwerden der Harnwege, zusammen mit ausreichender Flüssigkeitszufuhr."
+      "Kleines Habichtskraut (ganze Pflanze) ist die gebräuchliche Bezeichnung für die ober- und unterirdischen Teile von Pilosella officinarum Vall., Synonym Hieracium pilosella L.",
+      "Arzneimittel mit Kleinem Habichtskraut enthalten die zerkleinerten oder pulverisierten ober- und unterirdischen Teile der Pflanze.",
+      "Pflanzliche Arzneimittel mit diesen Zubereitungen aus Kleinem Habichtskraut gibt es meist als Tee zum Trinken sowie in fester oder flüssiger Form zum Einnehmen.",
+      "Zubereitungen aus Kleinem Habichtskraut werden traditionell zur Linderung leichter Harnwegsbeschwerden verwendet, um die Harnmenge zu erhöhen, ergänzend zur allgemeinen Empfehlung, ausreichend zu trinken.",
+      "Traditionelle medizinische Verwendung bedeutet, dass die Anwendung in diesem Anwendungsgebiet ausschließlich auf langjähriger medizinischer Verwendung beruht und nicht auf Ergebnissen klinischer Studien."
      ],
      "risk": [
+      "Genaue Hinweise zur Einnahme und dazu, wer das Arzneimittel anwenden kann, stehen in der Packungsbeilage.",
       "Nicht anwenden:",
-      "• bei Kindern und Jugendlichen unter 18 Jahren",
-      "• in Schwangerschaft und Stillzeit",
-      "• bei Allergie gegen Habichtskraut oder andere Korbblütler",
-      "• wenn der Arzt geraten hat, wenig zu trinken",
-      "Zum Arzt bei Fieber, Schmerzen beim Wasserlassen, Krämpfen oder Blut im Urin."
+      "• bei Kindern und Jugendlichen unter 18 Jahren.",
+      "• wenn Sie schwanger sind oder Ihr Kind stillen.",
+      "• wenn Sie allergisch gegen diese Pflanze oder gegen andere Pflanzen der Familie Asteraceae (Compositae, Korbblütler) sind.",
+      "• wenn Ihnen ein Arzt geraten hat, weniger zu trinken.",
+      "Wenden Sie sich an einen Arzt oder Apotheker:",
+      "• wenn während der Anwendung Beschwerden oder Symptome wie Fieber, Schmerzen beim Wasserlassen, Krämpfe oder Blut im Urin auftreten.",
+      "• wenn die Beschwerden bei Anwendung des Arzneimittels länger als 2 Wochen anhalten.",
+      "Zum Zeitpunkt der Bewertung waren in der Fachliteratur keine Wechselwirkungen mit anderen Arzneimitteln beschrieben.",
+      "Zum Zeitpunkt der Bewertung waren keine Nebenwirkungen dieser Arzneimittel gemeldet."
      ]
     },
     "fa": {
      "uses": [
-      "به طور سنتی برای افزایش حجم ادرار در ناراحتی‌های خفیف مجاری ادراری، همراه با نوشیدن مایعات کافی."
+      "پیلوسلا (گیاه کامل) نام رایج بخش هوایی و زیرزمینی گیاه Pilosella officinarum Vall. با نام مترادف Hieracium pilosella L. است.",
+      "فرآورده‌های دارویی پیلوسلا حاوی بخش هوایی و زیرزمینی گیاه به شکل خردشده (به قطعات ریز) یا پودرشده هستند.",
+      "داروهای گیاهی حاوی این فرآورده‌های پیلوسلا معمولاً به شکل دمنوش برای نوشیدن و به شکل جامد یا مایع خوراکی عرضه می‌شوند.",
+      "فرآورده‌های پیلوسلا به‌طور سنتی برای تسکین علائم ناراحتی‌های خفیف دستگاه ادراری، در کنار توصیه عمومی به نوشیدن مایعات کافی، برای افزایش مقدار ادرار به کار می‌روند.",
+      "مصرف دارویی سنتی یعنی کاربرد دارو در این مورد فقط بر پایه سابقه طولانی مصرف است و بر نتایج مطالعات بالینی استوار نیست."
      ],
      "risk": [
-      "مصرف نشود:",
-      "• در کودکان و نوجوانان زیر ۱۸ سال",
-      "• در بارداری و شیردهی",
-      "• در صورت آلرژی به این گیاه یا سایر گیاهان تیره کاسنی",
-      "• اگر پزشک کاهش مصرف مایعات را توصیه کرده است",
-      "در صورت تب، درد هنگام ادرار، گرفتگی یا خون در ادرار به پزشک مراجعه کنید."
+      "دستور دقیق مصرف و اینکه چه کسانی می‌توانند این دارو را مصرف کنند در بروشور همراه دارو آمده است.",
+      "در این موارد مصرف نکنید:",
+      "• در کودکان و نوجوانان زیر ۱۸ سال.",
+      "• اگر باردار هستید یا به فرزندتان شیر می‌دهید.",
+      "• اگر به این گیاه یا گیاهان خانواده Asteraceae (Compositae، کاسنیان) حساسیت دارید.",
+      "• اگر پزشک توصیه کرده است مایعات کمتری بنوشید.",
+      "در این موارد با پزشک یا داروساز مشورت کنید:",
+      "• اگر هنگام مصرف دارو شکایات یا علائمی مانند تب، ادرار دردناک، گرفتگی یا خون در ادرار بروز کند.",
+      "• اگر هنگام مصرف دارو علائم شما بیش از ۲ هفته ادامه یابد.",
+      "تا زمان این ارزیابی، هیچ تداخلی با داروهای دیگر در منابع علمی گزارش نشده است.",
+      "تا زمان این ارزیابی، هیچ عارضه جانبی برای این دارو گزارش نشده است."
      ]
     }
    }
@@ -3458,8 +4260,7 @@
      ],
      "how": [
       "Hetlioz is available as 20 mg capsules and can only be obtained with a prescription.",
-      "Hetlioz is intended for long-term use. The recommended dose is one capsule per day, taken one hour before bedtime, at the same time every night. The medicine should be taken without food.",
-      "30 Churchill Place ● Canary Wharf ● London E14 5EU ● United Kingdom Send a question via our website www.ema.europa.eu/contact"
+      "Hetlioz is intended for long-term use. The recommended dose is one capsule per day, taken one hour before bedtime, at the same time every night. The medicine should be taken without food."
      ],
      "mech": [
       "A hormone called melatonin plays a key role in co-ordinating the body’s sleep-wake cycle. In people with normal perception of light and dark, melatonin is produced in hours of darkness and promotes sleep by acting on melatonin receptors in specific areas of the brain. The active substance in Hetlioz, tasimelteon, acts on the same receptors as melatonin to promote sleep and regulate sleep patterns. By taking it at a suitable time each day it can help to reset the sleep-wake cycle to more standard timing."
@@ -3478,8 +4279,7 @@
      ],
      "how": [
       "Hetlioz ist in Form von Hartkapseln zu 20 mg und nur auf ärztliche Verschreibung erhältlich.",
-      "Hetlioz ist für eine Langzeitanwendung vorgesehen. Die empfohlene Dosis beträgt eine Kapsel pro Tag, die jeden Tag zur gleichen Zeit eine Stunde vor dem Schlafengehen einzunehmen ist. Das Arzneimittel sollte ohne Nahrung eingenommen werden.",
-      "30 Churchill Place ● Canary Wharf ● London E14 5EU ● United Kingdom Send a question via our website www.ema.europa.eu/contact Union"
+      "Hetlioz ist für eine Langzeitanwendung vorgesehen. Die empfohlene Dosis beträgt eine Kapsel pro Tag, die jeden Tag zur gleichen Zeit eine Stunde vor dem Schlafengehen einzunehmen ist. Das Arzneimittel sollte ohne Nahrung eingenommen werden."
      ],
      "mech": [
       "Bei der Koordination des Schlaf-Wach-Rhythmus des Körpers spielt ein Hormon namens Melatonin eine Schlüsselrolle. Bei Menschen mit normaler Wahrnehmung der Lichtverhältnisse (hell/dunkel) wird Melatonin in den Stunden der Dunkelheit produziert und fördert den Schlaf, indem es in spezifischen Bereichen des Gehirns an Melatonin-Rezeptoren bindet. Der Wirkstoff in Hetlioz, Tasimelteon, bindet an dieselben Rezeptoren wie Melatonin, um den Schlaf zu fördern und das Schlafmuster zu regulieren.",
@@ -3503,7 +4303,20 @@
     "de": null,
     "fa": {
      "uses": [
-      "برای بزرگسالان کاملاً نابینا مبتلا به اختلال خواب و بیداری غیر ۲۴ ساعته."
+      "Hetlioz دارویی برای درمان بزرگسالان کاملاً نابینا مبتلا به اختلال خواب و بیداری غیر ۲۴ ساعته است. این اختلال تقریباً فقط در افراد کاملاً نابینا رخ می‌دهد؛ الگوی خواب آن‌ها با روز و شب هماهنگ نیست و اغلب از چرخه‌ای طولانی‌تر از ۲۴ ساعت معمول پیروی می‌کند. در نتیجه بیماران در ساعت‌های غیرعادی به خواب می‌روند و بیدار می‌شوند.",
+      "Hetlioz حاوی ماده مؤثره تاسیملتئون است.",
+      "چون تعداد بیماران مبتلا به اختلال خواب و بیداری غیر ۲۴ ساعته کم است، این بیماری «نادر» به شمار می‌آید و Hetlioz در ۲۳ فوریه ۲۰۱۱ به‌عنوان «داروی یتیم» (دارویی برای بیماری‌های نادر) تعیین شد."
+     ],
+     "how": [
+      "Hetlioz به شکل کپسول ۲۰ میلی‌گرمی عرضه می‌شود و فقط با نسخه پزشک قابل تهیه است.",
+      "Hetlioz برای مصرف طولانی‌مدت است. دوز توصیه‌شده یک کپسول در روز است که یک ساعت پیش از خواب، هر شب در همان ساعت، مصرف می‌شود. دارو باید بدون غذا مصرف شود."
+     ],
+     "mech": [
+      "هورمونی به نام ملاتونین نقش اصلی در تنظیم چرخه خواب و بیداری بدن دارد. در افرادی که نور و تاریکی را به‌طور طبیعی درک می‌کنند، ملاتونین در ساعات تاریکی تولید می‌شود و با اثر بر گیرنده‌های ملاتونین در بخش‌های مشخصی از مغز به خواب کمک می‌کند. ماده مؤثره Hetlioz، یعنی تاسیملتئون، بر همان گیرنده‌های ملاتونین اثر می‌کند تا خواب را تقویت و الگوی آن را تنظیم کند. مصرف آن در ساعت مناسب هر روز می‌تواند به تنظیم دوباره چرخه خواب و بیداری به زمان‌بندی معمول‌تر کمک کند."
+     ],
+     "risk": [
+      "شایع‌ترین عوارض جانبی Hetlioz (که ممکن است در بیش از ۳ نفر از هر ۱۰۰ نفر رخ دهد) سردرد، خواب‌آلودگی، تهوع و سرگیجه است. شدت این عوارض معمولاً خفیف یا متوسط و موقتی است.",
+      "برای فهرست کامل عوارض جانبی و محدودیت‌های Hetlioz، بروشور دارو را بخوانید."
      ]
     }
    }
@@ -3517,7 +4330,7 @@
    "inn": {
     "en": "Ginger rhizoma",
     "de": "Ingwerwurzelstock",
-    "fa": null
+    "fa": "ریشه زنجبیل"
    },
    "atc": null,
    "holder": null,
@@ -3569,28 +4382,58 @@
    "tr": {
     "de": {
      "uses": [
-      "Pulver zur Vorbeugung von Übelkeit und Erbrechen bei Reisekrankheit. Traditionell auch bei leichten Magen-Darm-Krämpfen mit Blähungen, vorübergehender Appetitlosigkeit, leichten Gelenkschmerzen und Erkältungsbeschwerden."
+      "Ingwerwurzelstock ist die gebräuchliche Bezeichnung für den unterirdischen Teil der Pflanze Zingiber officinale Roscoe.",
+      "Arzneimittel mit Ingwerwurzelstock enthalten den getrockneten Wurzelstock als Pulver oder als Tinktur. Für Tinkturen wird der Ingwerwurzelstock in Alkohol gegeben, der die Inhaltsstoffe herauslöst.",
+      "Pflanzliche Arzneimittel mit diesen Zubereitungen aus Ingwerwurzelstock gibt es meist in fester oder flüssiger Form zum Einnehmen.",
+      "Ingwerwurzelstock-Pulver wird zur Vorbeugung von Übelkeit und Erbrechen bei Reisekrankheit angewendet. Grundlage sind klinische Studien, die eine Wirksamkeit bei dieser Anwendung gezeigt haben.",
+      "Zubereitungen aus Ingwerwurzelstock werden als Pulver oder Tinktur traditionell verwendet zur Linderung der Beschwerden bei Reisekrankheit, zur symptomatischen Behandlung leichter, krampfartiger Magen-Darm-Beschwerden einschließlich Völlegefühl und Blähungen, bei vorübergehender Appetitlosigkeit, zur Linderung leichter Gelenkschmerzen und zur Linderung von Erkältungsbeschwerden. Traditionelle medizinische Verwendung bedeutet, dass die Anwendung in diesem Anwendungsgebiet ausschließlich auf langjähriger medizinischer Verwendung beruht und nicht auf Ergebnissen klinischer Studien."
      ],
      "risk": [
+      "Genaue Hinweise zur Einnahme und dazu, wer das Arzneimittel anwenden kann, stehen in der Packungsbeilage.",
       "Nicht anwenden:",
-      "• bei Kindern unter 6 Jahren (Reisekrankheit) und unter 18 Jahren in den übrigen Anwendungen",
-      "• in Schwangerschaft und Stillzeit",
-      "• bei Allergie gegen Ingwer",
-      "Mögliche Nebenwirkungen: allergische Hautreaktion, Übelkeit, Magenbeschwerden.",
-      "Zum Arzt, wenn Gelenke anschwellen, sich röten oder Fieber auftritt."
+      "• bei Kindern und Jugendlichen unter 18 Jahren zur Vorbeugung von Übelkeit und Erbrechen bei Reisekrankheit, zur symptomatischen Behandlung leichter, krampfartiger Magen-Darm-Beschwerden einschließlich Völlegefühl und Blähungen, bei vorübergehender Appetitlosigkeit, bei leichten Gelenkschmerzen und bei Erkältungsbeschwerden, da keine ausreichenden Daten vorliegen.",
+      "• bei Kindern unter 6 Jahren zur Linderung der Beschwerden bei Reisekrankheit, da keine ausreichenden Daten vorliegen.",
+      "• wenn Sie schwanger sind oder Ihr Kind stillen.",
+      "• wenn Sie allergisch gegen Ingwer sind.",
+      "Wenden Sie sich an einen Arzt oder Apotheker:",
+      "• wenn während der Anwendung bei Gelenkbeschwerden Gelenkschmerzen zusammen mit Gelenkschwellung, Rötung oder Fieber auftreten.",
+      "• wenn die Beschwerden länger anhalten als:",
+      "1 Woche bei Anwendung zur Linderung von Erkältungsbeschwerden.",
+      "2 Wochen bei Anwendung zur symptomatischen Behandlung leichter, krampfartiger Magen-Darm-Beschwerden oder bei vorübergehender Appetitlosigkeit.",
+      "4 Wochen bei Anwendung zur Linderung leichter Gelenkschmerzen.",
+      "Zum Zeitpunkt der Bewertung waren in der Fachliteratur keine Wechselwirkungen mit anderen Arzneimitteln beschrieben.",
+      "Bei der Anwendung dieses Arzneimittels können Nebenwirkungen auftreten. Allergische Hautreaktionen oder Übelkeit können auftreten.",
+      "Die Häufigkeit dieser Nebenwirkungen ist nicht bekannt.",
+      "Magenbeschwerden können auftreten.",
+      "Diese Nebenwirkungen treten gelegentlich auf; sie können bis zu 1 von 100 Behandelten betreffen."
      ]
     },
     "fa": {
      "uses": [
-      "پودر آن برای پیشگیری از تهوع و استفراغ در بیماری مسافرت. به طور سنتی نیز برای گرفتگی خفیف دستگاه گوارش همراه با نفخ، بی‌اشتهایی موقت، درد خفیف مفاصل و علائم سرماخوردگی."
+      "ریشه زنجبیل نام رایج بخش زیرزمینی گیاه Zingiber officinale Roscoe است.",
+      "فرآورده‌های دارویی زنجبیل حاوی پودر یا تنتور ریشه خشک (ریزوم) هستند. برای تهیه تنتور، ریشه زنجبیل را در الکل قرار می‌دهند تا ترکیبات آن حل شود.",
+      "داروهای گیاهی حاوی این فرآورده‌های زنجبیل معمولاً به شکل جامد یا مایع خوراکی عرضه می‌شوند.",
+      "پودر ریشه زنجبیل برای پیشگیری از تهوع و استفراغ ناشی از بیماری حرکت (ماشین‌گرفتگی) به کار می‌رود. این کاربرد بر پایه مطالعات بالینی است که اثربخشی آن را در این روش مصرف نشان داده‌اند.",
+      "فرآورده‌های ریشه زنجبیل، به شکل پودر یا تنتور، به‌طور سنتی برای تسکین علائم بیماری حرکت، درمان علامتی ناراحتی‌های خفیف و گرفتگی دستگاه گوارش از جمله نفخ، بی‌اشتهایی موقت، تسکین دردهای خفیف مفاصل و تسکین علائم سرماخوردگی به کار می‌روند. مصرف دارویی سنتی یعنی کاربرد دارو در این مورد فقط بر پایه سابقه طولانی مصرف است و بر نتایج مطالعات بالینی استوار نیست."
      ],
      "risk": [
-      "مصرف نشود:",
-      "• در کودکان زیر ۶ سال (برای بیماری مسافرت) و زیر ۱۸ سال برای سایر کاربردها",
-      "• در بارداری و شیردهی",
-      "• در صورت آلرژی به زنجبیل",
-      "عوارض احتمالی: واکنش آلرژیک پوستی، تهوع، ناراحتی معده.",
-      "در صورت تورم یا قرمزی مفاصل یا تب به پزشک مراجعه کنید."
+      "دستور دقیق مصرف و اینکه چه کسانی می‌توانند این دارو را مصرف کنند در بروشور همراه دارو آمده است.",
+      "در این موارد مصرف نکنید:",
+      "• در کودکان و نوجوانان زیر ۱۸ سال برای پیشگیری از تهوع و استفراغ ناشی از بیماری حرکت، درمان علامتی ناراحتی‌های خفیف و گرفتگی دستگاه گوارش از جمله نفخ، بی‌اشتهایی موقت، تسکین دردهای خفیف مفاصل و تسکین علائم سرماخوردگی، به علت نبود داده‌های کافی.",
+      "• در کودکان زیر ۶ سال برای تسکین علائم بیماری حرکت، به علت نبود داده‌های کافی.",
+      "• اگر باردار هستید یا به فرزندتان شیر می‌دهید.",
+      "• اگر به زنجبیل حساسیت دارید.",
+      "در این موارد با پزشک یا داروساز مشورت کنید:",
+      "• اگر هنگام درمان درد مفاصل با این دارو، علائمی مانند درد همراه با ورم مفصل، قرمزی یا تب بروز کند.",
+      "• اگر علائم شما بیش از این مدت ادامه یابد:",
+      "۱ هفته هنگام مصرف دارو برای تسکین علائم سرماخوردگی.",
+      "۲ هفته هنگام مصرف دارو برای درمان علامتی ناراحتی‌های خفیف و گرفتگی دستگاه گوارش یا بی‌اشتهایی موقت.",
+      "۴ هفته هنگام مصرف دارو برای تسکین دردهای خفیف مفاصل.",
+      "تا زمان این ارزیابی، هیچ تداخلی با داروهای دیگر در منابع علمی گزارش نشده است.",
+      "ممکن است هنگام مصرف این دارو دچار برخی عوارض جانبی شوید. ممکن است واکنش آلرژیک پوستی یا تهوع رخ دهد.",
+      "میزان شیوع این عوارض مشخص نیست.",
+      "ممکن است دچار مشکلات معده شوید.",
+      "این عوارض ناشایع هستند و ممکن است تا ۱ نفر از هر ۱۰۰ نفر را درگیر کنند."
      ]
     }
    }
@@ -3603,7 +4446,7 @@
    "name": "Vedrop",
    "inn": {
     "en": "tocofersolan",
-    "de": null,
+    "de": "Tocofersolan",
     "fa": "توکوفرسولان"
    },
    "atc": "A11HA08",
@@ -3626,8 +4469,7 @@
      ],
      "how": [
       "Vedrop can only be obtained with a prescription and treatment should be started and supervised by a doctor who has experience in treating patients with congenital or hereditary chronic cholestasis.",
-      "Vedrop is available as a solution to be given by mouth. The recommended daily dose is 0.34 ml per kilogram body weight. This dose should be adjusted according to the amount of vitamin E in the patient’s blood. This should be checked regularly.",
-      "30 Churchill Place ● Canary Wharf ● London E14 5EU ● United Kingdom Send a question via our website www.ema.europa.eu/contact"
+      "Vedrop is available as a solution to be given by mouth. The recommended daily dose is 0.34 ml per kilogram body weight. This dose should be adjusted according to the amount of vitamin E in the patient’s blood. This should be checked regularly."
      ],
      "mech": [
       "Vitamin E is a natural substance that cannot be made by the body and is therefore needed in the diet.",
@@ -3646,8 +4488,7 @@
      ],
      "how": [
       "Vedrop ist nur auf ärztliche Verschreibung erhältlich. Die Behandlung sollte von einem Arzt mit Erfahrung in der Behandlung von Patienten mit kongenitaler oder erblicher chronischer Cholestase eingeleitet und überwacht werden.",
-      "Vedrop ist als Lösung zum Eingeben erhältlich. Die empfohlene Tagesdosis beträgt 0,34 ml pro Kilogramm Körpergewicht. Diese Dosis ist entsprechend dem Vitamin-E-Spiegel im Blut des Patienten anzupassen. Dieser sollte regelmäßig überprüft werden.",
-      "30 Churchill Place ● Canary Wharf ● London E14 5EU ● United Kingdom Send a question via our website www.ema.europa.eu/contact"
+      "Vedrop ist als Lösung zum Eingeben erhältlich. Die empfohlene Tagesdosis beträgt 0,34 ml pro Kilogramm Körpergewicht. Diese Dosis ist entsprechend dem Vitamin-E-Spiegel im Blut des Patienten anzupassen. Dieser sollte regelmäßig überprüft werden."
      ],
      "mech": [
       "Vitamin E ist eine natürliche Substanz, die vom Körper nicht produziert werden kann und deshalb mit der Nahrung aufgenommen werden muss. Es hat verschiedene Wirkungen im Körper und schützt unter anderem das Nervensystem vor Schädigungen. Da Vitamin E fettlöslich aber nicht wasserlöslich ist, kann es nur zusammen mit Fettpartikeln aus dem Darm in den Körper resorbiert werden. Patienten mit Cholestase können niedrige Vitamin-E-Spiegel aufweisen, weil sie Probleme mit der Resorption von Fetten aus dem Darm haben.",
@@ -3670,7 +4511,20 @@
     "de": null,
     "fa": {
      "uses": [
-      "برای درمان یا پیشگیری از کمبود ویتامین E در کودکان تا ۱۸ سال با کلستاز مزمن مادرزادی یا ارثی."
+      "Vedrop دارویی برای درمان یا پیشگیری از کمبود ویتامین E است. این دارو در کودکان تا ۱۸ سالگی به کار می‌رود که کلستاز مزمن مادرزادی یا ارثی دارند و نمی‌توانند ویتامین E را از روده جذب کنند. کلستاز مزمن مادرزادی یا ارثی بیماری‌ای است که در جریان صفرا از کبد به روده مشکل ایجاد می‌کند. صفرا مایعی است که در کبد تولید می‌شود و به جذب چربی‌ها از روده کمک می‌کند.",
+      "Vedrop حاوی ماده مؤثره توکوفرسولان است."
+     ],
+     "how": [
+      "Vedrop فقط با نسخه پزشک قابل تهیه است و درمان باید زیر نظر پزشکی شروع و دنبال شود که در درمان بیماران مبتلا به کلستاز مزمن مادرزادی یا ارثی تجربه دارد.",
+      "Vedrop به شکل محلول خوراکی عرضه می‌شود. دوز روزانه توصیه‌شده ۰٫۳۴ میلی‌لیتر به ازای هر کیلوگرم وزن بدن است. این دوز باید بر اساس مقدار ویتامین E در خون بیمار تنظیم شود که باید به‌طور منظم بررسی شود."
+     ],
+     "mech": [
+      "ویتامین E ماده‌ای طبیعی است که بدن نمی‌تواند آن را بسازد و بنابراین باید از راه غذا تأمین شود.",
+      "این ویتامین چندین اثر در بدن دارد، از جمله محافظت از دستگاه عصبی در برابر آسیب. چون ویتامین E در چربی حل می‌شود و نه در آب، فقط همراه با ذرات چربی از روده جذب بدن می‌شود. بیماران مبتلا به کلستاز ممکن است ویتامین E پایینی داشته باشند، زیرا در جذب چربی از روده مشکل دارند.",
+      "ماده مؤثره Vedrop، یعنی توکوفرسولان، ویتامین E است که با اتصال به ماده‌ای شیمیایی به نام پلی‌اتیلن گلیکول در آب قابل حل شده است. توکوفرسولان در کودکانی که در جذب چربی و ویتامین E از غذا مشکل دارند از روده جذب می‌شود. این کار می‌تواند ویتامین E خون را افزایش دهد و به پیشگیری از آسیب دستگاه عصبی ناشی از کمبود ویتامین E کمک کند."
+     ],
+     "risk": [
+      "شایع‌ترین عارضه جانبی Vedrop (که ممکن است تا ۱ نفر از هر ۱۰ نفر را درگیر کند) اسهال است. Vedrop نباید در نوزادان نارس مصرف شود. برای فهرست کامل عوارض جانبی و محدودیت‌های Vedrop، بروشور دارو را بخوانید."
      ]
     }
    }
@@ -3683,7 +4537,7 @@
    "name": "Avamys",
    "inn": {
     "en": "fluticasone furoate",
-    "de": null,
+    "de": "Fluticasonfuroat",
     "fa": "فلوتیکازون فوروات"
    },
    "atc": "R01AD12",
@@ -3731,9 +4585,7 @@
       "Bei Kindern im Alter zwischen sechs und zwölf Jahren besteht die empfohlene Dosis in einmal täglich einem Sprühstoß in jedes Nasenloch. Diese Dosis kann jedoch auf zwei Sprühstöße erhöht werden, wenn keine Linderung der Symptome erreicht wird.",
       "Um einen bestmöglichen therapeutischen Nutzen zu erzielen, wird eine regelmäßige tägliche Anwendung des Arzneimittels jeweils zur selben Tageszeit empfohlen. Das Einsetzen der Wirkung wird im Allgemeinen schon acht Stunden nach der ersten Verabreichung beobachtet, jedoch können bis zum Erreichen des maximalen Nutzens mehrere Behandlungstage erforderlich sein. Avamys sollte nur so lange angewendet werden, wie der Patient den Allergenen wie Pollen, Hausstaubmilben oder anderen Tieren ausgesetzt ist."
      ],
-     "mech": [
-      "Der Wirkstoff in Avamys, Fluticasonfuroat, ist ein Kortikosteroid. Er wirkt ähnlich wie natürlich vorkommende Kortikosteroidhormone, indem er an Rezeptoren verschiedener Arten von Immunzellen bindet und damit die Aktivität des Immunsystems dämpft. Dies bewirkt eine Verminderung der 7 Westferry Circus, Canary Wharf, London E14 4HB, UK Tel. (44-20) 74 18 84 00 Fax (44-20) 74 18 84 16 E-mail: mail@emea.europa.eu http://www.emea.europa.eu Ausschüttung von Substanzen, die an dem Entzündungsprozess beteiligt sind, wie beispielsweise Histamin, und lindert so die Allergiesymptome."
-     ],
+     "mech": [],
      "risk": [
       "Die häufigste Nebenwirkung von Avamys (beobachtet bei mehr als 1 von 10 Patienten) ist Epistaxis (Nasenbluten). Diese ist in der Regel leicht bis mittelschwer und tritt tendenziell bei Erwachsenen auf, die Avamys länger als sechs Wochen angewendet haben. Die vollständige Auflistung der im Zusammenhang mit Avamys berichteten Nebenwirkungen ist der Packungsbeilage zu entnehmen.",
       "Avamys darf nicht bei Patienten angewendet werden, die möglicherweise überempfindlich (allergisch) gegen Fluticasonfuroat oder einen der sonstigen Bestandteile sind."
@@ -3752,7 +4604,22 @@
     "de": null,
     "fa": {
      "uses": [
-      "اسپری بینی برای علائم رینیت آلرژیک (آبریزش، گرفتگی و خارش بینی و عطسه) از ۶ سالگی."
+      "Avamys اسپری بینی حاوی ماده مؤثره فلوتیکازون فوروات است.",
+      "Avamys برای درمان علائم رینیت آلرژیک به کار می‌رود. این بیماری التهاب مجاری بینی بر اثر آلرژی است و باعث آبریزش بینی، گرفتگی بینی، خارش و عطسه می‌شود. اغلب علائم چشمی مانند تحریک، اشک‌ریزش یا قرمزی نیز همراه آن است. Avamys برای بیماران شش ساله و بالاتر است.",
+      "این دارو فقط با نسخه پزشک قابل تهیه است."
+     ],
+     "how": [
+      "دوز توصیه‌شده Avamys برای بیماران ۱۲ ساله و بالاتر دو پاف در هر سوراخ بینی، یک بار در روز، است. پس از کنترل علائم می‌توان آن را به یک پاف در هر سوراخ بینی کاهش داد. باید از کمترین دوز مؤثری استفاده شود که علائم را کنترل نگه می‌دارد.",
+      "برای کودکان شش تا ۱۲ ساله، دوز توصیه‌شده یک پاف در هر سوراخ بینی، یک بار در روز، است؛ اما اگر علائم کنترل نشود می‌توان آن را به دو پاف افزایش داد.",
+      "برای بیشترین فایده، دارو باید به‌طور منظم و هر روز در همان ساعت مصرف شود.",
+      "اثر دارو معمولاً از هشت ساعت پس از اولین پاف شروع می‌شود، اما ممکن است چند روز طول بکشد تا بیشترین فایده حاصل شود. Avamys فقط باید تا زمانی مصرف شود که بیمار در معرض ماده حساسیت‌زا مانند گرده گیاهان، مایت گردوغبار خانگی یا حیوانات است."
+     ],
+     "mech": [
+      "ماده مؤثره Avamys، یعنی فلوتیکازون فوروات، یک کورتیکواستروئید است. این ماده مانند هورمون‌های کورتیکواستروئید طبیعی بدن عمل می‌کند و با اتصال به گیرنده‌های انواع مختلف سلول‌های ایمنی، فعالیت دستگاه ایمنی را کاهش می‌دهد. در نتیجه موادی مانند هیستامین که در روند التهاب نقش دارند کمتر آزاد می‌شوند و علائم آلرژی کاهش می‌یابد."
+     ],
+     "risk": [
+      "شایع‌ترین عارضه جانبی Avamys (که در بیش از ۱ بیمار از هر ۱۰ بیمار دیده شده است) خون‌دماغ است. این عارضه معمولاً خفیف یا متوسط است و بیشتر در بزرگسالانی رخ می‌دهد که Avamys را بیش از شش هفته مصرف کرده‌اند. برای فهرست کامل عوارض جانبی گزارش‌شده Avamys، بروشور دارو را بخوانید.",
+      "Avamys نباید در افرادی مصرف شود که به فلوتیکازون فوروات یا هر یک از مواد دیگر دارو حساسیت دارند."
      ]
     }
    }
@@ -3765,8 +4632,8 @@
    "name": "Aerinaze",
    "inn": {
     "en": "desloratadine, pseudophedrine sulfate",
-    "de": null,
-    "fa": null
+    "de": "Desloratadin, Pseudoephedrin",
+    "fa": "دسلوراتادین، سودوافدرین"
    },
    "atc": "R01BA52",
    "holder": "Organon N.V.",
@@ -3789,8 +4656,7 @@
      ],
      "how": [
       "In adults and adolescents over 12 years of age, the recommended dose of Aerinaze is one tablet twice a day, taken whole with a full glass of water. Treatment should continue for as short a time as possible and should stop when symptoms, chiefly the congestion (blocked nose), have disappeared. Treatment for more than 10 days is not advisable, as the medicine’s effects on nasal congestion may wear off.",
-      "Once the nose has cleared, patients can use desloratadine alone.",
-      "7 Westferry Circus ● Canary Wharf ● London E14 4HB ● United Kingdom E-mail info@ema.europa.eu Website www.ema.europa.eu"
+      "Once the nose has cleared, patients can use desloratadine alone."
      ],
      "mech": [
       "Aerinaze contains two active substances: desloratadine, an antihistamine, and pseudoephedrine, which is a nasal decongestant. Desloratadine works by blocking the receptors on which histamine, a substance in the body that causes allergic symptoms, normally attaches itself. When the receptors are blocked, histamine cannot have its effect, and this leads to a decrease in the symptoms of allergy.",
@@ -3812,8 +4678,7 @@
       "Das Arzneimittel ist nur auf ärztliche Verschreibung erhältlich."
      ],
      "how": [
-      "Bei Erwachsenen und Jugendlichen ab 12 Jahren ist die empfohlene Dosis von Aerinaze zweimal täglich eine Tablette, die ganz mit einem Glas Wasser eingenommen werden soll. Die Dauer der Behandlung sollte so kurz wie möglich sein und beendet werden, sobald die Symptome, vor allem die Schwellung der Nasenschleimhaut (verstopfte Nase), abgeklungen sind. Eine Behandlungsdauer von mehr als 10 Tagen wird nicht empfohlen, weil die Wirkungen des Arzneimittels auf die Verstopfung der Nase nachlassen können. Sobald die Nase wieder frei ist, können die Patienten Desloratadin allein einnehmen.",
-      "7 Westferry Circus ● Canary Wharf ● London E14 4HB ● United Kingdom E-mail info@ema.uropa.eu Website www.ma.europa.eu"
+      "Bei Erwachsenen und Jugendlichen ab 12 Jahren ist die empfohlene Dosis von Aerinaze zweimal täglich eine Tablette, die ganz mit einem Glas Wasser eingenommen werden soll. Die Dauer der Behandlung sollte so kurz wie möglich sein und beendet werden, sobald die Symptome, vor allem die Schwellung der Nasenschleimhaut (verstopfte Nase), abgeklungen sind. Eine Behandlungsdauer von mehr als 10 Tagen wird nicht empfohlen, weil die Wirkungen des Arzneimittels auf die Verstopfung der Nase nachlassen können. Sobald die Nase wieder frei ist, können die Patienten Desloratadin allein einnehmen."
      ],
      "mech": [
       "Aerinaze enthält zwei Wirkstoffe: Desloratadin, ein Antihistaminikum, und Pseudoephedrin, ein die Nasenschleimhaut abschwellendes Mittel. Desloratadin blockiert die Rezeptoren, an denen Histamin, eine körpereigene Substanz, die allergische Symptome verursacht, normalerweise andockt. Wenn die Rezeptoren blockiert sind, kann Histamin seine Wirkung nicht entfalten, und dies führt zur Abnahme der Allergiesymptome. Pseudoephedrin regt die Nervenenden dazu an, den chemischen Botenstoff Noradrenalin freizusetzen, der eine Konstriktion (Verengung) der Blutgefäße verursacht. Dies führt dazu, dass weniger Flüssigkeit aus den Gefäßen austritt, sodass die Schwellung abnimmt und die Nase weniger Schleim absondert. In Aerinaze werden die beiden Wirkstoffe kombiniert, weil ein Antihistaminikum allein bei Patienten mit Verstopfung der Nase häufig keine ausreichende Linderung der Symptome bewirkt.",
@@ -3832,7 +4697,23 @@
     "de": null,
     "fa": {
      "uses": [
-      "برای علائم تب یونجه (رینیت آلرژیک فصلی) همراه با گرفتگی بینی."
+      "Aerinaze دارویی حاوی مواد مؤثره دسلوراتادین (۲٫۵ میلی‌گرم) و سودوافدرین (۱۲۰ میلی‌گرم) است. این دارو به شکل قرص‌های آبی و سفید با رهش تعدیل‌شده عرضه می‌شود. «رهش تعدیل‌شده» یعنی قرص طوری ساخته شده که یکی از مواد مؤثره فوراً و دیگری طی چند ساعت آزاد شود.",
+      "Aerinaze برای درمان علائم رینیت آلرژیک فصلی (تب یونجه، التهاب مجاری بینی بر اثر آلرژی به گرده گیاهان) در بیمارانی به کار می‌رود که گرفتگی بینی دارند.",
+      "این دارو فقط با نسخه پزشک قابل تهیه است."
+     ],
+     "how": [
+      "در بزرگسالان و نوجوانان بالای ۱۲ سال، دوز توصیه‌شده Aerinaze یک قرص دو بار در روز است که کامل و با یک لیوان پر آب مصرف می‌شود. درمان باید تا حد امکان کوتاه باشد و پس از برطرف شدن علائم، به‌ویژه گرفتگی بینی، قطع شود. درمان بیش از ۱۰ روز توصیه نمی‌شود، زیرا اثر دارو بر گرفتگی بینی ممکن است کم شود.",
+      "پس از باز شدن بینی، بیمار می‌تواند فقط از دسلوراتادین استفاده کند."
+     ],
+     "mech": [
+      "Aerinaze دو ماده مؤثره دارد: دسلوراتادین که یک آنتی‌هیستامین است و سودوافدرین که داروی ضداحتقان بینی است. دسلوراتادین گیرنده‌هایی را مهار می‌کند که هیستامین، ماده ایجادکننده علائم آلرژی در بدن، به‌طور معمول به آن‌ها متصل می‌شود. وقتی این گیرنده‌ها مهار شوند، هیستامین نمی‌تواند اثر کند و علائم آلرژی کاهش می‌یابد.",
+      "سودوافدرین پایانه‌های عصبی را تحریک می‌کند تا ماده شیمیایی نورآدرنالین آزاد شود که رگ‌های خونی را تنگ می‌کند. این کار مقدار مایع خارج‌شده از رگ‌ها را کم می‌کند و در نتیجه ورم و تولید مخاط در بینی کاهش می‌یابد. در Aerinaze این دو ماده مؤثره با هم استفاده می‌شوند، زیرا ممکن است آنتی‌هیستامین به‌تنهایی در بیماران مبتلا به گرفتگی بینی کافی نباشد.",
+      "قرص Aerinaze دو لایه دارد؛ یکی حاوی دسلوراتادین و دیگری حاوی سودوافدرین. دسلوراتادین بلافاصله پس از مصرف از لایه خود آزاد می‌شود، در حالی که سودوافدرین طی ۱۲ ساعت به‌آهستگی آزاد می‌شود. بنابراین بیمار فقط باید دو بار در روز قرص مصرف کند.",
+      "دسلوراتادین از سال ۲۰۰۱ در اتحادیه اروپا (EU) موجود است و سودوافدرین به‌طور گسترده در داروهایی به کار می‌رود که سال‌هاست بدون نسخه عرضه می‌شوند."
+     ],
+     "risk": [
+      "شایع‌ترین عوارض جانبی Aerinaze (که در ۱ تا ۱۰ بیمار از هر ۱۰۰ بیمار دیده شده است) تاکی‌کاردی (تپش سریع قلب)، خشکی دهان، سرگیجه، بیش‌فعالی روانی-حرکتی (بی‌قراری)، فارنژیت (گلودرد)، بی‌اشتهایی، یبوست، سردرد، خستگی، بی‌خوابی (دشواری در خوابیدن)، خواب‌آلودگی، اختلالات خواب و عصبی بودن است. برای فهرست کامل عوارض جانبی گزارش‌شده Aerinaze، بروشور دارو را بخوانید.",
+      "Aerinaze نباید در افرادی مصرف شود که به دسلوراتادین، سودوافدرین یا هر یک از مواد دیگر دارو، به داروهای آدرنرژیک یا به لوراتادین (داروی دیگری برای درمان آلرژی) حساسیت دارند. افرادی که مهارکننده مونوآمین اکسیداز (مانند برخی داروهای افسردگی) مصرف می‌کنند یا در دو هفته گذشته مصرف آن را قطع کرده‌اند نباید این دارو را مصرف کنند. Aerinaze همچنین نباید توسط افرادی مصرف شود که گلوکوم زاویه بسته (افزایش فشار داخل چشم)، احتباس ادرار (دشواری در دفع ادرار)، بیماری‌های قلب یا رگ‌ها از جمله پرفشاری خون (فشار خون بالا)، هیپرتیروئیدی (پرکاری تیروئید)، یا سابقه یا خطر سکته مغزی هموراژیک (سکته ناشی از خونریزی در مغز) دارند."
      ]
     }
    }
@@ -3846,7 +4727,7 @@
    "inn": {
     "en": "omalizumab",
     "de": "Omalizumab",
-    "fa": "امالیزوماب"
+    "fa": "اومالیزوماب"
    },
    "atc": "R03DX05",
    "holder": "Novartis Europharm Limited",
@@ -3929,7 +4810,31 @@
     "de": null,
     "fa": {
      "uses": [
-      "درمان تکمیلی برای آسم آلرژیک شدید و پایدار از ۶ سالگی؛ همچنین برای کهیر مزمن خودبه‌خودی از ۱۲ سالگی و برخی بیماری‌های دیگر که در متن رسمی آمده است."
+      "Xolair برای بهبود کنترل آسم شدید و پایدار ناشی از آلرژی به کار می‌رود. این دارو به‌عنوان داروی کمکی در کنار درمان آسم در بیماران از ۶ سالگی مصرف می‌شود، وقتی پادتنی به نام ایمونوگلوبولین E (IgE) علت آسم است. Xolair فقط باید در بیمارانی مصرف شود که:",
+      "• نتیجه آزمایش پوستی آن‌ها برای آلرژی به ماده‌ای حساسیت‌زا در هوا، مانند مایت گردوغبار خانگی، گرده گیاهان یا کپک، مثبت بوده است؛",
+      "• در طول روز علائم مکرر دارند یا شب‌ها از خواب بیدار می‌شوند؛",
+      "• با وجود درمان با دوز بالای کورتیکواستروئید استنشاقی به‌علاوه یک آگونیست بتا۲ استنشاقی طولانی‌اثر، حملات شدید متعدد آسم داشته‌اند (که به درمان نجات‌بخش با داروهای دیگر نیاز داشته است).",
+      "در بیماران ۱۲ ساله و بالاتر، Xolair فقط باید در صورتی مصرف شود که عملکرد ریه کمتر از ۸۰ درصد حد طبیعی باشد.",
+      "Xolair همچنین برای درمان این موارد به کار می‌رود:",
+      "• کهیر خودبه‌خودی مزمن (طولانی‌مدت؛ بثورات خارش‌دار). دارو به‌عنوان درمان کمکی در کنار درمان فعلی در بیماران ۱۲ ساله و بالاتری مصرف می‌شود که درمان با آنتی‌هیستامین در آن‌ها به اندازه کافی مؤثر نیست؛",
+      "• رینوسینوزیت مزمن شدید همراه با پولیپ بینی (التهاب پوشش داخلی بینی و سینوس‌ها همراه با برجستگی‌هایی در بینی) در بزرگسالان. دارو همراه با کورتیکواستروئید داخل بینی مصرف می‌شود، وقتی کورتیکواستروئید به‌تنهایی به اندازه کافی مؤثر نیست.",
+      "Xolair حاوی ماده مؤثره اومالیزوماب است."
+     ],
+     "how": [
+      "Xolair فقط با نسخه پزشک قابل تهیه است و درمان باید توسط پزشکی شروع شود که در درمان بیماری مورد نظر تجربه دارد.",
+      "این دارو به دو شکل عرضه می‌شود: ویال حاوی پودر و حلال که به محلول تزریقی تبدیل می‌شود، و سرنگ آماده تزریق حاوی محلول. شکل پودر و حلال باید توسط پزشک تزریق شود. سرنگ آماده را بیمار یا مراقب او می‌تواند پس از آموزش استفاده کند، به شرط آنکه بیمار در معرض خطر بالای واکنش آلرژیک شدید به دارو نباشد.",
+      "دوز Xolair و دفعات مصرف آن به بیماری مورد درمان بستگی دارد. در آسم آلرژیک و رینوسینوزیت مزمن همراه با پولیپ بینی، دوز بر اساس وزن بیمار و مقدار IgE خون محاسبه می‌شود.",
+      "برای اطلاعات بیشتر درباره مصرف Xolair، بروشور دارو را بخوانید یا با پزشک یا داروساز خود تماس بگیرید."
+     ],
+     "mech": [
+      "ماده مؤثره Xolair، یعنی اومالیزوماب، یک پادتن مونوکلونال (نوعی پروتئین) است که برای اتصال به IgE طراحی شده است. IgE در بیماران مبتلا به آلرژی به مقدار زیاد تولید می‌شود و در پاسخ به ماده حساسیت‌زا واکنش آلرژیک ایجاد می‌کند. اومالیزوماب با اتصال به IgE، مقدار IgE آزاد خون را کم می‌کند. به این ترتیب وقتی بدن با ماده حساسیت‌زا روبه‌رو می‌شود، IgE کمتری برای ایجاد واکنش آلرژیک در دسترس است و علائم آلرژی مانند حملات آسم کاهش می‌یابد. IgE در روند التهاب نیز نقش دارد و کاهش آن پولیپ‌های بینی را کوچک‌تر و علائم را بهتر می‌کند.",
+      "هرچند نقش IgE در کهیر خودبه‌خودی مزمن کمتر روشن است، کاهش آن با اومالیزوماب ممکن است التهاب را کم و علائم را بهتر کند."
+     ],
+     "risk": [
+      "شایع‌ترین عوارض جانبی Xolair (که ممکن است تا ۱ نفر از هر ۱۰ نفر را درگیر کند) سردرد و واکنش‌های محل تزریق مانند درد، ورم، قرمزی و خارش است.",
+      "شایع‌ترین عوارض جانبی در کودکان ۶ تا ۱۲ ساله مبتلا به آسم آلرژیک شامل تب (بسیار شایع) و درد بالای شکم است.",
+      "در بیماران مبتلا به کهیر خودبه‌خودی مزمن، شایع‌ترین عوارض جانبی شامل درد مفاصل، سینوزیت و عفونت‌های دستگاه تنفسی فوقانی (عفونت بینی و گلو) نیز است؛ در بیماران مبتلا به رینوسینوزیت مزمن همراه با پولیپ بینی، درد بالای شکم، سرگیجه و درد مفاصل نیز دیده می‌شود.",
+      "برای فهرست کامل عوارض جانبی و محدودیت‌های Xolair، بروشور دارو را بخوانید."
      ]
     }
    }

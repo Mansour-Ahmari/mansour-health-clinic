@@ -4,6 +4,15 @@ Alle nennenswerten Änderungen an diesem Projekt werden hier dokumentiert.
 Format angelehnt an [Keep a Changelog](https://keepachangelog.com/de/1.1.0/),
 Versionierung nach [Semantic Versioning](https://semver.org/lang/de/).
 
+## [1.6.0] – 2026-12-27
+
+### Hinzugefügt
+- Alle Medikamententexte vollständig auf Deutsch und Farsi, auch Wirkstoffe, Pflanzennamen und Neuigkeiten
+- Sprach-Umschalter Deutsch · English · فارسی oben auf jeder Seite: ein Tipp stellt die ganze App um
+
+### Behoben
+- Adress- und Kopfzeilen aus den PDF-Dateien der Behörde stehen nicht mehr im Text
+
 ## [1.5.1] – 2026-12-27
 
 ### Behoben
