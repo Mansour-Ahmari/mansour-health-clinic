@@ -1,7 +1,7 @@
 {
   "name": "Mansour Health Clinic",
   "short_name": "Mansour Health Clinic",
-  "version": "1.4.1",
+  "version": "1.5.0",
   "description": "Medikamenten-Ratgeber und innere Heilung – Informationen aus vertrauenswürdigen Quellen",
   "start_url": "./",
   "scope": "./",

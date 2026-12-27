@@ -18,7 +18,7 @@
   /* ---------- Texte fuer Neuigkeiten und automatische Eintraege ---------- */
   var X = {
     de: {
-      news: 'Aktuelle Neuigkeiten', all: 'Alle anzeigen', none: 'Noch keine Neuigkeiten geladen.', checked: 'Quellen zuletzt geprüft: ', offline: 'Offline · letzter Stand: ',
+      news: 'Aktuelle Neuigkeiten', all: 'Alle anzeigen', next: 'Nächste Meldung', prev: 'Vorherige Meldung', pause: 'Automatischen Wechsel anhalten', none: 'Noch keine Neuigkeiten geladen.', checked: 'Quellen zuletzt geprüft: ', offline: 'Offline · letzter Stand: ',
       updated: 'App wurde aktualisiert', source: 'Quelle öffnen ↗', newBadge: 'Neu', auto: 'Automatisch aus amtlicher Quelle übernommen',
       types: { new: 'Neues Medikament', update: 'Aktualisiert', safety: 'Sicherheitsinfo', recall: 'Rückruf (USA)', shortage: 'Lieferengpass (EU)', available: 'Wieder lieferbar (EU)', review: 'EU-Prüfung', fda: 'Neu zugelassen (USA)', withdrawn: 'Zulassung beendet (EU)' },
       parts: { uses: 'Anwendungsgebiet', how: 'Anwendung', mech: 'Wirkungsweise', risk: 'Risiken und Nebenwirkungen', de: 'Deutsche Fassung' },
@@ -32,7 +32,7 @@
       official: 'Amtliche Seite', docDe: 'Amtlicher Text (Deutsch)', docEn: 'Amtlicher Text (Englisch)', herbal: 'Pflanzliches Mittel', phone: 'Telefon'
     },
     en: {
-      news: 'Latest news', all: 'Show all', none: 'No news loaded yet.', checked: 'Sources last checked: ', offline: 'Offline · last update: ',
+      news: 'Latest news', all: 'Show all', next: 'Next item', prev: 'Previous item', pause: 'Pause automatic rotation', none: 'No news loaded yet.', checked: 'Sources last checked: ', offline: 'Offline · last update: ',
       updated: 'App has been updated', source: 'Open source ↗', newBadge: 'New', auto: 'Added automatically from an official source',
       types: { new: 'New medicine', update: 'Updated', safety: 'Safety notice', recall: 'Recall (USA)', shortage: 'Supply shortage (EU)', available: 'Available again (EU)', review: 'EU review', fda: 'Newly approved (USA)', withdrawn: 'Authorisation ended (EU)' },
       parts: { uses: 'Uses', how: 'How to use', mech: 'How it works', risk: 'Risks and side effects', de: 'German version' }, reason: {},
@@ -43,7 +43,7 @@
       official: 'Official page', docDe: 'Official text (German)', docEn: 'Official text (English)', herbal: 'Herbal medicine', phone: 'Phone'
     },
     fa: {
-      news: 'تازه‌ترین خبرها', all: 'نمایش همه', none: 'هنوز خبری بارگذاری نشده است.', checked: 'آخرین بررسی منابع: ', offline: 'آفلاین · آخرین به‌روزرسانی: ',
+      news: 'تازه‌ترین خبرها', all: 'نمایش همه', next: 'خبر بعدی', prev: 'خبر قبلی', pause: 'توقف نمایش خودکار', none: 'هنوز خبری بارگذاری نشده است.', checked: 'آخرین بررسی منابع: ', offline: 'آفلاین · آخرین به‌روزرسانی: ',
       updated: 'برنامه به‌روزرسانی شد', source: 'باز کردن منبع ↗', newBadge: 'جدید', auto: 'به‌طور خودکار از منبع رسمی دریافت شده است',
       types: { new: 'داروی جدید', update: 'به‌روزرسانی شد', safety: 'هشدار ایمنی', recall: 'فراخوان (آمریکا)', shortage: 'کمبود دارو (اروپا)', available: 'دوباره موجود (اروپا)', review: 'بررسی در اتحادیه اروپا', fda: 'تأیید جدید (آمریکا)', withdrawn: 'پایان مجوز (اروپا)' },
       parts: { uses: 'موارد مصرف', how: 'نحوه مصرف', mech: 'نحوه اثر', risk: 'خطرات و عوارض جانبی', de: 'نسخه آلمانی' },
@@ -480,7 +480,7 @@
   }
 
   /* ---------- Aktuelle Neuigkeiten ---------- */
-  var ICON = { new: '💊', update: '🔄', safety: '⚠️', recall: '⛔', shortage: '📦', available: '✅', review: '🔎', fda: '🆕', withdrawn: '🚫' }, ticker = null;
+  var ICON = { new: '💊', update: '🔄', safety: '⚠️', recall: '⛔', shortage: '📦', available: '✅', review: '🔎', fda: '🆕', withdrawn: '🚫' }, newsPos = null;
   function newsDetail(n) {
     if (n.type === 'update') return (n.parts || []).map(function (p) { return x('parts')[p] || p; }).join(', ');
     if (n.reason) return x('reason')[n.reason] || n.reason;
@@ -504,26 +504,65 @@
     if (!seen) return LIVE.news.length ? 1 : 0;
     var i = LIVE.news.findIndex(function (n) { return n.id === seen; }); return i < 0 ? LIVE.news.length : i;
   }
+  /* Karte mit Slider: Pfeile, Wischen und Zeitlinie (6 Sekunden, Dauer steht in styles.css) */
   function renderNewsBar() {
     var host = document.getElementById('newsHost');
-    clearInterval(ticker);
     if (!host) return;
     host.textContent = '';
-    var list = LIVE.news.slice(0, 8);
+    var list = LIVE.news.slice(0, 8), u = unread(), rtl = LANGS.some(function (l) { return l.code === state.lang && l.dir === 'rtl'; });
     if (!list.length) return;
-    var i = 0, type = el('span', { class: 'nb-type' }), name = el('span', { class: 'nb-name' }), date = el('span', { class: 'nb-date' }), u = unread();
-    var line = el('button', { class: 'nb-line', onclick: function () { openNews(list[i]); } }, [type, name, date]);
-    function show() { var n = list[i]; type.textContent = (ICON[n.type] || '') + ' ' + x('types')[n.type]; name.textContent = n.name; date.textContent = fmtDate(n.date); line.className = 'nb-line t-' + n.type; }
-    show();
+    var i = Math.max(0, list.findIndex(function (n) { return n.id === newsPos; })), swiped = false;
+    function slide(n) {
+      return el('button', { class: 'nb-line t-' + n.type, onclick: function () { if (!swiped) openNews(n); } }, [
+        el('span', { class: 'nb-type', text: (ICON[n.type] || '') + ' ' + x('types')[n.type] }), el('span', { class: 'nb-name', text: n.name }), el('span', { class: 'nb-date', text: fmtDate(n.date) })
+      ]);
+    }
+    var current = slide(list[i]), stage = el('div', { class: 'nb-stage' }, [current]);
     host.appendChild(el('section', { class: 'news-bar', 'aria-label': x('news') }, [
       el('div', { class: 'nb-head' }, [
         el('span', { class: 'nb-dot' + (LIVE.online ? '' : ' off'), 'aria-hidden': 'true' }), el('h2', { class: 'nb-title', text: x('news') }),
         u ? el('span', { class: 'nb-count', text: digits(u > 9 ? '9+' : u) }) : null,
         el('button', { class: 'nb-all', onclick: function () { go('news'); }, text: x('all') })
-      ]), line, el('div', { class: 'nb-stand', text: standText() })
+      ]), stage, el('div', { class: 'nb-stand', text: standText() })
     ]));
-    if (list.length > 1 && !(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches))
-      ticker = setInterval(function () { if (document.hidden) return; i = (i + 1) % list.length; line.classList.add('swap'); setTimeout(function () { show(); }, 180); }, 5000);
+    if (list.length < 2) return;
+
+    var fill = el('span', { class: 'nb-fill' });
+    var track = el('button', { class: 'nb-track', 'aria-label': x('pause'), 'aria-pressed': 'false', onclick: function () {
+      track.setAttribute('aria-pressed', String(track.classList.toggle('paused')));
+    } }, [el('span', { class: 'nb-rail' }, [fill])]);
+    function restart() { fill.classList.remove('run'); void fill.offsetWidth; fill.classList.add('run'); }
+    // side: von welcher Bildschirmseite die neue Meldung hereinkommt
+    function move(step, side) {
+      i = (i + step + list.length) % list.length; newsPos = list[i].id;
+      stage.querySelectorAll('.out').forEach(function (o) { o.remove(); });
+      var old = current; current = slide(list[i]);
+      old.className += ' out to-' + (side === 'right' ? 'left' : 'right');
+      old.setAttribute('aria-hidden', 'true'); old.tabIndex = -1;
+      current.className += ' in from-' + side;
+      stage.appendChild(current);
+      setTimeout(function () { old.remove(); }, 480);
+      restart();
+    }
+    function toRight() { move(rtl ? -1 : 1, 'right'); }
+    function toLeft() { move(rtl ? 1 : -1, 'left'); }
+    fill.addEventListener('animationend', function () { if (rtl) toLeft(); else toRight(); });
+    function arrow(side, fn) {
+      return el('button', { class: 'nb-arrow', 'aria-label': x((side === 'right') !== rtl ? 'next' : 'prev'), onclick: fn,
+        html: '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="' + (side === 'left' ? 'M15 5l-7 7 7 7' : 'M9 5l7 7-7 7') + '"/></svg>' });
+    }
+    var startX = null;
+    stage.addEventListener('touchstart', function (e) { startX = e.touches[0].clientX; swiped = false; track.classList.add('hold'); }, { passive: true });
+    stage.addEventListener('touchend', function (e) {
+      track.classList.remove('hold');
+      var d = startX === null ? 0 : e.changedTouches[0].clientX - startX; startX = null;
+      if (Math.abs(d) < 40) return;
+      swiped = true; setTimeout(function () { swiped = false; }, 350);
+      if (d < 0) toRight(); else toLeft();
+    }, { passive: true });
+    stage.addEventListener('touchcancel', function () { startX = null; track.classList.remove('hold'); }, { passive: true });
+    host.appendChild(el('div', { class: 'nb-nav' }, [arrow('left', toLeft), track, arrow('right', toRight)]));
+    restart();
   }
   function standText() { return LIVE.status ? (LIVE.online ? x('checked') : x('offline')) + fmtDate(LIVE.status.checked, true) : ''; }
   function NewsView() {
@@ -536,11 +575,12 @@
   var baseMeds = MEDS.slice(), lastSig = '';
   function loadLive() {
     function get(f) { return fetch('data/' + f, { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw 0; return r.json(); }); }
+    var wasOnline = LIVE.online;
     LIVE.online = navigator.onLine !== false;
     return Promise.all([get('auto.json'), get('news.json'), get('status.json')]).then(function (d) {
       var sig = JSON.stringify(d), had = !!lastSig, newsBefore = LIVE.news[0] && LIVE.news[0].id;
       LIVE.status = d[2];
-      if (sig === lastSig) { renderNewsBar(); return; }
+      if (sig === lastSig) { if (LIVE.online !== wasOnline) renderNewsBar(); return; }
       lastSig = sig;
       LIVE.entries = d[0].entries; LIVE.news = d[1].items;
       MEDS = baseMeds.concat(LIVE.entries.map(autoMed));
