@@ -107,6 +107,7 @@ ul{margin:0;padding:0}
 .med-body{flex:1;min-width:0}
 .med-name{font-size:17px;font-weight:700;color:var(--ink);margin-bottom:2px}
 .med-short{font-size:13.5px;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;margin-bottom:7px}
+.med-tags>*{max-width:100%;overflow-wrap:anywhere}
 .med-tags{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
 .tag{font-size:11.5px;color:var(--muted);background:#f0f4f5;border:1px solid var(--line);
   border-radius:8px;padding:3px 8px;max-width:200px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
@@ -250,13 +251,13 @@ ul{margin:0;padding:0}
   .hero-title{font-size:25px}
   .modal:not(.drawer){align-self:center;border-radius:22px;margin:0 16px;max-height:86vh}
   .overlay:not(.overlay-drawer){align-items:center}
-  .med-list{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .med-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
   .med-short{white-space:normal}
 }
 @media(min-width:900px){
   .hdr-inner{max-width:1100px;padding:0 32px}
   .main{max-width:1100px;padding:0 32px 56px}
-  .med-list{grid-template-columns:1fr 1fr 1fr}
+  .med-list{grid-template-columns:repeat(3,minmax(0,1fr))}
   .hero{padding:30px 6px 10px}
   .hero-title{font-size:28px}
 }
