@@ -591,6 +591,7 @@
   /* Daten holen: online immer frisch, offline der zuletzt geladene Stand (Service Worker) */
   var baseMeds = MEDS.slice(), lastSig = '';
   function loadLive() {
+    loadHighlights();
     function get(f) { return fetch('data/' + f, { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw 0; return r.json(); }); }
     var wasOnline = LIVE.online;
     LIVE.online = navigator.onLine !== false;
@@ -611,6 +612,168 @@
     window.addEventListener('online', loadLive);
     window.addEventListener('offline', function () { LIVE.online = false; renderNewsBar(); });
     setInterval(function () { if (!document.hidden) loadLive(); }, 15 * 60 * 1000);
+  }
+
+  /* ---------- Highlights aus Social Media (data/highlights.json) ----------
+     Kartenstapel: wischen, Pfeile, Zeitlinie (6 Sekunden, Dauer steht in styles.css), Tippen oeffnet den Beitrag */
+  var HL = [], hlPos = null, hlWatch = null;
+  var HX = {
+    de: { h: 'Highlights', sub: 'Aus Social Media', next: 'Nächster Beitrag', prev: 'Vorheriger Beitrag', more: 'Weiterlesen', check: 'Was Studien dazu sagen', warn: 'Wichtig für deine Sicherheit', src: 'Quellen', img: 'Beitrag und Bild: ' },
+    en: { h: 'Highlights', sub: 'From social media', next: 'Next post', prev: 'Previous post', more: 'Read more', check: 'What studies say', warn: 'Important for your safety', src: 'Sources', img: 'Post and image: ' },
+    fa: { h: 'هایلایت‌ها', sub: 'از شبکه‌های اجتماعی', next: 'پست بعدی', prev: 'پست قبلی', more: 'ادامه مطلب', check: 'پژوهش‌ها چه می‌گویند؟', warn: 'مهم برای ایمنی شما', src: 'منابع', img: 'پست و تصویر: ' }
+  };
+  function hx(k) { return HX[state.lang][k]; }
+  function hlColor(p) { return 'background-color:' + (/^#[0-9a-f]{6}$/i.test(p.color) ? p.color : '#1f5f6b'); }
+  function loadHighlights() {
+    return fetch('data/highlights.json', { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (d) {
+      if (JSON.stringify(d.items) === JSON.stringify(HL)) return;
+      HL = d.items; renderHighlights();
+    }).catch(function () { /* offline ohne gespeicherten Stand: Bereich bleibt leer */ });
+  }
+  function renderHighlights() {
+    var host = document.getElementById('hlHost');
+    if (hlWatch) { hlWatch.disconnect(); hlWatch = null; }
+    if (!host) return;
+    host.textContent = '';
+    if (!HL.length) return;
+    var n = HL.length, rtl = document.documentElement.dir === 'rtl', busy = false, dragged = false;
+    var i = Math.max(0, HL.findIndex(function (p) { return p.id === hlPos; }));
+    var cards = HL.map(function (p, k) {
+      return el('button', { class: 'hl-card', type: 'button', style: hlColor(p), onclick: function () { if (!dragged && !busy && k === i) openHighlight(p, cards[k], track); } }, [
+        el('img', { class: 'hl-img', src: p.img, alt: '', width: '1000', height: '500', loading: 'lazy', decoding: 'async', draggable: 'false' }),
+        el('span', { class: 'hl-body' }, [
+          el('span', { class: 'hl-name', text: L(p.title) }),
+          el('span', { class: 'hl-foot' }, [
+            el('bdi', { class: 'hl-credit', text: p.credit }),
+            el('span', { class: 'hl-more' }, [hx('more'), el('span', { class: 'hl-go', html: '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>' })])
+          ])
+        ])
+      ]);
+    });
+    var deck = el('div', { class: 'hl-deck' }, cards);
+    var fills = HL.map(function () { return el('span', { class: 'hl-fill' }); });
+    var track = el('button', { class: 'hl-track', type: 'button', 'aria-label': x('pause'), 'aria-pressed': 'false', onclick: function () {
+      track.setAttribute('aria-pressed', String(track.classList.toggle('paused')));
+    } }, fills.map(function (f) { return el('span', { class: 'hl-seg' }, [f]); }));
+    // Karte 0 liegt vorn, 1 und 2 schauen dahinter heraus, der Rest wartet unsichtbar
+    function place() {
+      hlPos = HL[i].id;
+      cards.forEach(function (c, k) {
+        var d = (k - i + n) % n;
+        c.setAttribute('data-pos', String(Math.min(d, 3)));
+        c.tabIndex = d ? -1 : 0; c.setAttribute('aria-hidden', String(d > 0));
+      });
+      fills.forEach(function (f, k) { f.classList.remove('run'); f.classList.toggle('full', k < i); });
+      void fills[i].offsetWidth; fills[i].classList.add('run');
+    }
+    function throwOut(sign) { return 'translateX(' + (sign * 118) + '%) rotate(' + (sign * 9) + 'deg)'; }
+    // Weiter: vordere Karte fliegt hinaus. Zurueck: vorige Karte kommt von dort wieder herein.
+    function move(step) {
+      if (busy || n < 2) return;
+      busy = true;
+      var side = rtl ? 1 : -1, c;
+      if (step > 0) {
+        c = cards[i]; i = (i + 1) % n; place();
+        c.classList.add('fly'); c.style.transform = throwOut(side);
+        setTimeout(function () { c.classList.add('still'); c.classList.remove('fly'); c.style.transform = ''; void c.offsetWidth; c.classList.remove('still'); busy = false; }, 430);
+      } else {
+        i = (i - 1 + n) % n; c = cards[i];
+        c.classList.add('still', 'fly'); c.style.transform = throwOut(side); void c.offsetWidth;
+        c.classList.remove('still'); place(); c.style.transform = '';
+        setTimeout(function () { c.classList.remove('fly'); busy = false; }, 430);
+      }
+    }
+    fills.forEach(function (f) { f.addEventListener('animationend', function () { move(1); }); });
+    deck.addEventListener('pointerdown', function (e) {
+      if (!e.isPrimary || e.button || busy) return;
+      var x0 = e.clientX, id = e.pointerId, c = cards[i], dx = 0; dragged = false;
+      track.classList.add('drag');
+      function onMove(ev) {
+        if (ev.pointerId !== id) return;
+        dx = ev.clientX - x0;
+        if (Math.abs(dx) > 6) { dragged = true; c.classList.add('still'); c.style.transform = 'translateX(' + dx + 'px) rotate(' + (dx / 45) + 'deg)'; }
+      }
+      function end(ev) {
+        if (ev.pointerId !== id) return;
+        window.removeEventListener('pointermove', onMove);
+        ['pointerup', 'pointercancel'].forEach(function (t) { window.removeEventListener(t, end); });
+        track.classList.remove('drag'); void c.offsetWidth; c.classList.remove('still');
+        setTimeout(function () { dragged = false; }, 60);
+        if (ev.type === 'pointerup' && Math.abs(dx) > 55) {
+          if ((dx < 0) !== rtl) { move(1); return; }
+          c.style.transform = ''; move(-1); return;
+        }
+        c.style.transform = '';
+      }
+      window.addEventListener('pointermove', onMove);
+      ['pointerup', 'pointercancel'].forEach(function (t) { window.addEventListener(t, end); });
+    });
+    function arrow(side, step) {
+      return el('button', { class: 'hl-arrow', type: 'button', 'aria-label': hx(step > 0 ? 'next' : 'prev'), onclick: function () { move(step); },
+        html: '<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="' + (side === 'left' ? 'M15 5l-7 7 7 7' : 'M9 5l7 7-7 7') + '"/></svg>' });
+    }
+    host.appendChild(el('section', { class: 'hl', 'aria-label': hx('h') }, [
+      el('div', { class: 'hl-head' }, [el('h2', { class: 'hl-title', text: hx('h') }), el('p', { class: 'hl-sub', text: hx('sub') })]),
+      deck,
+      n > 1 ? el('div', { class: 'hl-nav' }, [arrow('left', rtl ? 1 : -1), track, arrow('right', rtl ? -1 : 1)]) : null
+    ]));
+    place();
+    // Die Zeit laeuft nur, wenn der Stapel zu sehen ist
+    if ('IntersectionObserver' in window) {
+      track.classList.add('away');
+      hlWatch = new IntersectionObserver(function (es) { track.classList.toggle('away', !es[es.length - 1].isIntersecting); }, { threshold: 0.35 });
+      hlWatch.observe(deck);
+    }
+  }
+  // Der Beitrag waechst aus der Karte auf den ganzen Bildschirm und schrumpft beim Schliessen zurueck
+  function openHighlight(p, card, track) {
+    track.classList.add('open');
+    var xBtn = el('button', { class: 'hl-x', type: 'button', 'aria-label': t('closeBtn'), onclick: close,
+      html: '<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>' });
+    var view = el('div', { class: 'overlay hl-view', role: 'dialog', 'aria-modal': 'true', 'aria-label': L(p.title), style: hlColor(p) }, [
+      xBtn,
+      el('div', { class: 'hl-scroll', tabindex: '0' }, [el('article', { class: 'hl-post' }, [
+        el('img', { class: 'hl-photo', src: p.img, alt: '', width: '1000', height: '500' }),
+        el('p', { class: 'hl-by' }, [hx('img'), el('bdi', { text: p.credit })]),
+        el('h2', { class: 'hl-h', text: L(p.title) }),
+        el('p', { class: 'hl-text', text: L(p.text) }),
+        p.note ? el('section', { class: 'hl-check' }, [el('h3', { text: hx('check') }), el('p', { text: L(p.note) })]) : null,
+        p.alert ? el('section', { class: 'hl-check hl-alert' }, [el('h3', { text: hx('warn') }), el('p', { text: L(p.alert) })]) : null,
+        (p.sources || []).length ? el('section', { class: 'hl-src' }, [el('h3', { text: hx('src') })].concat(p.sources.map(function (s) {
+          return el('a', { href: s.url, target: '_blank', rel: 'noopener noreferrer' }, [el('bdi', { text: s.label })]);
+        }))) : null,
+        el('p', { class: 'hl-disc', text: t('miniDisclaimer') })
+      ])])
+    ]);
+    function fromCard() {
+      var r = card.getBoundingClientRect(), w = window.innerWidth, h = window.innerHeight;
+      return 'inset(' + [r.top, w - r.right, h - r.bottom, r.left].map(function (v) { return Math.max(0, v) + 'px'; }).join(' ') + ' round 24px)';
+    }
+    function grow(back) {
+      if (!view.animate || !card.isConnected || (window.matchMedia && matchMedia('(prefers-reduced-motion:reduce)').matches)) return null;
+      var k = [{ clipPath: fromCard() }, { clipPath: 'inset(0px 0px 0px 0px round 0px)' }];
+      return view.animate(back ? k.reverse() : k, { duration: back ? 300 : 420, easing: 'cubic-bezier(.22,.8,.3,1)', fill: 'both' });
+    }
+    var closing = false;
+    function close() {
+      if (closing) return;
+      closing = true; view.classList.add('closing');
+      window.removeEventListener('keydown', onKey);
+      document.body.style.overflow = '';
+      function done() { view.remove(); track.classList.remove('open'); if (card.isConnected) card.focus({ preventScroll: true }); }
+      var a = grow(true); if (a) a.onfinish = done; else done();
+    }
+    function onKey(e) {
+      if (e.key === 'Escape') { close(); return; }
+      if (e.key !== 'Tab') return;
+      var f = view.querySelectorAll('button,a[href],.hl-scroll'), first = f[0], last = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    }
+    document.body.appendChild(view);
+    document.body.style.overflow = 'hidden';
+    window.addEventListener('keydown', onKey);
+    grow(false); xBtn.focus({ preventScroll: true });
   }
 
   /* ---------- Footer ---------- */
@@ -835,10 +998,11 @@
       Hero(),
       SearchBar(),
       CategoryGallery(),
+      el('div', { id: 'hlHost' }),
       listHost,
       Footer()
     ]);
-    setTimeout(function () { renderNewsBar(); renderList(); }, 0);
+    setTimeout(function () { renderNewsBar(); renderHighlights(); renderList(); }, 0);
     return wrap;
   }
 

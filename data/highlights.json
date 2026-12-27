@@ -1,0 +1,114 @@
+{
+  "items": [
+    {
+      "id": "migraene-1", "color": "#1f5f6b", "img": "assets/highlights/migraene-1.webp", "credit": "@gerdoo_mag",
+      "title": { "de": "Migräne ist nicht nur Kopfschmerz", "en": "Migraine is more than a headache", "fa": "میگرن فقط یک سردرد نیست" },
+      "text": {
+        "de": "Migräne ist nicht nur ein Kopfschmerz. Die Wissenschaft hat bestätigt, dass Migräne eine Art „Nervensturm“ ist, der nach und nach die Funktion von Teilen des Gehirns stört.",
+        "en": "Migraine is not just a headache. Science has confirmed that migraine is a kind of “neural storm” that gradually disrupts the function of parts of the brain.",
+        "fa": "میگرن فقط یک سردرد نیست. علم تأیید کرده است که میگرن نوعی طوفان عصبی است که به‌تدریج عملکرد بخش‌هایی از مغز را مختل می‌کند."
+      },
+      "note": {
+        "de": "„Nervensturm“ ist ein Bild, kein Fachbegriff. Eine Attacke dauert meist 4 Stunden bis 3 Tage. Typisch sind pochender Schmerz, Übelkeit und Empfindlichkeit gegen Licht und Geräusche.",
+        "en": "“Neural storm” is an image, not a medical term. An attack usually lasts 4 hours to 3 days. Typical signs are throbbing pain, nausea and sensitivity to light and sound.",
+        "fa": "«طوفان عصبی» یک تشبیه است، نه اصطلاح پزشکی. هر حمله معمولاً ۴ ساعت تا ۳ روز طول می‌کشد. درد ضربان‌دار، تهوع و حساسیت به نور و صدا از نشانه‌های رایج است."
+      },
+      "sources": [{ "label": "NHS: Migraine", "url": "https://www.nhs.uk/conditions/migraine/" }]
+    },
+    {
+      "id": "migraene-2", "color": "#453a86", "img": "assets/highlights/migraene-2.webp", "credit": "@gerdoo_mag",
+      "title": { "de": "Was im Gehirn passiert", "en": "What happens in the brain", "fa": "در مغز چه می‌گذرد؟" },
+      "text": {
+        "de": "Während einer Migräne breitet sich eine Welle elektrischer Aktivität mit 3 Millimetern pro Minute im Gehirn aus. Sie kann Sehen, Sprechen und Tastsinn vorübergehend stören.",
+        "en": "During a migraine, a wave of electrical activity spreads through the brain at 3 millimetres per minute. It can temporarily disrupt vision, speech and touch.",
+        "fa": "هنگام میگرن، موجی از فعالیت الکتریکی با سرعت ۳ میلی‌متر در دقیقه در مغز گسترش می‌یابد و می‌تواند بینایی، گفتار و حس لامسه را موقتاً مختل کند."
+      },
+      "note": {
+        "de": "Diese Welle gehört zur Migräne mit Aura, die etwa ein Drittel der Betroffenen hat. Fachartikel nennen rund 3 bis 6 Millimeter pro Minute. Eine Aura sollte höchstens eine Stunde dauern.",
+        "en": "This wave belongs to migraine with aura, which about one third of people with migraine have. Reviews give a speed of about 3 to 6 millimetres per minute. An aura should last no more than one hour.",
+        "fa": "این موج به میگرن همراه با اورا مربوط است که حدود یک‌سوم مبتلایان آن را تجربه می‌کنند. مقاله‌های علمی سرعت آن را حدود ۳ تا ۶ میلی‌متر در دقیقه ذکر کرده‌اند. اورا نباید بیش از یک ساعت طول بکشد."
+      },
+      "alert": {
+        "de": "Sofort den Notruf wählen bei plötzlichem, extrem starkem Kopfschmerz, Sprachstörung, Sehverlust, Verwirrtheit oder Schwäche auf einer Körperseite. Das kann ein Schlaganfall sein.",
+        "en": "Call emergency services at once for a sudden, extremely painful headache, trouble speaking, vision loss, confusion or weakness on one side of the body. It could be a stroke.",
+        "fa": "در صورت سردرد ناگهانی و بسیار شدید، اختلال گفتار، از دست دادن بینایی، گیجی یا ضعف یک طرف بدن، فوراً با اورژانس تماس بگیرید. ممکن است سکته مغزی باشد."
+      },
+      "sources": [{ "label": "Journal of Headache and Pain 2013", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3728002" }, { "label": "Reviews in the Neurosciences 2013", "url": "https://pubmed.ncbi.nlm.nih.gov/23907418/" }, { "label": "NHS: Migraine", "url": "https://www.nhs.uk/conditions/migraine/" }]
+    },
+    {
+      "id": "migraene-3", "color": "#8a2436", "img": "assets/highlights/migraene-3.webp", "credit": "@gerdoo_mag",
+      "title": { "de": "5 mögliche Auslöser der Migräne", "en": "5 possible migraine triggers", "fa": "۵ عامل محرک احتمالی میگرن" },
+      "text": {
+        "de": "Die Wissenschaft hat 5 Auslöser der Migräne erkannt: Magnesiummangel, zu wenig Flüssigkeit, künstliche Farbstoffe in Lebensmitteln, Nitrat in Wurst und Aufschnitt und das Auslassen von Mahlzeiten.",
+        "en": "Science has identified 5 migraine triggers: magnesium deficiency, dehydration, artificial colours in food, nitrates in sausages and cold cuts, and skipping meals.",
+        "fa": "علم ۵ عامل محرک میگرن را شناسایی کرده است: کمبود منیزیم، کم‌آبی بدن، رنگ‌های مصنوعی موجود در مواد غذایی، نیترات موجود در سوسیس و کالباس و حذف وعده‌های غذایی."
+      },
+      "note": {
+        "de": "Ausgelassene Mahlzeiten sind als Auslöser gut bekannt, ebenso Stress, Müdigkeit und die Periode. Für einzelne Lebensmittel und Zusatzstoffe wie Nitrat sind die Studien uneinheitlich. Ein Migräne-Tagebuch hilft, die eigenen Auslöser zu finden.",
+        "en": "Skipping meals is a well-known trigger, as are stress, tiredness and periods. For single foods and additives such as nitrates, study results are inconsistent. A migraine diary helps you find your own triggers.",
+        "fa": "حذف وعده غذایی، استرس، خستگی و قاعدگی از محرک‌های شناخته‌شده هستند. درباره مواد غذایی و افزودنی‌هایی مانند نیترات نتایج پژوهش‌ها یکسان نیست. دفترچه ثبت میگرن به یافتن محرک‌های شخصی شما کمک می‌کند."
+      },
+      "sources": [{ "label": "NHS: Migraine", "url": "https://www.nhs.uk/conditions/migraine/" }, { "label": "The Migraine Trust: Triggers", "url": "https://www.migrainetrust.org/about-migraine/trigger-factors/" }]
+    },
+    {
+      "id": "migraene-4", "color": "#2c6a37", "img": "assets/highlights/migraene-4.webp", "credit": "@gerdoo_mag",
+      "title": { "de": "Magnesium und Migräne", "en": "Magnesium and migraine", "fa": "منیزیم و میگرن" },
+      "text": {
+        "de": "75 Prozent der Menschen mit Migräne haben niedrige Magnesiumwerte. Dunkle Schokolade, Kürbiskerne und Spinat können die Zahl der Attacken in 12 Wochen um bis zu 41 Prozent senken.",
+        "en": "75 percent of people with migraine have low magnesium levels. Dark chocolate, pumpkin seeds and spinach can reduce the number of attacks by up to 41 percent in 12 weeks.",
+        "fa": "۷۵ درصد از افراد مبتلا به میگرن، سطح منیزیم پایینی دارند. شکلات تلخ، تخمه کدو و اسفناج می‌توانند طی ۱۲ هفته، دفعات حملات میگرنی را تا ۴۱ درصد کاهش دهند."
+      },
+      "note": {
+        "de": "Die 41 Prozent stammen nicht aus einer Studie mit Lebensmitteln. Getestet wurde hoch dosiertes Magnesium als Präparat, mit Placebo waren es 16 Prozent weniger Attacken. Eine zweite Studie fand keinen Vorteil. Für die 75 Prozent haben wir keinen Beleg gefunden.",
+        "en": "The 41 percent does not come from a study of foods. It tested a high-dose magnesium supplement, and attacks fell by 16 percent with placebo. A second study found no benefit. We found no evidence for the 75 percent figure.",
+        "fa": "عدد ۴۱ درصد از پژوهشی درباره مواد غذایی به دست نیامده است. در آن پژوهش مکمل منیزیم با مقدار بالا آزمایش شد و در گروه دارونما نیز حملات ۱۶ درصد کمتر شد. پژوهش دیگری فایده‌ای نشان نداد. برای عدد ۷۵ درصد مدرکی پیدا نکردیم."
+      },
+      "alert": {
+        "de": "Hoch dosiertes Magnesium nur mit ärztlicher Begleitung einnehmen, besonders bei Nierenkrankheit. Es kann Durchfall auslösen und mit Antibiotika und anderen Medikamenten wechselwirken.",
+        "en": "Take high-dose magnesium only under medical supervision, especially with kidney disease. It can cause diarrhoea and interact with antibiotics and other medicines.",
+        "fa": "منیزیم با مقدار بالا را فقط زیر نظر پزشک مصرف کنید، به‌ویژه در بیماری کلیه. ممکن است باعث اسهال شود و با آنتی‌بیوتیک‌ها و داروهای دیگر تداخل داشته باشد."
+      },
+      "sources": [{ "label": "Cephalalgia 1996 (Peikert)", "url": "https://pubmed.ncbi.nlm.nih.gov/8792038/" }, { "label": "Cephalalgia 1996 (Pfaffenrath)", "url": "https://pubmed.ncbi.nlm.nih.gov/8902254/" }, { "label": "NCCIH (NIH)", "url": "https://www.nccih.nih.gov/health/providers/digest/headaches-and-complementary-health-approaches-science" }]
+    },
+    {
+      "id": "migraene-5", "color": "#8c4a12", "img": "assets/highlights/migraene-5.webp", "credit": "@gerdoo_mag",
+      "title": { "de": "Ingwer und Mutterkraut", "en": "Ginger and feverfew", "fa": "زنجبیل و بابونه گاوی" },
+      "text": {
+        "de": "Ingwer kann die Schmerzbahnen der Migräne blockieren. Mutterkraut (Pyrethrum) kann die Zahl der Attacken innerhalb von 4 Monaten um bis zu 24 Prozent senken.",
+        "en": "Ginger can block the pain pathways of migraine. Feverfew (pyrethrum) can reduce the number of migraine attacks by up to 24 percent within 4 months.",
+        "fa": "زنجبیل می‌تواند مسیرهای انتقال درد میگرن را مسدود کند و گیاه بابونه گاوی (پیرتروم) می‌تواند طی ۴ ماه، دفعات حملات میگرنی را تا ۲۴ درصد کاهش دهد."
+      },
+      "note": {
+        "de": "Ingwer half in kleinen Studien während einer Attacke gegen Schmerz und Übelkeit, zur Vorbeugung aber nicht. Mutterkraut senkte die Zahl der Attacken in der besten Studie um 0,6 pro Monat mehr als Placebo. Die Belege gelten als schwach.",
+        "en": "In small studies ginger eased pain and nausea during an attack, but it did not prevent attacks. In the best study feverfew cut attacks by 0.6 per month more than placebo. The evidence is considered weak.",
+        "fa": "در پژوهش‌های کوچک، زنجبیل هنگام حمله درد و تهوع را کمتر کرد، اما در پیشگیری اثری نداشت. در بهترین پژوهش، بابونه گاوی تعداد حملات را ماهانه ۰٫۶ بار بیشتر از دارونما کاهش داد. این شواهد ضعیف به شمار می‌آیند."
+      },
+      "alert": {
+        "de": "Mutterkraut nicht in der Schwangerschaft einnehmen, es kann Wehen beeinflussen. Vorsicht bei Allergie gegen Korbblütler wie Ambrosia. Bei anderen Medikamenten vorher in der Apotheke fragen.",
+        "en": "Do not take feverfew during pregnancy, it may affect contractions. Be careful if you are allergic to ragweed and related plants. If you take other medicines, ask a pharmacist first.",
+        "fa": "بابونه گاوی را در بارداری مصرف نکنید، ممکن است بر انقباضات رحم اثر بگذارد. در صورت حساسیت به گیاهان خانواده کاسنی مانند آمبروسیا احتیاط کنید. اگر داروی دیگری مصرف می‌کنید، ابتدا از داروساز بپرسید."
+      },
+      "sources": [{ "label": "Cochrane: Feverfew", "url": "https://www.cochrane.org/CD002286/feverfew-preventing-migraine" }, { "label": "J Clin Psychiatry 2021: Ginger", "url": "https://www.psychiatrist.com/jcp/neurologic/migraine/ginger-for-migraine" }, { "label": "NCCIH (NIH)", "url": "https://www.nccih.nih.gov/health/providers/digest/headaches-and-complementary-health-approaches-science" }]
+    },
+    {
+      "id": "migraene-6", "color": "#14586f", "img": "assets/highlights/migraene-6.webp", "credit": "@gerdoo_mag",
+      "title": { "de": "Hausmittel bei Migräne", "en": "Home remedies for migraine", "fa": "راهکارهای خانگی برای میگرن" },
+      "text": {
+        "de": "Die komplette Formel gegen Migräne: dunkle Schokolade und Kürbiskerne für Magnesium, Ingwertee zu Beginn der Attacke, täglich Mutterkraut (Pyrethrum) und 8 Gläser Wasser.",
+        "en": "The complete formula against migraine: dark chocolate and pumpkin seeds for magnesium, ginger tea when an attack starts, feverfew (pyrethrum) every day and 8 glasses of water.",
+        "fa": "فرمول کامل مقابله با میگرن: شکلات تلخ و تخمه کدو برای تأمین منیزیم، چای زنجبیل هنگام شروع حمله، مصرف روزانه بابونه گاوی (پیرتروم) و نوشیدن ۸ لیوان آب."
+      },
+      "note": {
+        "de": "Eine „komplette Formel“ gegen Migräne gibt es nicht. Diese Hausmittel können einzelnen Menschen helfen, ersetzen aber keine Behandlung. Manche Betroffene nennen Schokolade sogar als Auslöser.",
+        "en": "There is no “complete formula” against migraine. These home remedies may help some people but do not replace treatment. Some people even report chocolate as a trigger.",
+        "fa": "«فرمول کامل» برای میگرن وجود ندارد. این راهکارهای خانگی ممکن است به بعضی افراد کمک کند، اما جای درمان را نمی‌گیرد. برخی مبتلایان حتی شکلات را محرک میگرن می‌دانند."
+      },
+      "alert": {
+        "de": "Mutterkraut nicht in der Schwangerschaft einnehmen. Bei Herz- oder Nierenkrankheit die Trinkmenge ärztlich klären. Bei mehr als einer Attacke pro Woche ärztlichen Rat holen.",
+        "en": "Do not take feverfew during pregnancy. With heart or kidney disease, ask your doctor how much to drink. See a doctor if you have more than one attack a week.",
+        "fa": "بابونه گاوی را در بارداری مصرف نکنید. در بیماری قلب یا کلیه، مقدار نوشیدن آب را از پزشک بپرسید. اگر بیش از یک حمله در هفته دارید، به پزشک مراجعه کنید."
+      },
+      "sources": [{ "label": "NHS: Migraine", "url": "https://www.nhs.uk/conditions/migraine/" }, { "label": "The Migraine Trust: Diet", "url": "https://migrainetrust.org/live-with-migraine/self-management/migraine-and-diet/" }, { "label": "NCCIH (NIH)", "url": "https://www.nccih.nih.gov/health/providers/digest/headaches-and-complementary-health-approaches-science" }]
+    }
+  ]
+}

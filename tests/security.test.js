@@ -56,6 +56,18 @@ test('Neuigkeiten laufen auch bei reduzierter Bewegung, Karten ohne langen Text'
   assert.ok(/\.nb-fill\.run\{animation-duration:6s!important\}/.test(css));
   assert.ok(!/L\(m\.short\)/.test(app.match(/function AutoCard[\s\S]*?\n  }/)[0]));
 });
+test('Highlights: drei Sprachen, Bild vorhanden und offline gespeichert, nur https, kein HTML', () => {
+  const items = JSON.parse(read('data/highlights.json')).items;
+  assert.equal(new Set(items.map((p) => p.id)).size, items.length);
+  for (const p of items) {
+    assert.ok(/^#[0-9a-f]{6}$/i.test(p.color) && p.credit, p.id);
+    assert.ok(/^assets\/highlights\/[\w.-]+$/.test(p.img) && fs.existsSync(path.join(root, p.img)), p.img);
+    assert.ok(sw.includes("'./" + p.img + "'"), p.img + ' fehlt in sw.js');
+    for (const f of ['title', 'text', 'note', 'alert']) if (p[f] || f !== 'alert') for (const l of ['de', 'en', 'fa']) assert.ok(p[f][l] && !/<[a-z!/]/i.test(p[f][l]), `${p.id}.${f}.${l}`);
+    assert.ok(p.sources.length);
+    for (const s of p.sources) assert.equal(new URL(s.url).protocol, 'https:');
+  }
+});
 test('keine Zugangsdaten im Projekt', () => {
   const re = /ghp_\w{20}|github_pat_\w{20}|AKIA[0-9A-Z]{16}|AIza[\w-]{35}|-----BEGIN [A-Z ]*PRIVATE KEY|sk-[A-Za-z0-9]{24}|xox[bp]-\w{10}/;
   (function walk(d) {

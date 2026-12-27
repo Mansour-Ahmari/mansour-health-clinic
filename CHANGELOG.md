@@ -4,6 +4,14 @@ Alle nennenswerten Änderungen an diesem Projekt werden hier dokumentiert.
 Format angelehnt an [Keep a Changelog](https://keepachangelog.com/de/1.1.0/),
 Versionierung nach [Semantic Versioning](https://semver.org/lang/de/).
 
+## [1.7.0] – 2026-12-27
+
+### Hinzugefügt
+- Highlights aus Social Media auf der Startseite: Kartenstapel mit Pfeilen, Wischen und Zeitlinie
+  (automatischer Wechsel nach 6 Sekunden), Tippen öffnet den Beitrag auf dem ganzen Bildschirm
+- Sechs Beiträge zu Migräne auf Deutsch, Englisch und Farsi, mit Einordnung, Warnhinweis und Quellen.
+  Neue Beiträge kommen in `data/highlights.json`, Bilder in `assets/highlights/`
+
 ## [1.6.1] – 2026-12-27
 
 ### Behoben

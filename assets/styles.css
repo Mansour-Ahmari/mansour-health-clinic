@@ -395,3 +395,79 @@ button.news-name{color:var(--teal);text-decoration:underline;text-underline-offs
 .fact-v{font-weight:600;text-align:end;overflow-wrap:anywhere;min-width:0}
 .foot-btn.tg{color:#1b7fae}
 @media(max-width:480px){.foot-btns{display:grid;grid-template-columns:1fr 1fr}.foot-btn{justify-content:center;padding:12px 8px;min-width:0}}
+
+/* ---------- Highlights aus Social Media: Kartenstapel ---------- */
+.hl{margin:34px 0 30px;--peek:14px}
+.hl-head{margin:0 0 14px;padding:0 4px}
+.hl-title{margin:0;font-size:28px;line-height:1.25;font-weight:800;color:var(--teal-dark)}
+.hl-sub{margin:0;font-size:16px;color:var(--muted)}
+/* clip statt hidden: hinausfliegende Karten machen die Seite nicht breiter, der Schatten bleibt */
+.hl-deck{position:relative;height:392px;margin-inline-end:calc(var(--peek)*2);touch-action:pan-y;user-select:none;-webkit-user-select:none}
+#app{overflow-x:clip}
+.hl-card{position:absolute;inset:0;display:flex;flex-direction:column;width:100%;padding:0;overflow:hidden;border-radius:24px;color:#fff;text-align:start;
+  transform-origin:100% 50%;transition:transform .42s cubic-bezier(.22,.8,.3,1),opacity .3s ease;will-change:transform;-webkit-touch-callout:none}
+[dir="rtl"] .hl-card{transform-origin:0 50%;--dir:-1}
+.hl-card[data-pos="0"]{z-index:4;box-shadow:0 10px 26px rgba(20,45,52,.2)}
+.hl-card[data-pos="1"]{z-index:3;transform:translateX(calc(var(--peek)*var(--dir,1))) scale(.93)}
+.hl-card[data-pos="2"]{z-index:2;transform:translateX(calc(var(--peek)*2*var(--dir,1))) scale(.86)}
+.hl-card[data-pos="3"]{z-index:1;opacity:0;transform:translateX(calc(var(--peek)*2*var(--dir,1))) scale(.8);pointer-events:none}
+.hl-card.fly{z-index:5;opacity:1;transform-origin:50% 50%}
+.hl-card.still{transition:none}
+.hl-card:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+.hl-img{width:100%;height:212px;flex:none;object-fit:cover;pointer-events:none}
+.hl-body{flex:1;display:flex;flex-direction:column;padding:18px 20px 16px;min-height:0;width:100%}
+.hl-name{font-size:25px;line-height:1.34;font-weight:800;text-wrap:balance}
+.hl-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:auto}
+.hl-credit{font-size:14px;opacity:.86}
+.hl-more{display:inline-flex;align-items:center;gap:8px;font-size:17px;font-weight:700}
+.hl-go{display:inline-flex}
+[dir="rtl"] .hl-go{transform:scaleX(-1)}
+.hl-nav{display:flex;align-items:center;gap:12px;margin-top:18px;direction:ltr}
+.hl-arrow{width:48px;height:48px;flex:none;display:grid;place-items:center;border-radius:50%;background:var(--teal-dark);color:#fff;transition:transform .15s,background .15s}
+.hl-arrow:active{transform:scale(.9)}
+@media(hover:hover){.hl-arrow:hover{background:var(--teal)}}
+.hl-track{flex:1;min-width:0;height:48px;padding:0;display:flex;align-items:center;gap:6px}
+[dir="rtl"] .hl-track{direction:rtl}
+.hl-seg{flex:1;height:6px;border-radius:6px;background:#cfdde0;overflow:hidden}
+.hl-fill{display:block;width:100%;height:100%;border-radius:6px;background:var(--teal-dark);transform:scaleX(0);transform-origin:left}
+[dir="rtl"] .hl-fill{transform-origin:right}
+.hl-fill.full{transform:none}
+.hl-fill.run{animation:nbfill 6s linear forwards}
+.hl-track.paused .hl-fill,.hl-track.drag .hl-fill,.hl-track.away .hl-fill,.hl-track.open .hl-fill{animation-play-state:paused}
+.hl-track.paused .hl-seg{opacity:.5}
+
+.hl-view{display:block;opacity:1;color:#fff;backdrop-filter:none;-webkit-backdrop-filter:none;transition:none}
+.hl-scroll{height:100%;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;outline:none}
+.hl-post{max-width:720px;margin:0 auto;padding:calc(76px + env(safe-area-inset-top)) 20px calc(40px + env(safe-area-inset-bottom));animation:appIn .35s .12s ease both}
+.hl-view.closing .hl-post{opacity:0;animation:none;transition:opacity .15s}
+.hl-x{position:absolute;z-index:2;top:calc(16px + env(safe-area-inset-top));inset-inline-start:max(16px,calc(50% - 344px));width:48px;height:48px;display:grid;place-items:center;border-radius:50%;background:#fff;color:#1f2d33;box-shadow:0 2px 10px rgba(0,0,0,.25)}
+.hl-photo{width:100%;height:auto;border-radius:18px}
+.hl-by{margin:10px 0 0;font-size:14.5px;opacity:.88}
+.hl-h{margin:20px 0 10px;font-size:29px;line-height:1.32;font-weight:800;text-wrap:balance}
+.hl-text{margin:0;font-size:19px;line-height:1.75}
+.hl-check{margin:24px 0 0;padding:18px 20px;border-radius:18px;background:#fff;color:var(--ink)}
+.hl-check h3,.hl-src h3{margin:0 0 6px;font-size:19px;line-height:1.4;font-weight:800}
+.hl-check p{margin:0;font-size:17.5px;line-height:1.7}
+.hl-alert{margin-top:12px;background:var(--warn-bg)}
+.hl-alert h3{color:#8f1d16}
+.hl-src{margin-top:26px}
+.hl-src a{display:flex;align-items:center;min-height:44px;font-size:16.5px;text-decoration:underline;text-underline-offset:4px}
+.hl-disc{margin:20px 0 0;font-size:15px;line-height:1.6;opacity:.9}
+.hl-view :focus-visible{outline:3px solid #fff;outline-offset:3px}
+@media(min-width:760px){
+  .hl{--peek:22px;margin:44px 0 40px}
+  .hl-title{font-size:34px}
+  .hl-sub{font-size:18px}
+  .hl-deck{height:380px}
+  .hl-card{flex-direction:row}
+  .hl-img{width:58%;height:100%}
+  .hl-body{padding:34px 34px 26px}
+  .hl-name{font-size:34px}
+  .hl-more{font-size:19px}
+  .hl-text{font-size:21px}
+}
+@media(prefers-reduced-motion:reduce){
+  /* Karten wechseln weiter alle 6 Sekunden, aber ohne Flug */
+  .hl-fill.run{animation-duration:6s!important}
+  .hl-card.fly{opacity:0}
+}

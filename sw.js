@@ -2,7 +2,7 @@
    Texte und Programmdateien: Netz zuerst, Cache nur als Ersatz. Korrekturen an
    Medikamenten-Angaben kommen so beim naechsten Online-Aufruf an, auch wenn
    VERSION vergessen wurde. Bilder: Cache zuerst. */
-var VERSION = 'v12';
+var VERSION = 'v13';
 var PREFIX = 'mhc:' + self.registration.scope + ':';
 var CACHE = PREFIX + VERSION;
 var LEGACY = ['mhc-v1', 'mhc-v2', 'mhc-v3', 'mhc-v4', 'mhc-v5'];
@@ -16,13 +16,15 @@ var ASSETS = [
   './icon-192.png', './icon-512.png',
   './icon-maskable-192.png', './icon-maskable-512.png',
   './manifest.webmanifest',
-  './data/auto.json', './data/news.json', './data/status.json',
+  './data/auto.json', './data/news.json', './data/status.json', './data/highlights.json',
   './assets/categories/schmerz.webp', './assets/categories/magen.webp', './assets/categories/allergie.webp',
   './assets/categories/herz.webp', './assets/categories/atemwege.webp', './assets/categories/antibiotika.webp',
   './assets/categories/diabetes.webp', './assets/categories/vitamine.webp', './assets/categories/tee.webp',
-  './assets/categories/haut.webp', './assets/categories/schlaf.webp'
+  './assets/categories/haut.webp', './assets/categories/schlaf.webp',
+  './assets/highlights/migraene-1.webp', './assets/highlights/migraene-2.webp', './assets/highlights/migraene-3.webp',
+  './assets/highlights/migraene-4.webp', './assets/highlights/migraene-5.webp', './assets/highlights/migraene-6.webp'
 ];
-var DATA = ['./data/auto.json', './data/news.json', './data/status.json'];
+var DATA = ['./data/auto.json', './data/news.json', './data/status.json', './data/highlights.json'];
 
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(CACHE).then(function (c) {
