@@ -1006,8 +1006,7 @@
         ['WhatsApp, Telegram und E-Mail', 'Erst wenn du einen Kontakt-Knopf antippst, verlässt du die App. Dann verarbeiten WhatsApp (Meta), Telegram oder die E-Mail-Anbieter (bei uns Gmail von Google) deine Daten nach eigenen Regeln, auch außerhalb der EU. Wir nutzen deine Nachricht und Kontaktdaten nur für die Antwort (Art. 6 Abs. 1 lit. b oder f DSGVO) und löschen sie, wenn sie nicht mehr nötig sind und keine gesetzliche Pflicht entgegensteht.'],
         ['Gesundheitsdaten', 'Bitte sende keine Befunde, Diagnosen oder Ausweise über Messenger oder E-Mail. Schickst du uns trotzdem Angaben zu deiner Gesundheit, nutzen wir sie nur mit deiner ausdrücklichen Einwilligung (Art. 9 Abs. 2 lit. a DSGVO). Du kannst sie jederzeit widerrufen.'],
         ['Empfänger außerhalb der EU', 'Unsere Telefonnummer ist eine iranische Nummer. Nachrichten können deshalb außerhalb der EU gelesen werden, auch in Ländern ohne gleichwertiges Datenschutzniveau.'],
-        ['Links zu anderen Seiten', 'Quellen wie EMA, FDA oder Gelbe Liste öffnen sich erst nach dem Antippen. Dort gelten die Datenschutzregeln der jeweiligen Seite.'],
-        ['Deine Rechte', 'Du hast nach der DSGVO das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung, Datenübertragbarkeit und Widerspruch. Schreib uns dafür eine E-Mail. Du kannst dich auch bei einer Datenschutzbehörde beschweren, in Österreich unter dsb.gv.at. Es gibt keine automatisierten Entscheidungen und kein Profiling.']
+        ['Links zu anderen Seiten', 'Quellen wie EMA, FDA oder Gelbe Liste öffnen sich erst nach dem Antippen. Dort gelten die Datenschutzregeln der jeweiligen Seite.']
       ]
     },
     en: {
@@ -1029,8 +1028,7 @@
         ['WhatsApp, Telegram and email', 'You leave the app only when you tap a contact button. WhatsApp (Meta), Telegram or the email providers (Google Gmail on our side) then process your data under their own rules, also outside the EU. We use your message and contact details only to reply (Art. 6(1)(b) or (f) GDPR) and delete them once they are no longer needed and no legal duty prevents it.'],
         ['Health data', 'Please do not send test results, diagnoses or identity documents by messenger or email. If you still send us details about your health, we use them only with your explicit consent (Art. 9(2)(a) GDPR). You can withdraw it at any time.'],
         ['Recipients outside the EU', 'Our phone number is an Iranian number. Messages may therefore be read outside the EU, including in countries without an equivalent level of data protection.'],
-        ['Links to other sites', 'Sources such as EMA, FDA or Gelbe Liste open only when you tap them. The privacy rules of the respective site apply there.'],
-        ['Your rights', 'Under the GDPR you have the right to access, rectification, erasure, restriction, data portability and objection. Send us an email to use them. You can also complain to a data protection authority, in Austria at dsb.gv.at. There is no automated decision-making and no profiling.']
+        ['Links to other sites', 'Sources such as EMA, FDA or Gelbe Liste open only when you tap them. The privacy rules of the respective site apply there.']
       ]
     },
     fa: {
@@ -1052,8 +1050,7 @@
         ['واتساپ، تلگرام و ایمیل', 'فقط وقتی دکمه تماس را لمس کنید از برنامه خارج می‌شوید. سپس واتساپ (Meta)، تلگرام یا سرویس‌های ایمیل (در سمت ما Gmail گوگل) داده‌های شما را طبق قوانین خود، حتی خارج از اتحادیه اروپا، پردازش می‌کنند. ما پیام و اطلاعات تماس شما را فقط برای پاسخ استفاده می‌کنیم (ماده ۶ بند ۱ حرف b یا f مقررات GDPR) و وقتی دیگر لازم نباشد و الزام قانونی وجود نداشته باشد، پاک می‌کنیم.'],
         ['اطلاعات سلامت', 'لطفاً نتیجه آزمایش، تشخیص پزشکی یا مدارک هویتی را با پیام‌رسان یا ایمیل نفرستید. اگر با این حال اطلاعاتی درباره سلامت خود بفرستید، فقط با رضایت صریح شما از آن استفاده می‌کنیم (ماده ۹ بند ۲ حرف a مقررات GDPR). هر زمان می‌توانید رضایت خود را پس بگیرید.'],
         ['گیرندگان خارج از اتحادیه اروپا', 'شماره تلفن ما شماره ایران است. بنابراین ممکن است پیام‌ها خارج از اتحادیه اروپا خوانده شود، از جمله در کشورهایی که سطح حفاظت داده مشابهی ندارند.'],
-        ['پیوند به سایت‌های دیگر', 'منابعی مانند EMA، FDA یا Gelbe Liste فقط پس از لمس کردن باز می‌شوند. در آنجا قوانین حریم خصوصی همان سایت اعمال می‌شود.'],
-        ['حقوق شما', 'طبق GDPR حق دسترسی، اصلاح، حذف، محدودسازی، انتقال داده و اعتراض دارید. برای این کار به ما ایمیل بزنید. همچنین می‌توانید به نهاد حفاظت از داده شکایت کنید، در اتریش از طریق dsb.gv.at. هیچ تصمیم‌گیری خودکار یا پروفایل‌سازی انجام نمی‌شود.']
+        ['پیوند به سایت‌های دیگر', 'منابعی مانند EMA، FDA یا Gelbe Liste فقط پس از لمس کردن باز می‌شوند. در آنجا قوانین حریم خصوصی همان سایت اعمال می‌شود.']
       ]
     }
   };
