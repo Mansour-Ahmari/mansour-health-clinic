@@ -619,9 +619,9 @@
      Kartenstapel: wischen, Pfeile, Zeitlinie (6 Sekunden, Dauer steht in styles.css), Tippen oeffnet den Beitrag */
   var HL = [], hlPos = null, hlWatch = null;
   var HX = {
-    de: { h: 'Highlights', sub: 'Gesundheitswissen kompakt', next: 'Nächster Beitrag', prev: 'Vorheriger Beitrag', more: 'Weiterlesen', check: 'Gut zu wissen', warn: 'Wichtig für deine Sicherheit', src: 'Quellen', img: 'Text und Grafik: ' },
-    en: { h: 'Highlights', sub: 'Health facts in brief', next: 'Next post', prev: 'Previous post', more: 'Read more', check: 'Good to know', warn: 'Important for your safety', src: 'Sources', img: 'Text and graphic: ' },
-    fa: { h: 'هایلایت‌ها', sub: 'دانستنی‌های کوتاه سلامت', next: 'پست بعدی', prev: 'پست قبلی', more: 'ادامه مطلب', check: 'خوب است بدانید', warn: 'مهم برای ایمنی شما', src: 'منابع', img: 'متن و تصویر: ' }
+    de: { h: 'Highlights', sub: 'Gesundheitswissen kompakt', next: 'Nächster Beitrag', prev: 'Vorheriger Beitrag', more: 'Weiterlesen', check: 'Gut zu wissen', warn: 'Wichtig für deine Sicherheit', src: 'Quellen', img: 'Symbolbild mit KI erstellt · Text: ' },
+    en: { h: 'Highlights', sub: 'Health facts in brief', next: 'Next post', prev: 'Previous post', more: 'Read more', check: 'Good to know', warn: 'Important for your safety', src: 'Sources', img: 'Illustrative image made with AI · Text: ' },
+    fa: { h: 'هایلایت‌ها', sub: 'دانستنی‌های کوتاه سلامت', next: 'پست بعدی', prev: 'پست قبلی', more: 'ادامه مطلب', check: 'خوب است بدانید', warn: 'مهم برای ایمنی شما', src: 'منابع', img: 'تصویر نمادین ساخته‌شده با هوش مصنوعی · متن: ' }
   };
   function hx(k) { return HX[state.lang][k]; }
   function hlColor(p) { return 'background-color:' + (/^#[0-9a-f]{6}$/i.test(p.color) ? p.color : '#1f5f6b'); }
@@ -961,7 +961,7 @@
       BackBar(t('about')),
       el('div', { class: 'd-card' }, [
         el('h2', { class: 'd-title', text: t('aboutTitle') }),
-        para(t('aboutP1')), para(t('aboutP2')), para(t('aboutP3'))
+        para(t('aboutP1')), para(t('aboutP2')), para(t('aboutP3')), para(lg('i')[0][1])
       ]),
       Footer()
     ]);
@@ -991,10 +991,11 @@
       imprint: 'Impressum', privacy: 'Datenschutz', stand: 'Stand: 27. Dezember 2026',
       rows: { op: 'Betreiber', legalForm: 'Rechtsform', resp: 'Verantwortlich für den Inhalt', address: 'Anschrift', register: 'Register', authority: 'Aufsichtsbehörde' },
       i: [
-        ['Zweck der App', 'Allgemeine, verständliche Informationen über Medikamente, Vitamine und pflanzliche Mittel. Die App verkauft und vermittelt keine Arzneimittel und ersetzt keine ärztliche oder apothekerliche Beratung.'],
+        ['Nicht kommerziell', 'Diese App ist ein nicht kommerzielles Informationsangebot. Sie ist kostenlos, enthält keine Werbung und erzielt keine Einnahmen.'],
+        ['Zweck der App', 'Die App hilft, mehr über Medikamente zu erfahren: allgemeine, verständliche Informationen über Medikamente, Vitamine und pflanzliche Mittel, mit Angabe der Quellen. Die App verkauft und vermittelt keine Arzneimittel und ersetzt keine ärztliche oder apothekerliche Beratung.'],
         ['Haftung', 'Die Inhalte werden sorgfältig zusammengestellt, können aber Fehler enthalten oder veraltet sein. Maßgeblich sind immer Arzt, Apotheke und Packungsbeilage. Für Inhalte verlinkter Seiten sind deren Betreiber verantwortlich. Gesetzliche Haftung bleibt unberührt.'],
         ['Urheberrecht', '© 2026 Mansour Health Clinic. Code, Gestaltung, Logo und eigene Texte sind geschützt. Texte der Europäischen Arzneimittel-Agentur (EMA) werden mit Quellenangabe wiedergegeben, © EMA. Strukturformeln stammen von Wikimedia Commons, Urheber und Lizenz stehen direkt beim Bild.'],
-        ['Bilder', 'Die Bilder der Kategorien sind Symbolbilder und zum Teil mit künstlicher Intelligenz erstellt. Sie zeigen keine echten Patienten. Die Grafiken der Highlights sind eigene Zeichnungen.'],
+        ['Bilder', 'Die Bilder der Highlights sind mit künstlicher Intelligenz erstellt, die Bilder der Kategorien zum Teil. Es sind Symbolbilder, sie zeigen keine echten Patienten.'],
         ['Marken', 'Genannte Arzneimittelnamen und Marken gehören ihren Inhabern und dienen nur der Information. Es besteht keine geschäftliche Verbindung zu den Herstellern oder Behörden.'],
         ['Rechte verletzt?', 'Falls ein Inhalt Rechte verletzt, genügt eine kurze Nachricht. Wir prüfen den Hinweis und entfernen den Inhalt, wenn er berechtigt ist.']
       ],
@@ -1013,10 +1014,11 @@
       imprint: 'Legal notice', privacy: 'Privacy', stand: 'Last updated: 27 December 2026',
       rows: { op: 'Operator', legalForm: 'Legal form', resp: 'Responsible for content', address: 'Address', register: 'Register', authority: 'Supervisory authority' },
       i: [
-        ['Purpose of the app', 'General, easy-to-read information about medicines, vitamins and herbal products. The app does not sell or broker medicines and does not replace advice from a doctor or pharmacist.'],
+        ['Non-commercial', 'This app is a non-commercial information service. It is free of charge, contains no advertising and generates no income.'],
+        ['Purpose of the app', 'The app helps you learn more about medicines: general, easy-to-read information about medicines, vitamins and herbal products, with sources stated. The app does not sell or broker medicines and does not replace advice from a doctor or pharmacist.'],
         ['Liability', 'The contents are compiled with care but may contain errors or be out of date. Always follow your doctor, pharmacist and the package leaflet. Operators of linked sites are responsible for their own content. Statutory liability remains unaffected.'],
         ['Copyright', '© 2026 Mansour Health Clinic. Code, design, logo and original texts are protected. Texts of the European Medicines Agency (EMA) are reproduced with acknowledgement, © EMA. Structural formulas come from Wikimedia Commons, with author and licence shown next to each image.'],
-        ['Images', 'Category images are illustrative and partly created with artificial intelligence. They do not show real patients. The highlight graphics are our own drawings.'],
+        ['Images', 'The highlight images are created with artificial intelligence, and so are some of the category images. They are illustrative and do not show real patients.'],
         ['Trademarks', 'Names of medicines and trademarks belong to their owners and are used for information only. There is no business relationship with the manufacturers or authorities.'],
         ['Rights infringed?', 'If any content infringes your rights, a short message is enough. We will check it and remove the content if the claim is justified.']
       ],
@@ -1035,10 +1037,11 @@
       imprint: 'مشخصات حقوقی', privacy: 'حریم خصوصی', stand: 'آخرین به‌روزرسانی: ۲۷ دسامبر ۲۰۲۶',
       rows: { op: 'ارائه‌دهنده', legalForm: 'نوع حقوقی', resp: 'مسئول محتوا', address: 'نشانی', register: 'شماره ثبت', authority: 'نهاد ناظر' },
       i: [
-        ['هدف برنامه', 'اطلاعات عمومی و قابل‌فهم درباره داروها، ویتامین‌ها و فرآورده‌های گیاهی. این برنامه دارو نمی‌فروشد و واسطه فروش نیست و جای مشاوره پزشک یا داروساز را نمی‌گیرد.'],
+        ['غیرتجاری', 'این برنامه یک خدمت اطلاع‌رسانی غیرتجاری است. رایگان است، تبلیغات ندارد و درآمدی ایجاد نمی‌کند.'],
+        ['هدف برنامه', 'این برنامه کمک می‌کند درباره داروها بیشتر بدانید: اطلاعات عمومی و قابل‌فهم درباره داروها، ویتامین‌ها و فرآورده‌های گیاهی با ذکر منبع. این برنامه دارو نمی‌فروشد و واسطه فروش نیست و جای مشاوره پزشک یا داروساز را نمی‌گیرد.'],
         ['مسئولیت', 'محتوا با دقت تهیه می‌شود، اما ممکن است خطا داشته باشد یا قدیمی شده باشد. نظر پزشک، داروساز و بروشور دارو همیشه معتبر است. مسئولیت محتوای سایت‌های پیوندشده با گردانندگان آن‌هاست. مسئولیت‌های قانونی به قوت خود باقی است.'],
         ['حق نشر', '© ۲۰۲۶ Mansour Health Clinic. کد، طراحی، لوگو و متن‌های اختصاصی محفوظ است. متن‌های آژانس دارویی اروپا (EMA) با ذکر منبع نقل می‌شود، © EMA. ساختارهای شیمیایی از Wikimedia Commons است و نام پدیدآورنده و مجوز کنار هر تصویر آمده است.'],
-        ['تصاویر', 'تصاویر دسته‌ها نمادین هستند و بخشی از آن‌ها با هوش مصنوعی ساخته شده است. این تصاویر بیماران واقعی را نشان نمی‌دهند. تصاویر هایلایت‌ها طراحی خود ماست.'],
+        ['تصاویر', 'تصاویر هایلایت‌ها و بخشی از تصاویر دسته‌ها با هوش مصنوعی ساخته شده است. این تصاویر نمادین هستند و بیماران واقعی را نشان نمی‌دهند.'],
         ['نشان‌های تجاری', 'نام داروها و نشان‌های تجاری متعلق به صاحبان آن‌هاست و فقط برای اطلاع‌رسانی آمده است. هیچ رابطه تجاری با شرکت‌های سازنده یا نهادهای رسمی وجود ندارد.'],
         ['نقض حقوق؟', 'اگر محتوایی حقوق شما را نقض می‌کند، یک پیام کوتاه کافی است. موضوع را بررسی می‌کنیم و در صورت درستی، محتوا را حذف می‌کنیم.']
       ],

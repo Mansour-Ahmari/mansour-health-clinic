@@ -54,6 +54,10 @@ Eine GitHub-Pages-Adresse ersetzt eine Netlify-Adresse nicht automatisch. Ein bi
 
 Die PWA-Funktionen brauchen einen lokalen Webserver; file:// genügt nicht. Zum Beispiel python3 -m http.server 8080 starten und http://localhost:8080 öffnen. Offline-Betrieb ist auf localhost oder über HTTPS möglich.
 
+## Nicht kommerziell
+
+Die App ist ein kostenloses, nicht kommerzielles Informationsangebot ohne Werbung und ohne Einnahmen. Sie verkauft und vermittelt keine Arzneimittel.
+
 ## Medizinischer Hinweis
 
 Diese App dient ausschließlich der allgemeinen Information und ersetzt keine ärztliche oder apothekerliche Beratung.

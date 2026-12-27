@@ -4,6 +4,12 @@ Alle nennenswerten Änderungen an diesem Projekt werden hier dokumentiert.
 Format angelehnt an [Keep a Changelog](https://keepachangelog.com/de/1.1.0/),
 Versionierung nach [Semantic Versioning](https://semver.org/lang/de/).
 
+## [1.8.1] – 2026-12-27
+
+### Geändert
+- Highlights: sechs realistische, mit KI erstellte Bilder statt Grafiken, als KI-Bild gekennzeichnet
+- Hinweis „Nicht kommerziell“ im Impressum, auf der Seite „Über die App“ und in der README
+
 ## [1.8.0] – 2026-12-27
 
 ### Hinzugefügt
