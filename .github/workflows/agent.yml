@@ -1,15 +1,24 @@
-name: Recherche-Agent
-on:
-  push: { branches: [agent-probe] }
-permissions: { contents: write }
+name: Probe
+on: { push: { branches: [agent-probe] } }
+permissions: { contents: read }
 jobs:
   p:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 60
+    env: { GH_TOKEN: '${{ github.token }}' }
     steps:
-      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
-      - run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
-      - run: node agent/agent.mjs
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
       - run: |
-          git config user.name agent; git config user.email agent@users.noreply.github.com
-          git add data agent assets && git commit -m "Testlauf [skip ci]" && git push
+          nproc; free -g | head -2; df -h / /mnt | cat
+          mkdir -p /tmp/l /tmp/ll
+          gh release view -R ggml-org/llama.cpp --json tagName,assets --jq '.tagName, (.assets[]|select(.name|test("ubuntu.*x64"))|.name+" "+(.digest//"")+" "+(.size|tostring))'
+          gh release download -R ggml-org/llama.cpp -p '*bin-ubuntu-x64.tar.gz' -D /tmp/l
+          sha256sum /tmp/l/*; tar xzf /tmp/l/*.tar.gz -C /tmp/ll; find /tmp/ll -name 'llama-server*'
+          curl -sI https://huggingface.co/mradermacher/translategemma-12b-it-GGUF/resolve/main/translategemma-12b-it.Q4_K_M.gguf | grep -i -E 'commit|etag|location' | cut -c1-120
+          time curl -fsSL -o /tmp/m.gguf https://huggingface.co/mradermacher/translategemma-12b-it-GGUF/resolve/main/translategemma-12b-it.Q4_K_M.gguf
+          sha256sum /tmp/m.gguf
+      - run: |
+          S=$(find /tmp/ll -name llama-server | head -1); export LD_LIBRARY_PATH=$(dirname $S)
+          $S -m /tmp/m.gguf -c 4096 -t 4 --host 127.0.0.1 --port 8099 > /tmp/s.log 2>&1 &
+          for i in $(seq 90); do curl -fs http://127.0.0.1:8099/health && break; sleep 2; done
+          node probe.mjs || tail -30 /tmp/s.log
