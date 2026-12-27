@@ -56,7 +56,7 @@ Die PWA-Funktionen brauchen einen lokalen Webserver; file:// genügt nicht. Zum 
 
 ## Nicht kommerziell
 
-Die App ist ein kostenloses, nicht kommerzielles Informationsangebot ohne Werbung und ohne Einnahmen. Sie verkauft und vermittelt keine Arzneimittel.
+Die App ist ein kostenloses, nicht kommerzielles Informationsangebot ohne Werbung und ohne Einnahmen. Auch die Beratung über WhatsApp und Telegram ist kostenlos. Sie verkauft und vermittelt keine Arzneimittel.
 
 ## Medizinischer Hinweis
 

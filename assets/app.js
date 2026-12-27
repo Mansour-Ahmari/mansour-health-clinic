@@ -991,7 +991,7 @@
       imprint: 'Impressum', privacy: 'Datenschutz', stand: 'Stand: 27. Dezember 2026',
       rows: { op: 'Betreiber', legalForm: 'Rechtsform', resp: 'Verantwortlich für den Inhalt', address: 'Anschrift', register: 'Register', authority: 'Aufsichtsbehörde' },
       i: [
-        ['Nicht kommerziell', 'Diese App ist ein nicht kommerzielles Informationsangebot. Sie ist kostenlos, enthält keine Werbung und erzielt keine Einnahmen.'],
+        ['Nicht kommerziell', 'Diese App ist ein nicht kommerzielles Informationsangebot. Sie ist kostenlos, enthält keine Werbung und erzielt keine Einnahmen. Auch die Beratung über WhatsApp und Telegram ist kostenlos.'],
         ['Zweck der App', 'Die App hilft, mehr über Medikamente zu erfahren: allgemeine, verständliche Informationen über Medikamente, Vitamine und pflanzliche Mittel, mit Angabe der Quellen. Die App verkauft und vermittelt keine Arzneimittel und ersetzt keine ärztliche oder apothekerliche Beratung.'],
         ['Haftung', 'Die Inhalte werden sorgfältig zusammengestellt, können aber Fehler enthalten oder veraltet sein. Maßgeblich sind immer Arzt, Apotheke und Packungsbeilage. Für Inhalte verlinkter Seiten sind deren Betreiber verantwortlich. Gesetzliche Haftung bleibt unberührt.'],
         ['Urheberrecht', '© 2026 Mansour Health Clinic. Code, Gestaltung, Logo und eigene Texte sind geschützt. Texte der Europäischen Arzneimittel-Agentur (EMA) werden mit Quellenangabe wiedergegeben, © EMA. Strukturformeln stammen von Wikimedia Commons, Urheber und Lizenz stehen direkt beim Bild.'],
@@ -1014,7 +1014,7 @@
       imprint: 'Legal notice', privacy: 'Privacy', stand: 'Last updated: 27 December 2026',
       rows: { op: 'Operator', legalForm: 'Legal form', resp: 'Responsible for content', address: 'Address', register: 'Register', authority: 'Supervisory authority' },
       i: [
-        ['Non-commercial', 'This app is a non-commercial information service. It is free of charge, contains no advertising and generates no income.'],
+        ['Non-commercial', 'This app is a non-commercial information service. It is free of charge, contains no advertising and generates no income. Advice via WhatsApp and Telegram is also free of charge.'],
         ['Purpose of the app', 'The app helps you learn more about medicines: general, easy-to-read information about medicines, vitamins and herbal products, with sources stated. The app does not sell or broker medicines and does not replace advice from a doctor or pharmacist.'],
         ['Liability', 'The contents are compiled with care but may contain errors or be out of date. Always follow your doctor, pharmacist and the package leaflet. Operators of linked sites are responsible for their own content. Statutory liability remains unaffected.'],
         ['Copyright', '© 2026 Mansour Health Clinic. Code, design, logo and original texts are protected. Texts of the European Medicines Agency (EMA) are reproduced with acknowledgement, © EMA. Structural formulas come from Wikimedia Commons, with author and licence shown next to each image.'],
@@ -1037,7 +1037,7 @@
       imprint: 'مشخصات حقوقی', privacy: 'حریم خصوصی', stand: 'آخرین به‌روزرسانی: ۲۷ دسامبر ۲۰۲۶',
       rows: { op: 'ارائه‌دهنده', legalForm: 'نوع حقوقی', resp: 'مسئول محتوا', address: 'نشانی', register: 'شماره ثبت', authority: 'نهاد ناظر' },
       i: [
-        ['غیرتجاری', 'این برنامه یک خدمت اطلاع‌رسانی غیرتجاری است. رایگان است، تبلیغات ندارد و درآمدی ایجاد نمی‌کند.'],
+        ['غیرتجاری', 'این برنامه یک خدمت اطلاع‌رسانی غیرتجاری است. رایگان است، تبلیغات ندارد و درآمدی ایجاد نمی‌کند. مشاوره از طریق واتساپ و تلگرام نیز رایگان است.'],
         ['هدف برنامه', 'این برنامه کمک می‌کند درباره داروها بیشتر بدانید: اطلاعات عمومی و قابل‌فهم درباره داروها، ویتامین‌ها و فرآورده‌های گیاهی با ذکر منبع. این برنامه دارو نمی‌فروشد و واسطه فروش نیست و جای مشاوره پزشک یا داروساز را نمی‌گیرد.'],
         ['مسئولیت', 'محتوا با دقت تهیه می‌شود، اما ممکن است خطا داشته باشد یا قدیمی شده باشد. نظر پزشک، داروساز و بروشور دارو همیشه معتبر است. مسئولیت محتوای سایت‌های پیوندشده با گردانندگان آن‌هاست. مسئولیت‌های قانونی به قوت خود باقی است.'],
         ['حق نشر', '© ۲۰۲۶ Mansour Health Clinic. کد، طراحی، لوگو و متن‌های اختصاصی محفوظ است. متن‌های آژانس دارویی اروپا (EMA) با ذکر منبع نقل می‌شود، © EMA. ساختارهای شیمیایی از Wikimedia Commons است و نام پدیدآورنده و مجوز کنار هر تصویر آمده است.'],

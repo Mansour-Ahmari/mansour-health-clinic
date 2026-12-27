@@ -4,6 +4,12 @@ Alle nennenswerten Änderungen an diesem Projekt werden hier dokumentiert.
 Format angelehnt an [Keep a Changelog](https://keepachangelog.com/de/1.1.0/),
 Versionierung nach [Semantic Versioning](https://semver.org/lang/de/).
 
+## [1.8.2] – 2026-12-27
+
+### Geändert
+- Hinweis ergänzt: Beratung über WhatsApp und Telegram ist kostenlos
+- Frühere fremde Highlight-Bilder aus dem Versionsverlauf entfernt
+
 ## [1.8.1] – 2026-12-27
 
 ### Geändert
