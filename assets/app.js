@@ -1,3 +1,4 @@
+/*! © 2026 Mansour Health Clinic. Alle Rechte vorbehalten. All rights reserved. Siehe LICENSE. */
 /* Mansour Health Clinic – Medikamenten-Ratgeber
    Vanilla JS app (no framework) for speed + small footprint. */
 (function () {
@@ -797,7 +798,7 @@
     return el('footer', { class: 'foot' }, [
       el('div', { class: 'foot-btns' }, [wa, tg, mail, share]),
       el('div', { class: 'foot-mini', text: t('miniDisclaimer') }),
-      el('div', { class: 'foot-copy', text: '© 2026 Mansour Health Clinic' })
+      el('div', { class: 'foot-copy', text: '© 2026 Mansour Health Clinic. ' + t('rights') })
     ]);
   }
   function doShare() {

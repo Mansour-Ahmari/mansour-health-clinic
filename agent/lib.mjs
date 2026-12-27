@@ -1,3 +1,4 @@
+/*! © 2026 Mansour Health Clinic. Alle Rechte vorbehalten. All rights reserved. Siehe LICENSE. */
 /* Reine Hilfsfunktionen des Agenten, getestet in tests/agent.test.mjs */
 import crypto from 'node:crypto';
 export const HOSTS = ['www.ema.europa.eu', 'api.fda.gov', 'query.wikidata.org', 'commons.wikimedia.org', 'upload.wikimedia.org', 'thumb.wikimedia.org'];

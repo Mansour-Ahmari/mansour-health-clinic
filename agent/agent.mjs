@@ -1,3 +1,4 @@
+/*! © 2026 Mansour Health Clinic. Alle Rechte vorbehalten. All rights reserved. Siehe LICENSE. */
 /* Mansour Health Clinic – Recherche-Agent
    Holt neue und geaenderte Medikamente aus amtlichen Quellen, prueft sie und
    schreibt data/*.json. Es werden nur

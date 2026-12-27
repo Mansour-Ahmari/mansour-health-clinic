@@ -1,3 +1,4 @@
+/*! © 2026 Mansour Health Clinic. Alle Rechte vorbehalten. All rights reserved. Siehe LICENSE. */
 /* Mansour Health Clinic – Uebersetzungsstufe des Recherche-Agenten
    1. Fertige Uebersetzungen aus agent/memory.json einsetzen (gilt je Absatz, solange das Original unveraendert ist).
    2. Neue Absaetze mit einem frei verfuegbaren Uebersetzungsmodell uebersetzen, das nur auf diesem Rechner laeuft

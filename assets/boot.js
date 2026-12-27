@@ -1,3 +1,4 @@
+/*! © 2026 Mansour Health Clinic. Alle Rechte vorbehalten. All rights reserved. Siehe LICENSE. */
 /* Startanzeige, Laden der App und Service Worker.
    Eigene Datei statt Inline-Skript, damit die CSP ohne 'unsafe-inline' auskommt. */
 (function () {

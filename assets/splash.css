@@ -1,3 +1,4 @@
+/*! © 2026 Mansour Health Clinic. Alle Rechte vorbehalten. All rights reserved. Siehe LICENSE. */
 /* Critical inline splash styles so it shows before CSS loads */
 #splash{position:fixed;inset:0;z-index:9999;display:flex;flex-direction:column;align-items:center;
   justify-content:center;gap:26px;background:linear-gradient(160deg,#fff 0%,#eef5f6 60%,#e3eef0 100%)}

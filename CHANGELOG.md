@@ -4,6 +4,12 @@ Alle nennenswerten Änderungen an diesem Projekt werden hier dokumentiert.
 Format angelehnt an [Keep a Changelog](https://keepachangelog.com/de/1.1.0/),
 Versionierung nach [Semantic Versioning](https://semver.org/lang/de/).
 
+## [1.7.1] – 2026-12-27
+
+### Hinzugefügt
+- Rechtehinweis „Alle Rechte vorbehalten“ in der Fußzeile (Deutsch, Englisch, Farsi), im Code, in der README
+  und als Datei `LICENSE`
+
 ## [1.7.0] – 2026-12-27
 
 ### Hinzugefügt

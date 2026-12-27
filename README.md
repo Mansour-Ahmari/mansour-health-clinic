@@ -57,3 +57,7 @@ Die PWA-Funktionen brauchen einen lokalen Webserver; file:// genügt nicht. Zum 
 ## Medizinischer Hinweis
 
 Diese App dient ausschließlich der allgemeinen Information und ersetzt keine ärztliche oder apothekerliche Beratung.
+
+## Rechte
+
+© 2026 Mansour Health Clinic. Alle Rechte vorbehalten. Kopieren, Verändern, Veröffentlichen oder Weitergeben ist ohne schriftliche Erlaubnis nicht gestattet. Inhalte Dritter sind davon ausgenommen. Einzelheiten stehen in [LICENSE](LICENSE).

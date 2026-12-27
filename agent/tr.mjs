@@ -1,3 +1,4 @@
+/*! © 2026 Mansour Health Clinic. Alle Rechte vorbehalten. All rights reserved. Siehe LICENSE. */
 /* Uebersetzungsgedaechtnis und Pruefregeln (reine Funktionen, getestet in tests/translate.test.mjs) */
 import crypto from 'node:crypto';
 import { compareDose, normDigits } from './lib.mjs';
