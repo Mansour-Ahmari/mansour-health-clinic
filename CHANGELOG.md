@@ -4,6 +4,19 @@ Alle nennenswerten Änderungen an diesem Projekt werden hier dokumentiert.
 Format angelehnt an [Keep a Changelog](https://keepachangelog.com/de/1.1.0/),
 Versionierung nach [Semantic Versioning](https://semver.org/lang/de/).
 
+## [1.6.1] – 2026-12-27
+
+### Behoben
+- Aktuelle Neuigkeiten wechseln jetzt auf jedem Gerät automatisch, auch auf dem PC, wenn in
+  Windows die Animationseffekte ausgeschaltet sind; Wischen geht auch mit der Maus
+
+### Geändert
+- Medikamentenkarten zeigen keinen langen Beschreibungstext mehr, der ganze Text steht nach dem Anklicken
+- Titel und Texte der Neuigkeiten deutlich größer
+
+### Entfernt
+- Sprachleiste oben auf der Seite; die Sprache wird im Menü oder über das Weltkugel-Symbol gewählt
+
 ## [1.6.0] – 2026-12-27
 
 ### Hinzugefügt

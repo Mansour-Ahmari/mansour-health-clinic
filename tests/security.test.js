@@ -50,6 +50,12 @@ test('Service Worker: alle Dateien vorhanden, loescht nur eigene Caches', () => 
   assert.ok(sw.includes('k.indexOf(PREFIX) === 0'));
   assert.ok(sw.includes('!res.ok'));
 });
+test('Neuigkeiten laufen auch bei reduzierter Bewegung, Karten ohne langen Text', () => {
+  const css = read('assets/styles.css');
+  assert.ok(!/\.nb-fill\.run\{animation:none/.test(css));
+  assert.ok(/\.nb-fill\.run\{animation-duration:6s!important\}/.test(css));
+  assert.ok(!/L\(m\.short\)/.test(app.match(/function AutoCard[\s\S]*?\n  }/)[0]));
+});
 test('keine Zugangsdaten im Projekt', () => {
   const re = /ghp_\w{20}|github_pat_\w{20}|AKIA[0-9A-Z]{16}|AIza[\w-]{35}|-----BEGIN [A-Z ]*PRIVATE KEY|sk-[A-Za-z0-9]{24}|xox[bp]-\w{10}/;
   (function walk(d) {

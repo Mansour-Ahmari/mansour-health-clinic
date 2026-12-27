@@ -169,18 +169,6 @@
     return el('header', { class: 'hdr' }, [el('div', { class: 'hdr-inner' }, [burger, logo, right])]);
   }
 
-  /* ---------- Sprach-Umschalter: ein Tipp stellt die ganze App um ---------- */
-  function LangBar() {
-    return el('div', { class: 'langbar', role: 'group', 'aria-label': 'Sprache · Language · زبان' }, LANGS.map(function (l) {
-      var on = state.lang === l.code;
-      return el('button', { class: 'lang-tab' + (on ? ' on' : ''), lang: l.code, 'aria-pressed': String(on), onclick: function () {
-        if (on) return;
-        var y = window.scrollY; setLang(l.code); window.scrollTo(0, y);
-        var n = document.querySelector('.lang-tab.on'); if (n) n.focus({ preventScroll: true });
-      } }, [el('span', { class: 'lang-flag', 'aria-hidden': 'true', text: l.flag }), el('span', { text: l.label })]);
-    }));
-  }
-
   /* ---------- Hero + Search bar ---------- */
   function Hero() {
     return el('section', { class: 'hero' }, [
@@ -444,10 +432,11 @@
       isNew(m.auto) ? el('span', { class: 'badge new', text: x('newBadge') }) : null
     ]);
   }
+  // Karte nur mit Name, Bereich und Kennzeichen; der ganze Text steht auf der Detailseite
   function AutoCard(m) {
     return el('button', { class: 'med-card', onclick: function () { openMed(m.id); } }, [
       el('div', { class: 'med-thumb auto-thumb' }, [pic(m, 'auto-img')]),
-      el('div', { class: 'med-body' }, [el('div', { class: 'med-name', text: L(m.name) }), el('div', { class: 'med-short', text: L(m.short) }), autoTags(m)]),
+      el('div', { class: 'med-body' }, [el('div', { class: 'med-name', text: L(m.name) }), el('div', { class: 'med-short', text: L(catById(m.cat)) }), autoTags(m)]),
       el('span', { class: 'chev', html: '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>' })
     ]);
   }
@@ -574,23 +563,28 @@
       return el('button', { class: 'nb-arrow', 'aria-label': x((side === 'right') !== rtl ? 'next' : 'prev'), onclick: fn,
         html: '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="' + (side === 'left' ? 'M15 5l-7 7 7 7' : 'M9 5l7 7-7 7') + '"/></svg>' });
     }
-    var startX = null;
-    stage.addEventListener('touchstart', function (e) { startX = e.touches[0].clientX; swiped = false; track.classList.add('hold'); }, { passive: true });
-    stage.addEventListener('touchend', function (e) {
-      track.classList.remove('hold');
-      var d = startX === null ? 0 : e.changedTouches[0].clientX - startX; startX = null;
-      if (Math.abs(d) < 40) return;
-      swiped = true; setTimeout(function () { swiped = false; }, 350);
-      if (d < 0) toRight(); else toLeft();
-    }, { passive: true });
-    stage.addEventListener('touchcancel', function () { startX = null; track.classList.remove('hold'); }, { passive: true });
+    // Wischen mit Finger, Stift oder Maus
+    stage.addEventListener('pointerdown', function (e) {
+      if (!e.isPrimary || e.button) return;
+      var startX = e.clientX, id = e.pointerId; swiped = false; track.classList.add('hold');
+      function end(ev) {
+        if (ev.pointerId !== id) return;
+        ['pointerup', 'pointercancel'].forEach(function (n) { window.removeEventListener(n, end); });
+        track.classList.remove('hold');
+        var d = ev.type === 'pointerup' ? ev.clientX - startX : 0;
+        if (Math.abs(d) < 40) return;
+        swiped = true; setTimeout(function () { swiped = false; }, 350);
+        if (d < 0) toRight(); else toLeft();
+      }
+      ['pointerup', 'pointercancel'].forEach(function (n) { window.addEventListener(n, end); });
+    });
     host.appendChild(el('div', { class: 'nb-nav' }, [arrow('left', toLeft), track, arrow('right', toRight)]));
     restart();
   }
   function standText() { return LIVE.status ? (LIVE.online ? x('checked') : x('offline')) + fmtDate(LIVE.status.checked, true) : ''; }
   function NewsView() {
     if (LIVE.news[0]) try { localStorage.setItem('mhc_news_seen', LIVE.news[0].id); } catch (e) { /* Speicher gesperrt */ }
-    return el('div', { class: 'page' }, [BackBar(x('news')), el('p', { class: 'nb-stand', text: standText() }),
+    return el('div', { class: 'page news-page' }, [BackBar(x('news')), el('p', { class: 'nb-stand', text: standText() }),
       LIVE.news.length ? el('div', { class: 'news-list' }, LIVE.news.map(function (n) { return NewsItem(n); })) : el('div', { class: 'empty', text: x('none') }), Footer()]);
   }
 
@@ -854,7 +848,7 @@
     document.documentElement.dir = dir;
     root.innerHTML = '';
     root.appendChild(Header());
-    var main = el('main', { class: 'main' }, [LangBar()]);
+    var main = el('main', { class: 'main' });
     if (state.view === 'detail' && state.medId) {
       var m = medById(state.medId);
       main.appendChild(m ? MedDetail(m) : HomeView());
