@@ -33,7 +33,7 @@ test('Quellen-Links: https, erlaubte Domain, keine Doppelten', () => {
   for (const u of urls) {
     const x = new URL(u);
     assert.equal(x.protocol, 'https:');
-    assert.ok(['www.gelbe-liste.de', 'www.ema.europa.eu'].includes(x.hostname), u);
+    assert.ok(['www.gelbe-liste.de', 'www.ema.europa.eu', 'medlineplus.gov'].includes(x.hostname), u);
   }
   assert.equal(new Set(urls).size, urls.length);
 });

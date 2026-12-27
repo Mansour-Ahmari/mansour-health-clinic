@@ -1,7 +1,7 @@
 /* Mansour Health Clinic – Recherche-Agent
    Holt neue und geaenderte Medikamente aus amtlichen Quellen, prueft sie und
    schreibt data/*.json. Keine KI, keine erfundenen Texte: Es werden nur
-   Originaltexte der Behoerden uebernommen. Laeuft per .github/workflows/agent.yml */
+   Originaltexte der Behoerden uebernommen. Uebersetzt wird danach in translate.mjs. Laeuft per .github/workflows/agent.yml */
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
@@ -199,13 +199,13 @@ for (const x of want.values()) {
   const t = await optional('Text ' + x.id, () => texts(doc.document_url), null);
   if (!t) { warn('Kein pruefbarer Text: ' + x.id); if (prev) entries.push(prev); continue; }
   const inn = x.herbal ? x.name : innOf(x), w = x.herbal ? null : wd[base(inn)];
-  const wOk = w && (!x.m.atc_code_human || w.atc.some((a) => a.slice(0, 3) === x.m.atc_code_human.slice(0, 3))) ? w : null;
+  const wOk = w && !/[;,]/.test(x.m.active_substance) && (!x.m.atc_code_human || w.atc.some((a) => a.slice(0, 3) === x.m.atc_code_human.slice(0, 3))) ? w : null;
   const e = {
     id: x.id, sig, src: x.herbal ? 'EMA/HMPC' : 'EMA', cat: x.cat,
     name: x.herbal ? x.name : clean(x.m.name_of_medicine).replace(/\s*\(previously.*\)/i, ''),
     inn: { en: x.herbal ? x.name : clean(x.m.active_substance).replace(/;/g, ', ') || inn, de: t.nameDe || wOk?.de || null, fa: wOk?.fa || null },
     atc: x.herbal ? null : x.m.atc_code_human, holder: x.herbal ? null : clean(x.m.marketing_authorisation_developer_applicant_holder),
-    monitored: !x.herbal && x.m.additional_monitoring === 'Yes', rx: x.herbal ? null : /prescription/i.test(t.en.how || '') ? true : null,
+    monitored: !x.herbal && x.m.additional_monitoring === 'Yes', rx: x.herbal ? null : /prescription/i.test([...t.en.uses, ...(t.en.how || [])].join(' ')) ? true : null,
     approved: x.date, updated: (x.herbal ? doc.last_updated_date.slice(0, 10) : iso(x.m.last_updated_date)) || x.date,
     url: x.herbal ? doc.document_url : x.m.medicine_url, docs: { en: t.enUrl, de: t.deUrl }, checks: t.checks,
     t: { en: pick(t.en), de: t.de && pick(t.de) }, img: prev?.img || null
@@ -245,7 +245,7 @@ await optional('EMA Lieferengpaesse', async () => {
     if (d.category !== 'Human' || date < since) continue;
     const hit = findRef(inn), cat = hit?.[2] || categoryFor({ atc_code_human: allNames.find((a) => a.name === clean(d.medicine_affected) || a.inn === inn.toLowerCase())?.atc || '', therapeutic_area_mesh: d.therapeutic_area_mesh });
     const over = /resolved/i.test(d.supply_shortage_status);
-    if (cat) addNews({ id: 'short-' + slug(d.shortage_url.split('/').pop()) + (over ? '-ok' : ''), type: over ? 'available' : 'shortage', date, name: clean(d.medicine_affected), inn, cat, ref: hit?.[1], url: d.shortage_url });
+    if (cat) addNews({ id: 'short-' + slug(d.shortage_url.split('/').pop()) + (over ? '-ok' : ''), type: over ? 'available' : 'shortage', date, name: clean(d.medicine_affected), inn, cat, ref: entries.find((e) => e.name === clean(d.medicine_affected))?.id, url: d.shortage_url });
   }
 });
 await sleep(2000);
@@ -281,7 +281,7 @@ await optional('FDA Neuzulassungen', async () => {
 /* ---------- Pruefen und schreiben ---------- */
 if (!first && entries.length < old.entries.length * 0.8) throw new Error('Zu viele Eintraege verschwunden, Abbruch ohne Aenderung');
 entries.sort((a, b) => b.approved.localeCompare(a.approved) || a.id.localeCompare(b.id));
-const items = [...added, ...news.items].sort((a, b) => b.date.localeCompare(a.date) || (b.found || '').localeCompare(a.found || '')).slice(0, NEWS_MAX);
+const items = [...added, ...news.items].filter((n) => n.date >= daysAgo(400)).sort((a, b) => b.date.localeCompare(a.date) || (b.found || '').localeCompare(a.found || '')).slice(0, NEWS_MAX);
 const write = (f, o) => { fs.mkdirSync(path.dirname(P(f)), { recursive: true }); fs.writeFileSync(P(f), JSON.stringify(o, null, 1) + '\n'); };
 write('data/auto.json', { entries });
 write('data/news.json', { items });

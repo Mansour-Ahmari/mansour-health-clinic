@@ -50,10 +50,21 @@
     window.addEventListener('load', function () {
       var wasControlled = !!navigator.serviceWorker.controller, reloading = false;
       navigator.serviceWorker.addEventListener('controllerchange', function () {
-        if (wasControlled && !reloading) { reloading = true; window.location.reload(); }
+        if (!wasControlled || reloading) return;
+        // Neue App-Version: sofort neu laden, ausser jemand liest oder sucht gerade
+        if (!booted || (window.__MHC_IDLE__ && window.__MHC_IDLE__())) { reloading = true; window.location.reload(); }
+        else window.__MHC_RELOAD__ = true;
       });
       navigator.serviceWorker.register('./sw.js', { updateViaCache: 'none' })
-        .then(function (r) { r.update().catch(function () {}); })
+        .then(function (r) {
+          function check() { r.update().catch(function () {}); }
+          check();
+          document.addEventListener('visibilitychange', function () { if (!document.hidden) check(); });
+          // Android mit installierter App: Daten auch im Hintergrund holen
+          if (r.periodicSync && navigator.permissions) navigator.permissions.query({ name: 'periodic-background-sync' }).then(function (s) {
+            if (s.state === 'granted') r.periodicSync.register('mhc-daten', { minInterval: 12 * 3600 * 1000 }).catch(function () {});
+          }).catch(function () {});
+        })
         .catch(function () {});
     });
   }

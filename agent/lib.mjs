@@ -1,4 +1,5 @@
 /* Reine Hilfsfunktionen des Agenten, getestet in tests/agent.test.mjs */
+import crypto from 'node:crypto';
 export const HOSTS = ['www.ema.europa.eu', 'api.fda.gov', 'query.wikidata.org', 'commons.wikimedia.org', 'upload.wikimedia.org', 'thumb.wikimedia.org'];
 export const CATS = ['schmerz', 'magen', 'allergie', 'herz', 'atemwege', 'antibiotika', 'diabetes', 'vitamine', 'tee', 'haut', 'schlaf'];
 
@@ -18,11 +19,21 @@ export function categoryFor(m) {
   if (/^(C|B01A[ACEF])/.test(a)) return 'herz';
   if (/^R0[2357]/.test(a)) return 'atemwege';
   if (/^J01/.test(a)) return 'antibiotika';
-  if (/^A10/.test(a)) return 'diabetes';
+  if (/^A10/.test(a)) return /liver|steatohepatitis/i.test(mesh) && !/diabetes/i.test(mesh) ? 'magen' : 'diabetes';
   if (/^(A11|A12|B03[AB])/.test(a)) return 'vitamine';
   if (/^D/.test(a)) return 'haut';
   if (/^N05[BC]/.test(a)) return 'schlaf';
   return null;
+}
+
+/* Behoerden-Floskeln entfernen, damit der Text mit der eigentlichen Anwendung beginnt */
+const BOILER = /^(This (is a summary|summary|document is a summary)|Dies ist eine Zusammenfassung|Das vorliegende Dokument|Im Folgenden wird|Hierbei handelt es sich|Diese Zusammenfassung|Hierin wird erläutert|If you need more information|Wenn Sie weitere Informationen|For practical information|Für praktische Informationen|Wenn Sie als Patient|Der Zweck des vorliegenden)/;
+/* Kopf- und Fusszeilen, die im PDF mitten im Text stehen (Adresse der Behoerde, "Name (wirkstoff)") */
+export const JUNK = /Canary Wharf|Churchill Place|Westferry Circus|^\S.{0,60} \([a-z]{3,}(?: ?\/ ?[a-z]+)*\)(?: EMADOC-[\d-]+)?$/;
+export function tidy(p) {
+  const i = p.findIndex((x) => /is the common name for/.test(x));
+  const r = (i > 0 ? p.slice(i) : p).filter((x) => !BOILER.test(x));
+  return r.length ? r : p;
 }
 
 const HEAD = {
@@ -70,26 +81,34 @@ export function parseOverview(raw, lang) {
     brk = false;
   }
   if (out.what) out.uses = [...out.what, ...(out.uses || [])];
+  if (out.uses) out.uses = tidy(out.uses);
   delete out.what; delete out.skip;
-  for (const k of ['uses', 'how', 'mech', 'risk']) if (out[k]) { const n = (out[k] = out[k].filter((p) => p.length > 2)).join('').length; if (n < 40 || n > 9000) delete out[k]; }
+  for (const k of ['uses', 'how', 'mech', 'risk']) if (out[k]) { const n = (out[k] = out[k].filter((p) => p.length > 2 && !JUNK.test(p))).join('').length; if (n < 40 || n > 9000) delete out[k]; }
   return out;
 }
 
 /* Dosis-Kontrolle: Haeufigkeiten und Zahlen der deutschen Fassung muessen zur englischen passen */
 const W = { one: 1, once: 1, two: 2, twice: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10, eleven: 11, twelve: 12,
-  ein: 1, eine: 1, einen: 1, einem: 1, einer: 1, eines: 1, einmal: 1, zwei: 2, zweimal: 2, drei: 3, dreimal: 3, vier: 4, viermal: 4, 'fünf': 5, sechs: 6, sieben: 7, acht: 8, neun: 9, zehn: 10, elf: 11, 'zwölf': 12 };
+  ein: 1, eine: 1, einen: 1, einem: 1, einer: 1, eines: 1, einmal: 1, zwei: 2, zweimal: 2, drei: 3, dreimal: 3, vier: 4, viermal: 4, 'fünf': 5, sechs: 6, sieben: 7, acht: 8, neun: 9, zehn: 10, elf: 11, 'zwölf': 12,
+  'یک': 1, 'دو': 2, 'سه': 3, 'چهار': 4, 'پنج': 5, 'شش': 6, 'هفت': 7, 'هشت': 8, 'نه': 9, 'ده': 10, 'یازده': 11, 'دوازده': 12 };
 const num = (x) => W[x] ?? (/^\d+$/.test(x) ? +x : null);
+export const normDigits = (s) => s.replace(/[۰-۹]/g, (d) => '۰۱۲۳۴۵۶۷۸۹'.indexOf(d)).replace(/[٠-٩]/g, (d) => '٠١٢٣٤٥٦٧٨٩'.indexOf(d)).replace(/[⁰¹²³⁴-⁹]/g, (d) => '⁰¹²³⁴⁵⁶⁷⁸⁹'.indexOf(d)).replace(/٫/g, '.').replace(/٬/g, ',');
+const FN = 'یک|دو|سه|چهار|پنج|شش|هشت|ده|دوازده|\\d+', FU = { 'روز': 'd', 'هفته': 'w', 'ماه': 'm', 'سال': 'y', 'ساعت': 'h' };
 export function frequencies(text) {
-  const s = ' ' + text.join(' ').toLowerCase() + ' ', f = new Set();
+  const s = ' ' + normDigits(text.join(' ').toLowerCase()) + ' ', f = new Set();
+  for (const m of s.matchAll(new RegExp(`(${FN}) (?:یا (${FN}) )?(?:بار|مرتبه|نوبت) در (روز|هفته|ماه|سال)`, 'g'))) { f.add(num(m[1]) + FU[m[3]]); if (m[2]) f.add(num(m[2]) + FU[m[3]]); }
+  for (const m of s.matchAll(new RegExp(`(روزی|روزانه|هفته‌ای|ماهی|سالی) (${FN}) (?:بار|مرتبه|نوبت)`, 'g'))) f.add(num(m[2]) + { 'روزی': 'd', 'روزانه': 'd', 'هفته‌ای': 'w', 'ماهی': 'm', 'سالی': 'y' }[m[1]]);
+  for (const m of s.matchAll(new RegExp(`هر (${FN}) (روز|هفته|ماه|ساعت)`, 'g'))) f.add('/' + num(m[1]) + FU[m[2]]);
+  if (/یک روز در میان/.test(s)) f.add('/2d');
   const unit = (u) => /^(day|daily|tag|tägl)/.test(u) ? 'd' : /^(week|woch|wöch)/.test(u) ? 'w' : /^(month|monat)/.test(u) ? 'm' : 'y';
-  for (const m of s.matchAll(/\b(once|twice|(?:one|two|three|four|five|six|\d+) times?)(?: or (?:once|twice|two|three|four|\d+)(?: times)?)? (?:a |per |each |every )?(daily|day|weekly|week|monthly|month|yearly|year)\b/g)) f.add(num(m[1].split(' ')[0]) + unit(m[2]));
-  for (const m of s.matchAll(/(einmal|zweimal|dreimal|viermal|(?:\d+|zwei|drei|vier|fünf|sechs)[ -]?mal)(?: (?:am|pro|im|in der|jede|jeden|jährlich|alle))? ?(täglich|tag|wöchentlich|woche|monatlich|monat|jährlich|jahr)/g)) f.add(num(m[1].replace(/[ -]?mal$/, '')) + unit(m[2]));
+  for (const m of s.matchAll(/\b(once|twice|(?:one|two|three|four|five|six|\d+) times?)(?: or (once|twice|two|three|four|\d+)(?: times)?)? (?:a |per |each |every )?(daily|day|weekly|week|monthly|month|yearly|year)\b/g)) { f.add(num(m[1].split(' ')[0]) + unit(m[3])); if (m[2]) f.add(num(m[2]) + unit(m[3])); }
+  for (const m of s.matchAll(/(?:(ein(?:mal)?|zweimal) (?:oder|bis) )?(einmal|zweimal|dreimal|viermal|(?:\d+|zwei|drei|vier|fünf|sechs)[ -]?mal)(?: (?:am|pro|im|in der|jede|jeden|jährlich|alle))? ?(täglich|tag|wöchentlich|woche|monatlich|monat|jährlich|jahr)/g)) { f.add(num(m[2].replace(/[ -]?mal$/, '')) + unit(m[3])); if (m[1]) f.add(num(m[1].replace(/mal$/, '')) + unit(m[3])); }
   for (const m of s.matchAll(/\bevery (other|\d+|two|three|four|five|six|eight|twelve) ?(day|week|month|hour)s?\b/g)) f.add('/' + (m[1] === 'other' ? 2 : num(m[1])) + (m[2] === 'hour' ? 'h' : unit(m[2])));
   for (const m of s.matchAll(/\balle (\d+|zwei|drei|vier|fünf|sechs|acht|zwölf) (tag|woche|monat|stunde)/g)) f.add('/' + num(m[1]) + (m[2] === 'stunde' ? 'h' : unit(m[2])));
   return f;
 }
-const digits = (t) => new Set((t.join(' ').replace(/(\d)[ .,](?=\d{3}\b)/g, '$1').match(/\d+/g) || []).map(Number));
-const words = (t) => new Set((t.join(' ').toLowerCase().match(/[a-zäöüß]+/g) || []).map(num).filter((n) => n));
+const digits = (t) => new Set((normDigits(t.join(' ')).replace(/(\d)[ .,](?=\d{3}\b)/g, '$1').match(/\d+/g) || []).map(Number));
+const words = (t) => new Set((t.join(' ').toLowerCase().match(/[a-zäöüß]+|[\u0620-\u06ef]+/g) || []).map(num).filter((n) => n));
 export function compareDose(en, de) {
   const a = frequencies(en), b = frequencies(de);
   for (const x of b) if (!a.has(x)) return false;

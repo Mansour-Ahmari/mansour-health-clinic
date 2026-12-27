@@ -2,7 +2,7 @@
    Texte und Programmdateien: Netz zuerst, Cache nur als Ersatz. Korrekturen an
    Medikamenten-Angaben kommen so beim naechsten Online-Aufruf an, auch wenn
    VERSION vergessen wurde. Bilder: Cache zuerst. */
-var VERSION = 'v6';
+var VERSION = 'v10';
 var PREFIX = 'mhc:' + self.registration.scope + ':';
 var CACHE = PREFIX + VERSION;
 var LEGACY = ['mhc-v1', 'mhc-v2', 'mhc-v3', 'mhc-v4', 'mhc-v5'];
@@ -15,13 +15,19 @@ var ASSETS = [
   './favicon.png', './apple-touch-icon.png',
   './icon-192.png', './icon-512.png',
   './icon-maskable-192.png', './icon-maskable-512.png',
-  './manifest.webmanifest'
+  './manifest.webmanifest',
+  './data/auto.json', './data/news.json', './data/status.json',
+  './assets/categories/schmerz.webp', './assets/categories/magen.webp', './assets/categories/allergie.webp',
+  './assets/categories/herz.webp', './assets/categories/atemwege.webp', './assets/categories/antibiotika.webp',
+  './assets/categories/diabetes.webp', './assets/categories/vitamine.webp', './assets/categories/tee.webp',
+  './assets/categories/haut.webp', './assets/categories/schlaf.webp'
 ];
+var DATA = ['./data/auto.json', './data/news.json', './data/status.json'];
 
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(CACHE).then(function (c) {
     return c.addAll(ASSETS.map(function (u) { return new Request(u, { cache: 'reload' }); }));
-  }).then(function () { return self.skipWaiting(); }));
+  }).then(function () { return caches.match('./data/auto.json', { cacheName: CACHE }); }).then(cacheImages).then(function () { return self.skipWaiting(); }));
 });
 
 self.addEventListener('activate', function (e) {
@@ -32,6 +38,25 @@ self.addEventListener('activate', function (e) {
       if ((k.indexOf(PREFIX) === 0 && k !== CACHE) || LEGACY.indexOf(k) !== -1) return caches.delete(k);
     }));
   }).then(function () { return self.clients.claim(); }));
+});
+
+// Bilder automatischer Eintraege gleich mitspeichern, damit sie offline da sind
+function cacheImages(res) {
+  if (!res) return;
+  return res.clone().json().then(function (d) {
+    return caches.open(CACHE).then(function (c) {
+      return Promise.all(d.entries.filter(function (e) { return e.img && /^assets\/auto\/[\w.-]+$/.test(e.img.src); }).map(function (e) {
+        return c.match('./' + e.img.src).then(function (hit) { return hit || c.add('./' + e.img.src).catch(function () {}); });
+      }));
+    });
+  }).catch(function () {});
+}
+self.addEventListener('periodicsync', function (e) {
+  if (e.tag !== 'mhc-daten') return;
+  e.waitUntil(caches.open(CACHE).then(function (c) {
+    return Promise.all(DATA.map(function (u) { return fetch(u, { cache: 'no-cache' }).then(function (r) { if (r.ok) return c.put(u, r); }); }))
+      .then(function () { return c.match('./data/auto.json'); }).then(cacheImages);
+  }));
 });
 
 function store(req, res) {
@@ -55,7 +80,11 @@ function networkFirst(e, req) {
     var opts = req.mode === 'navigate' ? undefined : { cache: 'no-cache' };
     var net = fetch(req, opts).then(function (res) {
       clearTimeout(timer);
-      if (res.ok) { var s = store(req, res); finish(res); return s; }
+      if (res.ok) {
+        var imgs = /\/data\/auto\.json$/.test(req.url) ? cacheImages(res) : null, s = store(req, res);
+        finish(res);
+        return Promise.all([s, imgs]);
+      }
       return fromCache(req).then(function (hit) { finish(res.status >= 500 && hit ? hit : res); });
     }).catch(function () {
       clearTimeout(timer);
