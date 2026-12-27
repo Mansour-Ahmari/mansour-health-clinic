@@ -83,7 +83,7 @@
     lang: loadLang(),
     cat: 'all',
     q: '',
-    view: 'home',      // home | detail | info | about | sources | news
+    view: 'home',      // home | detail | info | about | sources | news | imprint | privacy
     medId: null
   };
 
@@ -615,13 +615,13 @@
     setInterval(function () { if (!document.hidden) loadLive(); }, 15 * 60 * 1000);
   }
 
-  /* ---------- Highlights aus Social Media (data/highlights.json) ----------
+  /* ---------- Highlights (data/highlights.json) ----------
      Kartenstapel: wischen, Pfeile, Zeitlinie (6 Sekunden, Dauer steht in styles.css), Tippen oeffnet den Beitrag */
   var HL = [], hlPos = null, hlWatch = null;
   var HX = {
-    de: { h: 'Highlights', sub: 'Aus Social Media', next: 'Nächster Beitrag', prev: 'Vorheriger Beitrag', more: 'Weiterlesen', check: 'Was Studien dazu sagen', warn: 'Wichtig für deine Sicherheit', src: 'Quellen', img: 'Beitrag und Bild: ' },
-    en: { h: 'Highlights', sub: 'From social media', next: 'Next post', prev: 'Previous post', more: 'Read more', check: 'What studies say', warn: 'Important for your safety', src: 'Sources', img: 'Post and image: ' },
-    fa: { h: 'هایلایت‌ها', sub: 'از شبکه‌های اجتماعی', next: 'پست بعدی', prev: 'پست قبلی', more: 'ادامه مطلب', check: 'پژوهش‌ها چه می‌گویند؟', warn: 'مهم برای ایمنی شما', src: 'منابع', img: 'پست و تصویر: ' }
+    de: { h: 'Highlights', sub: 'Gesundheitswissen kompakt', next: 'Nächster Beitrag', prev: 'Vorheriger Beitrag', more: 'Weiterlesen', check: 'Gut zu wissen', warn: 'Wichtig für deine Sicherheit', src: 'Quellen', img: 'Text und Grafik: ' },
+    en: { h: 'Highlights', sub: 'Health facts in brief', next: 'Next post', prev: 'Previous post', more: 'Read more', check: 'Good to know', warn: 'Important for your safety', src: 'Sources', img: 'Text and graphic: ' },
+    fa: { h: 'هایلایت‌ها', sub: 'دانستنی‌های کوتاه سلامت', next: 'پست بعدی', prev: 'پست قبلی', more: 'ادامه مطلب', check: 'خوب است بدانید', warn: 'مهم برای ایمنی شما', src: 'منابع', img: 'متن و تصویر: ' }
   };
   function hx(k) { return HX[state.lang][k]; }
   function hlColor(p) { return 'background-color:' + (/^#[0-9a-f]{6}$/i.test(p.color) ? p.color : '#1f5f6b'); }
@@ -798,6 +798,9 @@
     return el('footer', { class: 'foot' }, [
       el('div', { class: 'foot-btns' }, [wa, tg, mail, share]),
       el('div', { class: 'foot-mini', text: t('miniDisclaimer') }),
+      el('nav', { class: 'foot-legal', 'aria-label': lg('imprint') + ', ' + lg('privacy') }, ['imprint', 'privacy'].map(function (k) {
+        return el('button', { type: 'button', text: lg(k), onclick: function () { go(k); } });
+      })),
       el('div', { class: 'foot-copy', text: '© 2026 Mansour Health Clinic. ' + t('rights') })
     ]);
   }
@@ -880,7 +883,9 @@
       { ico: 'ℹ️', label: t('about'), fn: function () { go('about'); } },
       { ico: '⚖️', label: t('importantNote'), fn: function () { go('info'); } },
       { ico: '📞', label: t('contact'), fn: function () { openAdmin(); } },
-      { ico: '📚', label: t('trustedSources'), fn: function () { go('sources'); } }
+      { ico: '📚', label: t('trustedSources'), fn: function () { go('sources'); } },
+      { ico: '🏛️', label: lg('imprint'), fn: function () { go('imprint'); } },
+      { ico: '🔒', label: lg('privacy'), fn: function () { go('privacy'); } }
     ];
     function menuBtn(it, active) {
       return el('button', { class: 'menu-item' + (active ? ' on' : ''), onclick: function () { overlay._close(); it.fn(); } }, [
@@ -978,6 +983,97 @@
     ]);
   }
 
+  /* ---------- Impressum und Datenschutz ----------
+     Anschrift, Rechtsform und Register hier eintragen: Leere Felder werden nicht angezeigt. */
+  var OPERATOR = { legalForm: '', address: '', register: '', authority: '' };
+  var LG = {
+    de: {
+      imprint: 'Impressum', privacy: 'Datenschutz', stand: 'Stand: 27. Dezember 2026',
+      rows: { op: 'Betreiber', legalForm: 'Rechtsform', resp: 'Verantwortlich für den Inhalt', address: 'Anschrift', register: 'Register', authority: 'Aufsichtsbehörde' },
+      i: [
+        ['Zweck der App', 'Allgemeine, verständliche Informationen über Medikamente, Vitamine und pflanzliche Mittel. Die App verkauft und vermittelt keine Arzneimittel und ersetzt keine ärztliche oder apothekerliche Beratung.'],
+        ['Haftung', 'Die Inhalte werden sorgfältig zusammengestellt, können aber Fehler enthalten oder veraltet sein. Maßgeblich sind immer Arzt, Apotheke und Packungsbeilage. Für Inhalte verlinkter Seiten sind deren Betreiber verantwortlich. Gesetzliche Haftung bleibt unberührt.'],
+        ['Urheberrecht', '© 2026 Mansour Health Clinic. Code, Gestaltung, Logo und eigene Texte sind geschützt. Texte der Europäischen Arzneimittel-Agentur (EMA) werden mit Quellenangabe wiedergegeben, © EMA. Strukturformeln stammen von Wikimedia Commons, Urheber und Lizenz stehen direkt beim Bild.'],
+        ['Bilder', 'Die Bilder der Kategorien sind Symbolbilder und zum Teil mit künstlicher Intelligenz erstellt. Sie zeigen keine echten Patienten. Die Grafiken der Highlights sind eigene Zeichnungen.'],
+        ['Marken', 'Genannte Arzneimittelnamen und Marken gehören ihren Inhabern und dienen nur der Information. Es besteht keine geschäftliche Verbindung zu den Herstellern oder Behörden.'],
+        ['Rechte verletzt?', 'Falls ein Inhalt Rechte verletzt, genügt eine kurze Nachricht. Wir prüfen den Hinweis und entfernen den Inhalt, wenn er berechtigt ist.']
+      ],
+      p: [
+        ['Kurz gesagt', 'Kein Konto, keine Werbung, keine Analyse, keine Cookies. Suchbegriffe und angesehene Medikamente bleiben auf deinem Gerät.'],
+        ['Hosting bei GitHub', 'Die App liegt auf GitHub Pages (GitHub, Inc., USA). Beim Aufruf speichert GitHub die IP-Adresse aus Sicherheitsgründen. Wir haben keinen Zugriff auf diese Protokolle. Daten können dabei in die USA gelangen. Rechtsgrundlage ist unser berechtigtes Interesse an einem sicheren Betrieb (Art. 6 Abs. 1 lit. f DSGVO).', ['Datenschutz bei GitHub', 'https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement']],
+        ['Speicher auf deinem Gerät', 'Gespeichert werden nur die gewählte Sprache (mhc_lang), die zuletzt gelesene Neuigkeit (mhc_news_seen) und die App-Dateien für die Offline-Nutzung. Das ist für die Funktion nötig und wird nicht an uns gesendet. Du kannst es jederzeit in den Browser-Einstellungen löschen.'],
+        ['WhatsApp, Telegram und E-Mail', 'Erst wenn du einen Kontakt-Knopf antippst, verlässt du die App. Dann verarbeiten WhatsApp (Meta), Telegram oder die E-Mail-Anbieter (bei uns Gmail von Google) deine Daten nach eigenen Regeln, auch außerhalb der EU. Wir nutzen deine Nachricht und Kontaktdaten nur für die Antwort (Art. 6 Abs. 1 lit. b oder f DSGVO) und löschen sie, wenn sie nicht mehr nötig sind und keine gesetzliche Pflicht entgegensteht.'],
+        ['Gesundheitsdaten', 'Bitte sende keine Befunde, Diagnosen oder Ausweise über Messenger oder E-Mail. Schickst du uns trotzdem Angaben zu deiner Gesundheit, nutzen wir sie nur mit deiner ausdrücklichen Einwilligung (Art. 9 Abs. 2 lit. a DSGVO). Du kannst sie jederzeit widerrufen.'],
+        ['Empfänger außerhalb der EU', 'Unsere Telefonnummer ist eine iranische Nummer. Nachrichten können deshalb außerhalb der EU gelesen werden, auch in Ländern ohne gleichwertiges Datenschutzniveau.'],
+        ['Links zu anderen Seiten', 'Quellen wie EMA, FDA oder Gelbe Liste öffnen sich erst nach dem Antippen. Dort gelten die Datenschutzregeln der jeweiligen Seite.'],
+        ['Deine Rechte', 'Du hast nach der DSGVO das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung, Datenübertragbarkeit und Widerspruch. Schreib uns dafür eine E-Mail. Du kannst dich auch bei einer Datenschutzbehörde beschweren, in Österreich unter dsb.gv.at. Es gibt keine automatisierten Entscheidungen und kein Profiling.']
+      ]
+    },
+    en: {
+      imprint: 'Legal notice', privacy: 'Privacy', stand: 'Last updated: 27 December 2026',
+      rows: { op: 'Operator', legalForm: 'Legal form', resp: 'Responsible for content', address: 'Address', register: 'Register', authority: 'Supervisory authority' },
+      i: [
+        ['Purpose of the app', 'General, easy-to-read information about medicines, vitamins and herbal products. The app does not sell or broker medicines and does not replace advice from a doctor or pharmacist.'],
+        ['Liability', 'The contents are compiled with care but may contain errors or be out of date. Always follow your doctor, pharmacist and the package leaflet. Operators of linked sites are responsible for their own content. Statutory liability remains unaffected.'],
+        ['Copyright', '© 2026 Mansour Health Clinic. Code, design, logo and original texts are protected. Texts of the European Medicines Agency (EMA) are reproduced with acknowledgement, © EMA. Structural formulas come from Wikimedia Commons, with author and licence shown next to each image.'],
+        ['Images', 'Category images are illustrative and partly created with artificial intelligence. They do not show real patients. The highlight graphics are our own drawings.'],
+        ['Trademarks', 'Names of medicines and trademarks belong to their owners and are used for information only. There is no business relationship with the manufacturers or authorities.'],
+        ['Rights infringed?', 'If any content infringes your rights, a short message is enough. We will check it and remove the content if the claim is justified.']
+      ],
+      p: [
+        ['In short', 'No account, no advertising, no analytics, no cookies. Search terms and the medicines you view stay on your device.'],
+        ['Hosting by GitHub', 'The app is hosted on GitHub Pages (GitHub, Inc., USA). When you open it, GitHub stores your IP address for security purposes. We have no access to these logs. Data may be transferred to the USA. The legal basis is our legitimate interest in secure operation (Art. 6(1)(f) GDPR).', ['Privacy at GitHub', 'https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement']],
+        ['Storage on your device', 'Only the chosen language (mhc_lang), the last news item read (mhc_news_seen) and the app files for offline use are stored. This is needed for the app to work and is not sent to us. You can delete it at any time in your browser settings.'],
+        ['WhatsApp, Telegram and email', 'You leave the app only when you tap a contact button. WhatsApp (Meta), Telegram or the email providers (Google Gmail on our side) then process your data under their own rules, also outside the EU. We use your message and contact details only to reply (Art. 6(1)(b) or (f) GDPR) and delete them once they are no longer needed and no legal duty prevents it.'],
+        ['Health data', 'Please do not send test results, diagnoses or identity documents by messenger or email. If you still send us details about your health, we use them only with your explicit consent (Art. 9(2)(a) GDPR). You can withdraw it at any time.'],
+        ['Recipients outside the EU', 'Our phone number is an Iranian number. Messages may therefore be read outside the EU, including in countries without an equivalent level of data protection.'],
+        ['Links to other sites', 'Sources such as EMA, FDA or Gelbe Liste open only when you tap them. The privacy rules of the respective site apply there.'],
+        ['Your rights', 'Under the GDPR you have the right to access, rectification, erasure, restriction, data portability and objection. Send us an email to use them. You can also complain to a data protection authority, in Austria at dsb.gv.at. There is no automated decision-making and no profiling.']
+      ]
+    },
+    fa: {
+      imprint: 'مشخصات حقوقی', privacy: 'حریم خصوصی', stand: 'آخرین به‌روزرسانی: ۲۷ دسامبر ۲۰۲۶',
+      rows: { op: 'ارائه‌دهنده', legalForm: 'نوع حقوقی', resp: 'مسئول محتوا', address: 'نشانی', register: 'شماره ثبت', authority: 'نهاد ناظر' },
+      i: [
+        ['هدف برنامه', 'اطلاعات عمومی و قابل‌فهم درباره داروها، ویتامین‌ها و فرآورده‌های گیاهی. این برنامه دارو نمی‌فروشد و واسطه فروش نیست و جای مشاوره پزشک یا داروساز را نمی‌گیرد.'],
+        ['مسئولیت', 'محتوا با دقت تهیه می‌شود، اما ممکن است خطا داشته باشد یا قدیمی شده باشد. نظر پزشک، داروساز و بروشور دارو همیشه معتبر است. مسئولیت محتوای سایت‌های پیوندشده با گردانندگان آن‌هاست. مسئولیت‌های قانونی به قوت خود باقی است.'],
+        ['حق نشر', '© ۲۰۲۶ Mansour Health Clinic. کد، طراحی، لوگو و متن‌های اختصاصی محفوظ است. متن‌های آژانس دارویی اروپا (EMA) با ذکر منبع نقل می‌شود، © EMA. ساختارهای شیمیایی از Wikimedia Commons است و نام پدیدآورنده و مجوز کنار هر تصویر آمده است.'],
+        ['تصاویر', 'تصاویر دسته‌ها نمادین هستند و بخشی از آن‌ها با هوش مصنوعی ساخته شده است. این تصاویر بیماران واقعی را نشان نمی‌دهند. تصاویر هایلایت‌ها طراحی خود ماست.'],
+        ['نشان‌های تجاری', 'نام داروها و نشان‌های تجاری متعلق به صاحبان آن‌هاست و فقط برای اطلاع‌رسانی آمده است. هیچ رابطه تجاری با شرکت‌های سازنده یا نهادهای رسمی وجود ندارد.'],
+        ['نقض حقوق؟', 'اگر محتوایی حقوق شما را نقض می‌کند، یک پیام کوتاه کافی است. موضوع را بررسی می‌کنیم و در صورت درستی، محتوا را حذف می‌کنیم.']
+      ],
+      p: [
+        ['به‌طور خلاصه', 'بدون حساب کاربری، بدون تبلیغات، بدون آمارگیری و بدون کوکی. عبارت‌های جستجو و داروهایی که می‌بینید در دستگاه شما می‌ماند.'],
+        ['میزبانی در GitHub', 'این برنامه روی GitHub Pages (شرکت GitHub در آمریکا) قرار دارد. هنگام باز کردن برنامه، GitHub نشانی IP را به دلایل امنیتی ذخیره می‌کند. ما به این اطلاعات دسترسی نداریم. ممکن است داده‌ها به آمریکا منتقل شود. مبنای قانونی، منفعت مشروع ما در ارائه امن برنامه است (ماده ۶ بند ۱ حرف f مقررات GDPR).', ['حریم خصوصی در GitHub', 'https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement']],
+        ['ذخیره‌سازی در دستگاه شما', 'فقط زبان انتخابی (mhc_lang)، آخرین خبر خوانده‌شده (mhc_news_seen) و فایل‌های برنامه برای استفاده آفلاین ذخیره می‌شود. این موارد برای کارکرد برنامه لازم است و برای ما فرستاده نمی‌شود. هر زمان می‌توانید آن‌ها را در تنظیمات مرورگر پاک کنید.'],
+        ['واتساپ، تلگرام و ایمیل', 'فقط وقتی دکمه تماس را لمس کنید از برنامه خارج می‌شوید. سپس واتساپ (Meta)، تلگرام یا سرویس‌های ایمیل (در سمت ما Gmail گوگل) داده‌های شما را طبق قوانین خود، حتی خارج از اتحادیه اروپا، پردازش می‌کنند. ما پیام و اطلاعات تماس شما را فقط برای پاسخ استفاده می‌کنیم (ماده ۶ بند ۱ حرف b یا f مقررات GDPR) و وقتی دیگر لازم نباشد و الزام قانونی وجود نداشته باشد، پاک می‌کنیم.'],
+        ['اطلاعات سلامت', 'لطفاً نتیجه آزمایش، تشخیص پزشکی یا مدارک هویتی را با پیام‌رسان یا ایمیل نفرستید. اگر با این حال اطلاعاتی درباره سلامت خود بفرستید، فقط با رضایت صریح شما از آن استفاده می‌کنیم (ماده ۹ بند ۲ حرف a مقررات GDPR). هر زمان می‌توانید رضایت خود را پس بگیرید.'],
+        ['گیرندگان خارج از اتحادیه اروپا', 'شماره تلفن ما شماره ایران است. بنابراین ممکن است پیام‌ها خارج از اتحادیه اروپا خوانده شود، از جمله در کشورهایی که سطح حفاظت داده مشابهی ندارند.'],
+        ['پیوند به سایت‌های دیگر', 'منابعی مانند EMA، FDA یا Gelbe Liste فقط پس از لمس کردن باز می‌شوند. در آنجا قوانین حریم خصوصی همان سایت اعمال می‌شود.'],
+        ['حقوق شما', 'طبق GDPR حق دسترسی، اصلاح، حذف، محدودسازی، انتقال داده و اعتراض دارید. برای این کار به ما ایمیل بزنید. همچنین می‌توانید به نهاد حفاظت از داده شکایت کنید، در اتریش از طریق dsb.gv.at. هیچ تصمیم‌گیری خودکار یا پروفایل‌سازی انجام نمی‌شود.']
+      ]
+    }
+  };
+  function lg(k) { return LG[state.lang][k]; }
+  function LegalView(kind) {
+    var r = lg('rows'), rows = [[r.op, 'Mansour Health Clinic'], [r.legalForm, OPERATOR.legalForm], [r.resp, CEO + ' (CEO)'], [r.address, OPERATOR.address],
+      [r.register, OPERATOR.register], [r.authority, OPERATOR.authority], [t('whatsapp'), whatsappDisplayFor(state.lang), 'https://wa.me/' + CONTACT.whatsapp],
+      ['Telegram', '@' + CONTACT.telegram, 'https://t.me/' + CONTACT.telegram], ['E-Mail', CONTACT.email, 'mailto:' + CONTACT.email]];
+    return el('div', { class: 'page legal' }, [
+      BackBar(lg(kind)),
+      el('div', { class: 'd-card' }, [
+        el('h2', { class: 'd-title', text: lg(kind) }),
+        el('dl', { class: 'lg-rows' }, rows.filter(function (a) { return a[1]; }).map(function (a) {
+          return el('div', {}, [el('dt', { text: a[0] }), el('dd', {}, [a[2] ? el('a', { href: a[2], target: a[2].slice(0, 4) === 'http' ? '_blank' : null, rel: 'noopener noreferrer' }, [el('bdi', { dir: 'ltr', text: a[1] })]) : el('bdi', { text: a[1] })])]);
+        }))
+      ].concat(lg(kind === 'privacy' ? 'p' : 'i').map(function (s) {
+        return el('section', { class: 'lg-sec' }, [el('h3', { class: 'src-c', text: s[0] }), para(s[1]),
+          s[2] ? el('a', { class: 'lg-link', href: s[2][1], target: '_blank', rel: 'noopener noreferrer', text: s[2][0] + ' ↗' }) : null]);
+      }), [el('p', { class: 'lg-stand', text: lg('stand') })])),
+      Footer()
+    ]);
+  }
+
   /* ---------- Navigation ---------- */
   function go(view) { if (view === 'home' && window.__MHC_RELOAD__) { window.location.reload(); return; } state.view = view; state.medId = null; render(); scrollTop(); }
   function openMed(id) { state.view = 'detail'; state.medId = id; render(); scrollTop(); }
@@ -1020,6 +1116,7 @@
     } else if (state.view === 'info') main.appendChild(InfoView());
     else if (state.view === 'about') main.appendChild(AboutView());
     else if (state.view === 'news') main.appendChild(NewsView());
+    else if (state.view === 'imprint' || state.view === 'privacy') main.appendChild(LegalView(state.view));
     else if (state.view === 'sources') main.appendChild(SourcesView());
     else main.appendChild(HomeView());
     root.appendChild(main);

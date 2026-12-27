@@ -4,6 +4,15 @@ Alle nennenswerten Änderungen an diesem Projekt werden hier dokumentiert.
 Format angelehnt an [Keep a Changelog](https://keepachangelog.com/de/1.1.0/),
 Versionierung nach [Semantic Versioning](https://semver.org/lang/de/).
 
+## [1.8.0] – 2026-12-27
+
+### Hinzugefügt
+- Impressum und Datenschutzerklärung auf Deutsch, Englisch und Farsi, erreichbar über Fußzeile und Menü
+
+### Geändert
+- Highlights: fremde Bilder und Texte durch eigene Grafiken und eigene Texte ersetzt
+- Kategorie Antibiotika: neues Bild ohne Marken
+
 ## [1.7.1] – 2026-12-27
 
 ### Hinzugefügt

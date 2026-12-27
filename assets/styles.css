@@ -472,3 +472,15 @@ button.news-name{color:var(--teal);text-decoration:underline;text-underline-offs
   .hl-fill.run{animation-duration:6s!important}
   .hl-card.fly{opacity:0}
 }
+
+/* ---------- Impressum und Datenschutz ---------- */
+.foot-legal{display:flex;justify-content:center;gap:8px;margin-bottom:8px}
+.foot-legal button{min-height:44px;padding:0 14px;font-size:15px;font-weight:700;color:var(--teal-dark);text-decoration:underline;text-underline-offset:4px}
+.lg-rows{margin:12px 0 0}
+.lg-rows>div{display:flex;flex-wrap:wrap;gap:2px 14px;padding:10px 0;border-bottom:1px solid var(--line)}
+.lg-rows dt{flex:0 0 190px;color:var(--muted);font-size:15px}
+.lg-rows dd{margin:0;font-size:16px;font-weight:700;overflow-wrap:anywhere}
+.lg-rows a,.lg-link{color:var(--teal-dark);text-decoration:underline;text-underline-offset:3px}
+.lg-sec{margin-top:22px}
+.lg-link{display:inline-block;padding:8px 0;font-weight:700}
+.lg-stand{margin:24px 0 0;font-size:14px;color:var(--muted)}

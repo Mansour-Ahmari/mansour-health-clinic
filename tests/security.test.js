@@ -79,3 +79,7 @@ test('keine Zugangsdaten im Projekt', () => {
     }
   })(root);
 });
+test('Rechtliches: Impressum und Datenschutz erreichbar, keine fremden Social-Media-Inhalte', () => {
+  for (const w of ["imprint: 'Impressum'", "privacy: 'Datenschutz'", "imprint: 'Legal notice'", "privacy: 'حریم خصوصی'", "'foot-legal'"]) assert.ok(app.includes(w), w);
+  assert.ok(JSON.parse(read('data/highlights.json')).items.every((p) => p.credit === 'Mansour Health Clinic'));
+});
