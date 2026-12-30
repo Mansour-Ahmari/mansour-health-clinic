@@ -326,21 +326,6 @@
     "de": "Teplizumab",
     "fa": "تپلیزوماب"
    }
-  },
-  {
-   "found": "2026-12-26",
-   "id": "new-ema-006279-kyinsu",
-   "type": "new",
-   "date": "2025-11-24",
-   "name": "Kyinsu",
-   "inn": "insulin icodec, semaglutide",
-   "cat": "diabetes",
-   "ref": "ema-006279-kyinsu",
-   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/kyinsu",
-   "loc": {
-    "de": "Insulin icodec, Semaglutid",
-    "fa": "انسولین آیکودک، سماگلوتاید"
-   }
   }
  ]
 }
